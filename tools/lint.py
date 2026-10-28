@@ -14,7 +14,17 @@ def splices(s):
     return re.findall(r"\{(c0[56])\}", s)
 
 
+def term_problems(jp, en, rules):
+    """Period/terminology rules from tools/terms.json (reasons in docs/style-reference.md)."""
+    out = [f"term: '{m.group(0)}' ({why})" for rx, why in rules["banned"].items() for m in [re.search(rx, en, re.I)] if m]
+    out += [f"term: JP has {k}, English needs one of {opts}" for k, opts in rules["require"].items()
+            if k in jp and not any(re.search(o, en, re.I) for o in opts)]
+    return out
+
+
 def main():
+    rules = json.loads((ROOT / "tools" / "terms.json").read_text(encoding="utf-8"))
+    allow = set(rules.get("allow", []))
     bad = n = 0
     for f in sorted((ROOT / "script").glob("*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
@@ -26,6 +36,8 @@ def main():
             probs = []
             if splices(s["en"]) != splices(s["jp"]):
                 probs.append("splices differ from JP")
+            if s["id"] not in allow:
+                probs += term_problems(s["jp"], s["en"], rules)
             try:
                 text, p = textfit.fit_segment(s, prof)
                 probs += p
