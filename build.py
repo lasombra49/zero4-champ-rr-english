@@ -188,6 +188,13 @@ def main():
             raise SystemExit("asar failed")
     (out / "writes.json").write_text(json.dumps(writes))
     print(f"{path} ({len(rom)} bytes, {len(writes)} writes)")
+    if mode == "en" and "--debug" in sys.argv:  # debug build: release ROM + asm/debug.asm (scene warp)
+        dbg = out / "zero4rr_debug.sfc"
+        dbg.write_bytes(path.read_bytes())
+        r = subprocess.run([str(ASAR), "--fix-checksum=off", str(ROOT / "asm" / "debug.asm"), str(dbg)])
+        if r.returncode:
+            raise SystemExit("asar failed (debug.asm)")
+        print(f"{dbg} (debug build: scene warp, never release)")
 
 
 if __name__ == "__main__":

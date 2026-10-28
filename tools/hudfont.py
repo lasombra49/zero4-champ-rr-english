@@ -36,6 +36,12 @@ CAPS4 = {  # 4x7 small caps for the 16 px labels (core strokes)
     "O": [".11.", "1..1", "1..1", "1..1", "1..1", "1..1", ".11."],
     ".": ["0", "0", "0", "0", "0", "0", "1"],
 }
+CAPS3 = {  # narrower caps so "RANK" fits 16 px (N stays 4 wide: a 3-wide N reads as M)
+    "R": ["11.", "1.1", "1.1", "11.", "11.", "1.1", "1.1"],
+    "A": [".1.", "1.1", "1.1", "111", "1.1", "1.1", "1.1"],
+    "N": ["1..1", "11.1", "11.1", "1.11", "1.11", "1..1", "1..1"],
+    "K": ["1.1", "1.1", "11.", "1..", "11.", "1.1", "1.1"],
+}
 TOP = 6  # first row of the 7-row label caps (baseline row 12, like the kanji's bottom stroke)
 
 BIG = {  # 5x11 caps for month names, rows 3-13 like the HUD digits; 1 px core strokes
@@ -67,14 +73,14 @@ def blank(w=16):
     return [[0] * w for _ in range(16)]
 
 
-def word(text, x0):
-    core, x = blank(), x0
+def word(text, x0, top=TOP, font=CAPS4, core=None):
+    core, x = core or blank(), x0
     for ch in text:
-        for r, bits in enumerate(CAPS4[ch]):
+        for r, bits in enumerate(font[ch]):
             for c, b in enumerate(bits):
                 if b == "1":
-                    core[TOP + r][x + c] = 1
-        x += len(CAPS4[ch][0]) + 1
+                    core[top + r][x + c] = 1
+        x += len(font[ch][0]) + 1
     assert x - 1 <= 16, f"{text} is {x - 1} px wide"
     return core
 
@@ -110,7 +116,9 @@ def big_letter(ch):
 
 
 LABELS = {"月": blank(), "日": blank(), "才": outline(word("YRS", 1), 2),
-          "位": outline(word("NO.", 2), 2), "円": outline(word("YEN", 1), 2)}
+          # user, 2026-10-28: "RANK" stacked on top of "NO." (rows 1-7 and 9-15 of the 16x16 label)
+          "位": outline(word("NO.", 3, top=9, core=word("RANK", 0, top=1, font=CAPS3)), 2),
+          "円": outline(word("YEN", 1), 2)}
 
 
 def main():
