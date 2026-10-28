@@ -5,47 +5,47 @@
   {
    "id": "01215B",
    "jp": "　{br}",
-   "en": "",
+   "en": "{sp2}",
    "list": true,
    "max": 2,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01215D",
    "jp": "公園{br}",
-   "en": "",
+   "en": "Park",
    "list": true,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012162",
    "jp": "空港{br}",
-   "en": "",
+   "en": "Airport",
    "list": true,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012167",
    "jp": "中華街{br}",
-   "en": "",
+   "en": "Chinatown",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01216E",
    "jp": "サーキット{br}",
-   "en": "",
+   "en": "Circuit",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
