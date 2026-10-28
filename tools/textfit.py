@@ -128,8 +128,10 @@ def wrap(en, px, lines, term):
                         problems.append(f"word wider than {px}px: {w}")
             out_lines.append(cur)
         # split into pages of `lines`
-        for i in range(0, len(out_lines), lines):
-            pages_out.append(out_lines[i:i + lines])
+        chunk = [out_lines[i:i + lines] for i in range(0, len(out_lines), lines)]
+        if len(chunk) > 1 and len(chunk[-1]) == 1 and text_w(chunk[-1][0]) < 90:
+            problems.append(f"orphan page: '{chunk[-1][0]}' (reword, or force a {{p}} earlier)")
+        pages_out.extend(chunk)
     text = "{end}".join("{br}".join(pg) for pg in pages_out) + term
     return text, problems
 

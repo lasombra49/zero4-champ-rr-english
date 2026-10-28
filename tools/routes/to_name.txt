@@ -1,0 +1,16 @@
+# cold boot -> title -> STORY -> file select -> cursor to New Game -> name entry ready (~f2500)
+1150 -
+6 start
+120 -
+6 start
+200 -
+6 down
+10 -
+6 down
+10 -
+6 down
+10 -
+6 a
+600 -
+6 a
+350 -
