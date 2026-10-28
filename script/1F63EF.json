@@ -5,1082 +5,1082 @@
   {
    "id": "1F6505",
    "jp": "まゆみに電話してみよっかな{eom}",
-   "en": "",
+   "en": "Maybe I'll give Mayumi a call.",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6517",
    "jp": "もしもし　オレ　{c05}{eom}",
-   "en": "",
+   "en": "Hello? It's me, {c05}.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6523",
    "jp": "チャンプに挑戦する気になったのね{eom}",
-   "en": "",
+   "en": "So you've decided to challenge the Champ.",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6539",
    "jp": "ああ　対戦の申し込みをしようと思うんだ{eom}",
-   "en": "",
+   "en": "Yeah. I'm gonna sign up for the match.",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6554",
    "jp": "そう　じゃあレースの日は空けておくわ{br}がんばって勝ちましょうね{eom}",
-   "en": "",
+   "en": "Okay. Then I'll keep race day open. Let's win this!",
    "list": false,
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6579",
    "jp": "うん{eom}",
-   "en": "",
+   "en": "Yeah.",
    "list": false,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F657E",
    "jp": "じゃあ　申し込んでおいてね{eom}",
-   "en": "",
+   "en": "Well then, go sign up.",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6590",
    "jp": "あっ・・・{br}切れちゃった{br}あいかわらす冷てえなあ{eom}",
-   "en": "",
+   "en": "Ah... She hung up. Cold as ever...",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F65AD",
    "jp": "ゼロヨン事務局に申し込んどくか{eom}",
-   "en": "",
+   "en": "Guess I'll sign up with the Zero-Yon office.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F65C4",
    "jp": "はい　ゼロヨン事務局です{eom}",
-   "en": "",
+   "en": "Hello, Zero-Yon office.",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F65D6",
    "jp": "あの　ランキング２位の　{c05}です{br}チャンプに挑戦したいんですけど{eom}",
-   "en": "",
+   "en": "Um, this is {c05}, ranked number 2. I'd like to challenge the Champ.",
    "list": false,
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F65FB",
    "jp": "わかりました{br}こちらでセッティングしておきますので{br}当日サーキットにいらしてください{eom}",
-   "en": "",
+   "en": "Understood. We'll set everything up, so please come to the circuit on the day.",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F662A",
    "jp": "だったら　電話なんてかけてこないで！{eom}",
-   "en": "",
+   "en": "Then don't call me!",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6641",
    "jp": "なんでえ　なんでえ{br}電話するくらい　いいじゃねえかよ{eom}",
-   "en": "",
+   "en": "What's with her? What's wrong with a little phone call?",
    "list": false,
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6660",
    "jp": "うっしゃあ！　気合い入れていくぜ！{eom}",
-   "en": "",
+   "en": "All riiight! Time to get fired up!",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6677",
    "jp": "{c05}さん{br}本日のレースの説明をいたします{eom}",
-   "en": "",
+   "en": "{c05}, let me explain today's race.",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6691",
    "jp": "説明って　いつもと違うの？{eom}",
-   "en": "",
+   "en": "Explain? Is it different from usual?",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F66A4",
    "jp": "はい　本日のレースは　{c05}さんと{br}チャンプとの１対１の戦いですので{br}３回先に勝った方が日本一となります{end}これは日本一決定戦の特別ルールです{br}何か質問はございますか？{eom}",
-   "en": "",
+   "en": "Yes. Today is a one-on-one between {c05} and the Champ. The first to win three races becomes No. 1 in Japan.{p}This is a special rule for the Japan title match. Any questions?",
    "list": false,
    "max": 107,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F670F",
    "jp": "いや　別に{eom}",
-   "en": "",
+   "en": "Nope.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6718",
    "jp": "ではそういうことですので{br}よろしくお願いします{eom}",
-   "en": "",
+   "en": "Then that's how it'll be. Best of luck.",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6733",
    "jp": "先に３勝すればいいのか・・・{eom}",
-   "en": "",
+   "en": "So I just need to win three first...",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6746",
    "jp": "{c05}君{br}今日の対戦方法　聞いた？{eom}",
-   "en": "",
+   "en": "{c05}, did you hear how today's match works?",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6760",
    "jp": "ああ{eom}",
-   "en": "",
+   "en": "Yeah.",
    "list": false,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6765",
    "jp": "まずいわね{eom}",
-   "en": "",
+   "en": "This is bad.",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F676D",
    "jp": "どうしてだい？{br}先に３勝しなきゃならないのは{br}チャンプも同じだぜ{eom}",
-   "en": "",
+   "en": "How come? The Champ has to win three first, too.",
    "list": false,
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6793",
    "jp": "私の言ったことおぼえてる？{end}私のチューンは　車の性能を限界まで{br}引き出すから　３回くらいしか{br}走れないって言ったでしょ　　{eom}",
-   "en": "",
+   "en": "Remember what I told you?{p}My tuning pushes the car to its absolute limit, so it can only run about three times, remember?",
    "list": false,
    "max": 78,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F67E1",
    "jp": "そうだっけ{end}でも　問題ないじゃん{br}先に３回勝てばいいんだもん{eom}",
-   "en": "",
+   "en": "Did you?{p}But that's no problem. I just have to win three in a row.",
    "list": false,
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6808",
    "jp": "もし最初の３回のうち{br}１回でも負けたら　どうする気？{br}勝つ見込みはなくなるわ{end}あのチャンプに３連勝する自信あるの？{eom}",
-   "en": "",
+   "en": "And if you lose even one of the first three? What then? You'd have no chance left.{p}Are you sure you can beat THE Champ three times in a row?",
    "list": false,
    "max": 74,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6852",
    "jp": "そうか・・・{end}う――ん　弱ったなあ・・・{eom}",
-   "en": "",
+   "en": "Oh...{p}Hmmm... Now what...",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F686D",
    "jp": "仕方ないわ{br}最初の２回はパワーを上げないで{br}いきましょう{eom}",
-   "en": "",
+   "en": "There's no choice. For the first two races, we won't boost the power.",
    "list": false,
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6892",
    "jp": "えっ　そんなことしたら{br}チャンプが先に２勝しちゃうじゃないか{br}１勝もできないで負けるのはイヤだぜ{eom}",
-   "en": "",
+   "en": "Huh? But then the Champ will win the first two! I don't wanna lose without winning a single race!",
    "list": false,
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F68C9",
    "jp": "何言ってるのよ{br}パワーを上げないとはいっても{br}ランキング２位の実力はある車よ{end}もしチャンプが最初の２回のうち１回でも{br}シフトミスして負けるようなことがあれば{br}あなたの勝つ確率は極端にアップするわ{eom}",
-   "en": "",
+   "en": "What are you saying? Even without the boost, this car is good enough to rank number 2.{p}If the Champ misses a shift and loses even one of the first two, your odds of winning shoot way up.",
    "list": false,
    "max": 118,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F693F",
    "jp": "うーん　そりゃそうだ{eom}",
-   "en": "",
+   "en": "Hmm... Good point.",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F694C",
    "jp": "ね　この作戦でいきましょう{eom}",
-   "en": "",
+   "en": "See? Let's go with this plan.",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F695E",
    "jp": "それっきゃねーな{eom}",
-   "en": "",
+   "en": "Guess it's the only way.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6969",
    "jp": "そうと決まれば{br}そろそろ準備を始めましょう{eom}",
-   "en": "",
+   "en": "Then it's settled. Let's start getting ready.",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6985",
    "jp": "おい　ちょっと待て！{eom}",
-   "en": "",
+   "en": "Hey! Hold it right there!",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6993",
    "jp": "てめえ・・・{br}何か用か！{eom}",
-   "en": "",
+   "en": "You... What do you want?!",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F69A4",
    "jp": "何か用かじゃねえ{br}キサマ　日本ランキング２位だとか{br}言ってるそうじゃねえか{eom}",
-   "en": "",
+   "en": "\"What do you want?\" I hear you've been going around calling yourself No. 2 in Japan.",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F69D2",
    "jp": "オレは日本ランキング２位だぜ{eom}",
-   "en": "",
+   "en": "I AM No. 2 in Japan.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F69E6",
    "jp": "バカヤロウ！{br}そりゃ　オレが１位のときの話だろうが！{end}オレがチャンプに負けた後は{br}オレが２位で　テメエが３位のはずだ{eom}",
-   "en": "",
+   "en": "You idiot! That was when I was No. 1!{p}Now that I've lost to the Champ, I'm No. 2 and you're No. 3!",
    "list": false,
    "max": 68,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6A2A",
    "jp": "てめえ　ゼロヨンやめたんじゃなかったのか{eom}",
-   "en": "",
+   "en": "I thought you quit Zero-Yon.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6A41",
    "jp": "だれが　やめるって言ったよ{br}オレはチャンプには負けたけどな{br}オメーに負けたおぼえはねえぞ！{end}チャンプと戦う前におれと勝負しろ！{eom}",
-   "en": "",
+   "en": "Who said I quit? I lost to the Champ, sure, but I don't remember losing to YOU!{p}Before you face the Champ, you race me!",
    "list": false,
    "max": 74,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6A8B",
    "jp": "わかったぜ{br}テメー　今すぐブチ抜いてやる{br}それで文句はねえんだな！{eom}",
-   "en": "",
+   "en": "Fine by me. I'll blow you away right now. Then you'll shut up, right?!",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6AB3",
    "jp": "ダメよ　そんな挑発にのっちゃあ{eom}",
-   "en": "",
+   "en": "No! Don't take the bait!",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6AC7",
    "jp": "何でだよ{eom}",
-   "en": "",
+   "en": "Why not?",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6ACF",
    "jp": "忘れたの？{br}あなたの車はフルパワーで３回しか{br}走れないのよ{eom}",
-   "en": "",
+   "en": "Did you forget? At full power, your car can only run three times.",
    "list": false,
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6AF3",
    "jp": "こんな野郎　パワーアップしなくても{br}勝てるぜ{eom}",
-   "en": "",
+   "en": "I can beat this guy without a power boost.",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6B0F",
    "jp": "ダメよ　ゼロヨンは車への負担が大きいのよ{br}そんなことしたら　フルパワーのとき{br}３回走れなくなるわ{eom}",
-   "en": "",
+   "en": "No! Zero-Yon puts a huge strain on the car. If you race now, you won't get three runs at full power.",
    "list": false,
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6B48",
    "jp": "じゃあ　どうしろってんだよ{eom}",
-   "en": "",
+   "en": "Then what am I supposed to do?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6B58",
    "jp": "おらおら　おじけづいたのかあ！！{eom}",
-   "en": "",
+   "en": "What's the matter? Chickening out?!",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6B6B",
    "jp": "てめえの相手は　このオレがしてやるよ{eom}",
-   "en": "",
+   "en": "I'll take you on myself.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6B82",
    "jp": "大輔！{eom}",
-   "en": "",
+   "en": "Daisuke!",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6B8A",
    "jp": "藤原！{br}お前　オレを尊敬してたんじゃねえのかよ{eom}",
-   "en": "",
+   "en": "Fujiwara! I thought you looked up to me!",
    "list": false,
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6BA9",
    "jp": "ケッ！　てめえの汚いやり方を知って{br}気がかわったのよ{eom}",
-   "en": "",
+   "en": "Hah! Once I found out about your dirty tricks, I changed my mind.",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6BCA",
    "jp": "{c05}　こいつの乗っている車はな{br}あのチャンプが以前使っていたものなんだ{end}チャンプがアメリカ人を追って渡米したとき{br}それまで使っていたゼロヨン日本一の車を{br}こいつが買いとったんだ{end}その車には　チャンプがつちかった{br}様々なノウハウと　すばらしいチューンが{br}ほどこされていた・・・{end}その車を　あたかも自分が作ったように{br}見せかけて　ゼロヨンに出場し{br}日本一の座を手に入れたんだ{end}しかも　自分より速そうな奴がいると{br}様々な裏工作をして　勝たせなかった{end}その上　ごていねいに{br}チャンプがアメリカ人に負けて{br}逃げだしたなんて　デマまで流しやがった{eom}",
-   "en": "",
+   "en": "{c05}, the car this guy drives used to belong to the Champ.{p}When the Champ went to America after that American, this guy bought the car that had been No. 1 in Japan.{p}That car was loaded with all the know-how the Champ had built up, and an incredible tune...{p}He passed that car off as his own work, entered Zero-Yon, and took the No. 1 spot in Japan.{p}And when anyone looked faster than him, he played dirty behind the scenes so they'd never win.{p}On top of that, he spread the rumor that the Champ lost to an American and ran away.",
    "list": false,
    "max": 320,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6D0A",
    "jp": "そうだろ　このクズ野郎！{eom}",
-   "en": "",
+   "en": "Isn't that right, you scumbag?!",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6D1B",
    "jp": "てめえ　ついこの間までオレのことを{br}尊敬していますなんて言ってやがったクセに{eom}",
-   "en": "",
+   "en": "You were going around saying how much you respected me just the other day!",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6D48",
    "jp": "オレが尊敬するのはな　Ｎｏ．１の男だけだ{br}てめえの様な　負け犬じゃねえ！{eom}",
-   "en": "",
+   "en": "The only man I respect is No. 1. Not a loser like you!",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6D75",
    "jp": "この野郎　オレが負け犬かどうか{br}思い知らせてやる！{br}スタートラインにつけ！{eom}",
-   "en": "",
+   "en": "You punk! I'll show you who's a loser! Get to the starting line!",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6DA3",
    "jp": "望むところだ{br}オレに負けて観客の前でハジをさらしやがれ{eom}",
-   "en": "",
+   "en": "Bring it on! Go ahead and lose to me in front of the whole crowd!",
    "list": false,
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6DC6",
    "jp": "大輔　やったな！{eom}",
-   "en": "",
+   "en": "Daisuke, you did it!",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6DD3",
    "jp": "このオレがこんな小僧に負けるとは・・・{eom}",
-   "en": "",
+   "en": "I can't believe I lost to a punk kid like him...",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6DEC",
    "jp": "てめえの敗因は　チャンプの車を{br}使いこなせなかったことだ{br}もっとも　他人の車だから仕方ないがな{eom}",
-   "en": "",
+   "en": "You lost because you couldn't handle the Champ's car. Not that it's surprising, since it's someone else's.",
    "list": false,
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6E27",
    "jp": "{c05}　がんばれよ{br}チャンプは速いぞ　あの人は本物だ！{eom}",
-   "en": "",
+   "en": "Good luck, {c05}. The Champ is fast. He's the real deal!",
    "list": false,
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6E47",
    "jp": "わかってるよ　お前の分までがんばるぜ！{eom}",
-   "en": "",
+   "en": "I know. I'll win this one for you too!",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6E5F",
    "jp": "またいずれ　勝負しようぜ！{eom}",
-   "en": "",
+   "en": "Let's race again sometime!",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6E71",
    "jp": "彼　いい人ね{eom}",
-   "en": "",
+   "en": "He's a good guy.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6E7C",
    "jp": "ああ　オレのライバルだからな{eom}",
-   "en": "",
+   "en": "Yeah. He's my rival, after all.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6E8D",
    "jp": "今度はオレの番だ！{br}負けられねえぜ　あいつが見てるからな！{eom}",
-   "en": "",
+   "en": "Now it's my turn! I can't lose, not with him watching!",
    "list": false,
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6EB2",
    "jp": "{c05}さん{br}本日のレースも前回と同様{br}先に３勝した方が日本一となります{eom}",
-   "en": "",
+   "en": "{c05}, today's race is the same as last time. The first to win three becomes No. 1 in Japan.",
    "list": false,
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6EE2",
    "jp": "わかりました{eom}",
-   "en": "",
+   "en": "Got it.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6EEB",
    "jp": "じゃあ　がんばってください{eom}",
-   "en": "",
+   "en": "Well then, good luck.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6EFB",
    "jp": "おはよう　{c05}君{br}作戦はこの間と同じよ　最初の２回は{br}あまりパワーを上げないでいくわ{eom}",
-   "en": "",
+   "en": "Morning, {c05}. Same plan as before. For the first two races, we hold back on the power.",
    "list": false,
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6F30",
    "jp": "わかった{eom}",
-   "en": "",
+   "en": "Got it.",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6F37",
    "jp": "今日こそは勝ちましょうね！{eom}",
-   "en": "",
+   "en": "Let's win it this time!",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6F4A",
    "jp": "{c06}回戦を始めます{br}スタートラインについてください{eom}",
-   "en": "",
+   "en": "Round {c06} is about to begin. Please take your place at the starting line.",
    "list": false,
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6F68",
    "jp": "よし　行くぜ！{eom}",
-   "en": "",
+   "en": "All right, here I go!",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6F73",
    "jp": "がんばってね！{eom}",
-   "en": "",
+   "en": "Good luck!",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6F7D",
    "jp": "やったぜ！{eom}",
-   "en": "",
+   "en": "All right!",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6F85",
    "jp": "この調子よ{br}これで何とかなるわ{eom}",
-   "en": "",
+   "en": "Keep it up. We just might pull this off.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6F9A",
    "jp": "ま　負けた・・・{eom}",
-   "en": "",
+   "en": "I-I lost...",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6FA6",
    "jp": "負けて当然でしょ{br}まだフルパワーにしてないのよ{eom}",
-   "en": "",
+   "en": "Of course you lost. We haven't gone to full power yet.",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6FC3",
    "jp": "まゆみ！{br}勝ったぞ！！{eom}",
-   "en": "",
+   "en": "Mayumi! I won!!",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6FD2",
    "jp": "よろこぶのはまだ早いわ{br}次からはフルパワーでいくわよ{br}運転ミスに気をつけて{eom}",
-   "en": "",
+   "en": "Don't celebrate yet. From now on, it's full power. Watch out for driving mistakes.",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F6FFF",
    "jp": "くそっ！{br}勝てねえ・・・{eom}",
-   "en": "",
+   "en": "Dammit! I can't win...",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F700F",
    "jp": "おちついて！{br}次からフルパワーでいくわ{br}ミスさえしなければ　きっと勝てるわよ{eom}",
-   "en": "",
+   "en": "Calm down! We're going full power from now on. As long as you don't make mistakes, you'll win.",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F703A",
    "jp": "やったぜ　すげえパワーだ{br}これなら負けないよ{eom}",
-   "en": "",
+   "en": "All right! What power! There's no way I can lose now!",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F7054",
    "jp": "油断は大敵よ{br}少しのミスが命とりになるわ{eom}",
-   "en": "",
+   "en": "Don't get cocky. The slightest mistake could cost you everything.",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F7071",
    "jp": "チャンプはすごいよ{br}こっちはフルパワーだってのに・・・{eom}",
-   "en": "",
+   "en": "The Champ is incredible... Even with full power...",
    "list": false,
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F708F",
    "jp": "弱気にならないで{br}落ちついて運転すれば　きっと勝てるわ{eom}",
-   "en": "",
+   "en": "Don't lose heart. If you drive calmly, you'll win.",
    "list": false,
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F70B3",
    "jp": "よし　タイにもどしたぞ　これで２勝２敗だ{br}次勝てば日本一だぞ！{eom}",
-   "en": "",
+   "en": "All right, we're tied up! Two wins, two losses! Win the next one and I'm No. 1 in Japan!",
    "list": false,
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F70DC",
    "jp": "泣いても笑っても　次が最後よ{br}くいのないようにがんばって！{eom}",
-   "en": "",
+   "en": "Win or lose, the next one's the last. Give it everything you've got, no regrets!",
    "list": false,
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F7101",
    "jp": "やべえ　２勝２敗になっちまった{eom}",
-   "en": "",
+   "en": "Crap, it's two wins, two losses...",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F7115",
    "jp": "泣いても笑っても　次が最後よ{br}くいのないようにがんばって！{eom}",
-   "en": "",
+   "en": "Win or lose, the next one's the last. Give it everything you've got, no regrets!",
    "list": false,
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F713A",
    "jp": "か　勝った・・・{eom}",
-   "en": "",
+   "en": "I... I won...",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F7146",
    "jp": "おめでとう　{c05}君{br}とっても　かっこ良かったわ{eom}",
-   "en": "",
+   "en": "Congratulations, {c05}! You were so cool out there.",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F7161",
    "jp": "オレ・・・{br}勝ったんだよな{eom}",
-   "en": "",
+   "en": "I... I really won, didn't I?",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F7172",
    "jp": "そうよ　あなたが日本一よ{eom}",
-   "en": "",
+   "en": "That's right. You're No. 1 in Japan.",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F7184",
    "jp": "し　信じられねえ・・・{eom}",
-   "en": "",
+   "en": "I-I can't believe it...",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F7193",
    "jp": "おめでとう　{c05}君！{br}まさか日本に　これほどの男がいるとは{br}思わなかったよ{end}車も運転もすばらしかった{eom}",
-   "en": "",
+   "en": "Congratulations, {c05}! I never imagined there was a man like you in Japan.{p}Your car and your driving were both magnificent.",
    "list": false,
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F71D0",
    "jp": "チャンプがチューナーを探せって{br}言ってくれたおかげですよ{eom}",
-   "en": "",
+   "en": "It's all thanks to you telling me to find a tuner, Champ.",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F71F1",
    "jp": "君のチューナーって？{eom}",
-   "en": "",
+   "en": "Who's your tuner?",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F71FF",
    "jp": "私です{eom}",
-   "en": "",
+   "en": "I am.",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F7206",
    "jp": "まゆみちゃん　君だったのか{eom}",
-   "en": "",
+   "en": "Mayumi... So it was you.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F7217",
    "jp": "あの・・・{br}まゆみとチャンプは{br}どういう関係なんですか？{eom}",
-   "en": "",
+   "en": "Um... What's the connection between Mayumi and you, Champ?",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F7238",
    "jp": "君　彼女から何も聞いていないのかい？{end}まだオレがアメリカに行く前{br}ゼロヨンには四天王というのがいてね{br}その中に松永麻美という女がいたんだ{end}たった８００ｃｃの車で{br}日本ランキング３位までいった{br}すごい女だった{end}その車をチューンしたのが{br}彼女の妹　まゆみちゃんだよ{end}彼女は当時　弱冠１５才で{br}日本ランキング３位の車をチューンした{br}天才だよ{eom}",
-   "en": "",
+   "en": "She hasn't told you anything?{p}Before I went to America, Zero-Yon had its Big Four. One of them was a woman, Asami Matsunaga.{p}She made it to No. 3 in Japan in a car with only 800cc. An amazing woman.{p}And the one who tuned that car was her little sister, Mayumi.{p}At just 15, she tuned a car ranked No. 3 in Japan. A genius.",
    "list": false,
    "max": 212,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F730C",
    "jp": "でも　どうしてオレの車を？{eom}",
-   "en": "",
+   "en": "But why my car?",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F731D",
    "jp": "私ね　どうしても私のチューンした車で{br}チャンプに勝ちたかったの{br}アメリカにまでついて行って研究したわ{end}そして　チューンの腕を上げて帰ってきたら{br}お姉ちゃんはゼロヨンをやめてたの{end}それで　新しいドライバーを探してたときに{br}親友のリツコに　あなたのこと{br}聞いたってわけ{end}そのおかげで夢がかなったわ{br}{c05}君　どうもありがとう{eom}",
-   "en": "",
+   "en": "I wanted so badly to beat the Champ with a car I tuned. I even followed him to America to study.{p}But when I came back with better tuning skills, my sister had quit Zero-Yon.{p}So I was looking for a new driver, and my best friend Ritsuko told me about you.{p}Thanks to you, my dream came true. Thank you, {c05}.",
    "list": false,
    "max": 182,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F73D3",
    "jp": "ありがとうって・・・{br}何か複雑な心境だなあ{br}自分の力で勝ったんじゃないみたいな・・・{eom}",
-   "en": "",
+   "en": "Thank you...? I've got mixed feelings. It's like I didn't win on my own...",
    "list": false,
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F7409",
    "jp": "何言ってんだよ{br}君は実力で勝ったんだ{end}この戦いでの君の走りはすごかった{br}オレが君の車を運転しても{br}あのタイムは出せなかったかもしれない{eom}",
-   "en": "",
+   "en": "What are you talking about? You won on your own skill.{p}Your driving in this match was incredible. Even if I'd driven your car, I might not have matched those times.",
    "list": false,
    "max": 85,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F745E",
    "jp": "そうよ　あなたは自分の力で勝ったのよ{br}私はその手助けをしたにすぎないわ{end}今日の　{c05}君{br}ステキだったわ{end}あなたが日本一よ{br}ゼロヨンチャンプなのよ！{eom}",
-   "en": "",
+   "en": "That's right. You won by your own power. All I did was help.{p}You were wonderful today, {c05}.{p}You're No. 1 in Japan. You're the Zero-Yon Champ!",
    "list": false,
    "max": 90,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F74B8",
    "jp": "さあ　手を振って歓声にこたえるんだ{br}君が新しいチャンプだ！{eom}",
-   "en": "",
+   "en": "Now, wave to the crowd and answer their cheers. You're the new Champ!",
    "list": false,
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F74DE",
    "jp": "オレが・・・　チャンプ・・・・？{eom}",
-   "en": "",
+   "en": "Me... the Champ...?",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F74F1",
    "jp": "うおおおおおおおお{eom}",
-   "en": "",
+   "en": "WOOOOOOOOOOOOO!",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F74FD",
    "jp": "くそー　完敗だ{br}チャンプはすげえよ　すごすぎる・・・{eom}",
-   "en": "",
+   "en": "Dammit, I got crushed... The Champ is amazing... Way too amazing...",
    "list": false,
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F751C",
    "jp": "{c05}君・・・{eom}",
-   "en": "",
+   "en": "{c05}...",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F7525",
    "jp": "だからこそ　オレは勝ちたい！{end}あの　偉大なチャンプに勝つまで{br}何回だって挑戦してやる！{eom}",
-   "en": "",
+   "en": "That's exactly why I want to win!{p}I'll challenge him again and again, until I beat the great Champ!",
    "list": false,
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F755C",
    "jp": "その意気よ{br}私もお手伝いするわ{br}今度こそ　力を合わせて　勝ちましょう！{eom}",
-   "en": "",
+   "en": "That's the spirit. I'll help you. This time, let's join forces and win!",
    "list": false,
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1F758C",
    "jp": "ああ　絶対勝つぜ！！{eom}",
-   "en": "",
+   "en": "Yeah! I'm gonna win, no matter what!!",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
