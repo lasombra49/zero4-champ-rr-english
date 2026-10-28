@@ -19,8 +19,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - DONE 2026-10-28: tone review of all translated tables (20 fixes, work/review/r01-r10), RPG messages 03F87F
     translated. Script complete except the name-entry keyboard 009A9D and 4 junk kana items in 0031C7 (unused).
   - Translate the remaining tables (`python3 tools/batches.py export <TABLE>`; list: `ls script`).
-  - Name-entry keyboard (009A9D) is text: redo for English letters, and the name-entry renderer DMAs 64 bytes per
-    glyph, so VWF letters there get cut (seen as green junk right of ABCDE). Handle with the keyboard rework.
+  - DONE: English name entry (docs/re/name-entry.md). Test route tools/routes/name_ken.txt types "Ken"; name_del.txt DEL+END.
   - Debug tool (phase 2): reach scenes without playing. Routes: `tools/routes/to_name.txt` (cold boot to the
     keyboard; menus ignore input while their text is still printing, so keep the waits).
   - Graphics survey (HUD date/money "月日円", title, menus drawn as tiles).
