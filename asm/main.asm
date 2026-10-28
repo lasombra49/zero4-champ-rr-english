@@ -281,3 +281,4 @@ assert pc() <= $5F9000
 
 incsrc "gen/font.asm"
 incsrc "gen/kbd.asm"        ; name-entry key labels DEL / END (tools/kbdglyphs.py)
+incsrc "gen/hud.asm"        ; HUD labels / YRS RANK YEN, recompressed block $13:874C (tools/hudfont.py)

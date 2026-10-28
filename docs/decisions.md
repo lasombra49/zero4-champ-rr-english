@@ -13,4 +13,5 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D5 | 2026-10-28 | Graphics text left in Japanese | all to English; all but credits; text only | All to English |
 | D6 | 2026-10-28 | Specs and plans | need approval, pre-approved | Pre-approved: work through checkpoints, report at the end / when builds are ready |
 | D7 | 2026-10-28 | Font style | match Shutokou Battle translations; fit this game | Fit this game: font designed to match Zero4's existing UI letters |
+| D9 | 2026-10-28 | HUD labels (16 px tile slots after a number) | month names / ordinals (need code changes, and fixed "th" gives "2th") vs short labels | Claude's call under D6: 月→"/" ("4/10"), 日 blank, 才→"YRS" (flagged abbreviation: 16 px slot), 位→"RANK", 円→"YEN". Revisit if the user wants "Apr 10" / "No. 15" (needs the HUD drawing code) |
 | D8 | 2026-10-28 | Tone and terminology | (user request) | Period-correct 1994 script: research the series, era and car culture from Japanese sources first; terminology and tone as intended. Binding notes in `docs/style-reference.md`, written to carry over to the RR-Z sequel |
