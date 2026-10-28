@@ -1,0 +1,8 @@
+# boot to title, press start, go into the menus
+1150 -
+6 start
+120 -
+6 start
+120 -
+6 a
+180 -
