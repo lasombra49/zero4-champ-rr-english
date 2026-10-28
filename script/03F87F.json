@@ -5,533 +5,533 @@
   {
    "id": "03F8F5",
    "jp": "装備できません{end}",
-   "en": "",
+   "en": "Can't equip that.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F900",
    "jp": "装備をはずします{end}",
-   "en": "",
+   "en": "Unequipped.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F90C",
    "jp": "{c05}から{br}はずして装備します{end}",
-   "en": "",
+   "en": "Taking it off {c05}{br}and equipping it.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F91D",
    "jp": "{c05}を　{c05}に使った{end}",
-   "en": "",
+   "en": "Used the {c05} on {c05}.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F928",
    "jp": "{c05}が現れた！{end}",
-   "en": "",
+   "en": "{c05} appeared!",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F931",
    "jp": "戦いに敗れた・・・{end}",
-   "en": "",
+   "en": "The party was defeated...",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F93E",
    "jp": "戦いに勝った！{end}",
-   "en": "",
+   "en": "Victory!",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F949",
    "jp": "{c06}の経験値を得た{end}",
-   "en": "",
+   "en": "Gained {c06} EXP.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F957",
    "jp": "{c05}のレベルが上がった{end}",
-   "en": "",
+   "en": "{c05} went up a level!",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F964",
    "jp": "ＨＰが　{c06}ポイント増えた{end}",
-   "en": "",
+   "en": "HP went up by {c06}.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F973",
    "jp": "ＭＰが　{c06}ポイント増えた{end}",
-   "en": "",
+   "en": "MP went up by {c06}.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F982",
    "jp": "力が　{c06}上がった{end}",
-   "en": "",
+   "en": "Strength went up by {c06}.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F98E",
    "jp": "体力が　{c06}上がった{end}",
-   "en": "",
+   "en": "Stamina went up by {c06}.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F99C",
    "jp": "素早さが　{c06}上がった{end}",
-   "en": "",
+   "en": "Agility went up by {c06}.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F9AB",
    "jp": "ボーナス　{c06}円がもらえる{end}",
-   "en": "",
+   "en": "Bonus: {c06} yen.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F9BA",
    "jp": "やったぜ！{end}",
-   "en": "",
+   "en": "All right!",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F9C1",
    "jp": "こいつがこのビルのボスだったんだな{end}",
-   "en": "",
+   "en": "So that was the boss of this building.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F9D4",
    "jp": "おそろしい奴だったぜ・・・{end}",
-   "en": "",
+   "en": "That was one scary dude...",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F9E4",
    "jp": "ところで　この携帯電話　どうしよう{end}",
-   "en": "",
+   "en": "Now what do I do with this cell phone?",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F9FB",
    "jp": "とりあえず　仲間全員の電話番号聞いとこ{end}",
-   "en": "",
+   "en": "Guess I'll get everybody's phone numbers.",
    "list": false,
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FA19",
    "jp": "こいつがこのビルのボスだったんじゃのう{end}",
-   "en": "",
+   "en": "So that was the boss of this building.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FA2E",
    "jp": "こいつがこのビルのボスだったのね{end}",
-   "en": "",
+   "en": "So that was the boss of this building!",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FA40",
    "jp": "携帯電話なんて手に入れちゃったけど・・・{end}",
-   "en": "",
+   "en": "So we got our hands on a cell phone...",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FA5C",
    "jp": "わしら全員の電話番号を教えとこう{end}",
-   "en": "",
+   "en": "Let us give you all our phone numbers.",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FA75",
    "jp": "何かあったら呼んでくれ{end}",
-   "en": "",
+   "en": "Call on us if anything comes up.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FA84",
    "jp": "私達全員の電話番号を教えとくわ{end}",
-   "en": "",
+   "en": "We'll give you all our phone numbers.",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FA9E",
    "jp": "何かあったら私達を呼んで{end}",
-   "en": "",
+   "en": "If anything comes up, call us.",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FAB0",
    "jp": "何かあったらって？{end}",
-   "en": "",
+   "en": "\"If anything comes up\"?",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FABC",
    "jp": "じつはな　この九龍ビルよりも{end}",
-   "en": "",
+   "en": "In truth, more fearsome than this Kowloon Building...",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FACE",
    "jp": "おそろしいダンジョンがあるって話なんじゃ{end}",
-   "en": "",
+   "en": "...there is said to be another dungeon.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FAE5",
    "jp": "じつはね　この九龍ビルよりも{end}",
-   "en": "",
+   "en": "Thing is, even scarier than this Kowloon Building...",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FAF7",
    "jp": "おそろしいダンジョンがあるって話なのよ{end}",
-   "en": "",
+   "en": "...there's supposed to be another dungeon.",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FB0D",
    "jp": "そんなバカな・・・{end}",
-   "en": "",
+   "en": "No way...",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FB18",
    "jp": "もしもあったらおまえ１人じゃ無理じゃ{end}",
-   "en": "",
+   "en": "Should it exist, you could not manage it alone.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FB2F",
    "jp": "その時は　携帯電話でわしらを呼ぶといい{end}",
-   "en": "",
+   "en": "When that time comes, call us on the cell phone.",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FB4A",
    "jp": "もしもあったらあなた１人じゃ無理でしょ{end}",
-   "en": "",
+   "en": "If it's real, you can't do it all by yourself.",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FB62",
    "jp": "そんなときには携帯電話で私達を呼んで{end}",
-   "en": "",
+   "en": "When that happens, call us on the cell phone.",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FB7D",
    "jp": "ああ　そんときはよろしく{end}",
-   "en": "",
+   "en": "Yeah. I'll be counting on you.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FB8B",
    "jp": "　　　　　　　港ビル　{c06}階{end}",
-   "en": "",
+   "en": "Harbor Building, {c06}F",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FB9C",
    "jp": "　　　　　　九龍ビル　{c06}階{end}",
-   "en": "",
+   "en": "Kowloon Building, {c06}F",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FBAE",
    "jp": "　　　　魔のダンジョン　地下{c06}階{end}",
-   "en": "",
+   "en": "Demon Dungeon, B{c06}",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FBC4",
    "jp": "{c05}を　手に入れた{end}",
-   "en": "",
+   "en": "Got the {c05}.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FBD0",
    "jp": "{c05}を　見つけたが{br}これ以上　アイテムは　もてない{end}",
-   "en": "",
+   "en": "Found the {c05},{br}but you can't carry any more items.",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FBED",
    "jp": "どれかを　捨ててください{end}",
-   "en": "",
+   "en": "Please throw something away.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FBFC",
    "jp": "すでに　開けてある{end}",
-   "en": "",
+   "en": "It's already been opened.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FC08",
    "jp": "{c05}を　捨てて{br}{c05}を　手に入れた{end}",
-   "en": "",
+   "en": "Threw away the {c05}{br}and got the {c05}.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FC1C",
    "jp": "その階はエレベーターが封印されているので{br}いけません。階段でいってください。{end}",
-   "en": "",
+   "en": "The elevator to that floor is sealed.{br}Please take the stairs.",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FC49",
    "jp": "{c05}を　捨てた{end}",
-   "en": "",
+   "en": "Threw away the {c05}.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FC52",
    "jp": "{c05}を　{c05}にかけた{end}",
-   "en": "",
+   "en": "Used the {c05} on {c05}.",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FC5C",
    "jp": "あんたも　ひまだねー{br}よくやるよ　まったく　まいった　まいった{end}",
-   "en": "",
+   "en": "You've got way too much free time.{br}Man, you did it. I give up, I give up!",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FC7D",
    "jp": "{c05}　ひとりでいいですか？{end}",
-   "en": "",
+   "en": "Go with just {c05}?",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FC8B",
    "jp": "{c05}{sp2}{c05}の{br}２人パーティーで　いいですか？{end}",
-   "en": "",
+   "en": "{c05} and {c05}:{br}is this party of two OK?",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FCA2",
    "jp": "{c05}{sp2}{c05}{sp2}{c05}の{br}３人パーティーで　いいですか？{end}",
-   "en": "",
+   "en": "{c05}, {c05} and {c05}:{br}is this party of three OK?",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FCBB",
    "jp": "トータルボーナス　{c06}円{end}",
-   "en": "",
+   "en": "Total bonus: {c06} yen",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FCC9",
    "jp": "{c06}円を　手に入れた{end}",
-   "en": "",
+   "en": "Got {c06} yen.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FCD7",
    "jp": "{c05}は　{c05}を連れて{br}病院に行った{end}",
-   "en": "",
+   "en": "{c05} took {c05}{br}to the hospital.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FCEC",
    "jp": "{c05}は　{c05}達を連れて{br}病院に行った{end}",
-   "en": "",
+   "en": "{c05} took {c05} and the gang{br}to the hospital.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FD03",
    "jp": "　　　　全員　無事だった{end}",
-   "en": "",
+   "en": "Everyone came through all right.",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03FD15",
    "jp": "　　　　ＧＡＭＥ　ＯＶＥＲ{end}",
-   "en": "",
+   "en": "GAME OVER",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

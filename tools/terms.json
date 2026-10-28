@@ -10,7 +10,8 @@
   "\\bsmartphone|\\btext(ed|ing)? (me|you|her|him)\\b|\\bonline\\b|\\binternet\\b|\\be-?mail\\b": "not in 1994 (a cell phone is: 携帯電話 is in the game)",
   "-(san|kun|chan|sama|senpai|sensei)\\b": "honorifics dropped (D1)",
   "\\bmission\\b": "ミッション = transmission; check the JP if this fires",
-  "\\bdrift king\\b": "anachronistic title"
+  "\\bdrift king\\b": "anachronistic title",
+  " / ": "review_dump.py shows {br} as ' / ': write {br}, never a literal slash-with-spaces"
  },
  "allow": ["017248"],
  "_allow": "ids checked by hand: 017248 says 'race' for ゼロヨン in a run of Zero-Yon lines",
