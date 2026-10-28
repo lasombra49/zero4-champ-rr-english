@@ -5,56 +5,56 @@
   {
    "id": "003857",
    "jp": "はい{br}",
-   "en": "",
+   "en": "Yes",
    "list": true,
    "max": 3,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00385A",
    "jp": "いいえ{br}",
-   "en": "",
+   "en": "No",
    "list": true,
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00385E",
    "jp": "買う{br}",
-   "en": "",
+   "en": "Buy",
    "list": true,
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003862",
    "jp": "買わない{br}",
-   "en": "",
+   "en": "Don't buy",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003868",
    "jp": "入る{br}",
-   "en": "",
+   "en": "Go in",
    "list": true,
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00386C",
    "jp": "入らない{br}",
-   "en": "",
+   "en": "Stay out",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

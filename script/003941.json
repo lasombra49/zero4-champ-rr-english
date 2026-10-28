@@ -5,65 +5,65 @@
   {
    "id": "00394F",
    "jp": "Ａ{c05}{br}",
-   "en": "",
+   "en": "A{c05}",
    "list": true,
    "max": 3,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003952",
    "jp": "Ｂ{c05}{br}",
-   "en": "",
+   "en": "B{c05}",
    "list": true,
    "max": 3,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003955",
    "jp": "Ｃ{c05}{br}",
-   "en": "",
+   "en": "C{c05}",
    "list": true,
    "max": 3,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003958",
    "jp": "Ｄ{c05}{br}",
-   "en": "",
+   "en": "D{c05}",
    "list": true,
    "max": 3,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00395B",
    "jp": "Ｅ{c05}{br}",
-   "en": "",
+   "en": "E{c05}",
    "list": true,
    "max": 3,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00395E",
    "jp": "Ｆ{c05}{br}",
-   "en": "",
+   "en": "F{c05}",
    "list": true,
    "max": 3,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003961",
    "jp": "Ｘ{c05}{br}",
-   "en": "",
+   "en": "X{c05}",
    "list": true,
    "max": 3,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

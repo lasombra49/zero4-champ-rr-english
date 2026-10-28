@@ -14,443 +14,443 @@
   {
    "id": "003486",
    "jp": "警棒{c05}{br}",
-   "en": "",
+   "en": "Baton{c05}",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00348C",
    "jp": "竹刀{c05}{br}",
-   "en": "",
+   "en": "Shinai{c05}",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003492",
    "jp": "木刀{c05}{br}",
-   "en": "",
+   "en": "Bokken{c05}",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003498",
    "jp": "月光の竹光{c05}{br}",
-   "en": "",
+   "en": "Moonlight Fake{c05}",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0034A3",
    "jp": "鉛の剣{c05}{br}",
-   "en": "",
+   "en": "Lead Sword{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0034AA",
    "jp": "露草の剣{c05}{br}",
-   "en": "",
+   "en": "Indigo Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0034B3",
    "jp": "一斤の剣{c05}{br}",
-   "en": "",
+   "en": "Blush Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0034BC",
    "jp": "木賊の剣{c05}{br}",
-   "en": "",
+   "en": "Horsetail Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0034C5",
    "jp": "山吹の剣{c05}{br}",
-   "en": "",
+   "en": "Marigold Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0034CE",
    "jp": "青磁の剣{c05}{br}",
-   "en": "",
+   "en": "Celadon Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0034D7",
    "jp": "雌黄の剣{c05}{br}",
-   "en": "",
+   "en": "Orpiment Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0034E0",
    "jp": "銀の剣{c05}{br}",
-   "en": "",
+   "en": "Silver Sword{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0034E7",
    "jp": "常盤の剣{c05}{br}",
-   "en": "",
+   "en": "Pine Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0034F0",
    "jp": "柳の剣{c05}{br}",
-   "en": "",
+   "en": "Willow Sword{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0034F7",
    "jp": "茜の剣{c05}{br}",
-   "en": "",
+   "en": "Madder Sword{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0034FE",
    "jp": "東雲の剣{c05}{br}",
-   "en": "",
+   "en": "Dawn Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003507",
    "jp": "空五倍子の剣{c05}{br}",
-   "en": "",
+   "en": "Gallnut Sword{c05}",
    "list": true,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003514",
    "jp": "琥珀の剣{c05}{br}",
-   "en": "",
+   "en": "Amber Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00351D",
    "jp": "珊瑚の剣{c05}{br}",
-   "en": "",
+   "en": "Coral Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003526",
    "jp": "紫苑の剣{c05}{br}",
-   "en": "",
+   "en": "Aster Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00352F",
    "jp": "ラピスラズリ{c05}{br}",
-   "en": "",
+   "en": "Lapis Lazuli{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003537",
    "jp": "滅紫の剣{c05}{br}",
-   "en": "",
+   "en": "Dusk Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003540",
    "jp": "漆黒の剣{c05}{br}",
-   "en": "",
+   "en": "Jet Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003549",
    "jp": "かしの杖{c05}{br}",
-   "en": "",
+   "en": "Oak Staff{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003550",
    "jp": "チタンの杖{c05}{br}",
-   "en": "",
+   "en": "Titanium Staff{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003558",
    "jp": "睡魔の杖{c05}{br}",
-   "en": "",
+   "en": "Sleep Staff{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003561",
    "jp": "身代わりの杖{c05}{br}",
-   "en": "",
+   "en": "Decoy Staff{c05}",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00356C",
    "jp": "風神の杖{c05}{br}",
-   "en": "",
+   "en": "Wind God Staff{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003575",
    "jp": "雷神の杖{c05}{br}",
-   "en": "",
+   "en": "Thunder Staff{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00357E",
    "jp": "戦いの杖{c05}{br}",
-   "en": "",
+   "en": "Battle Staff{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003586",
    "jp": "天命の杖{c05}{br}",
-   "en": "",
+   "en": "Destiny Staff{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00358F",
    "jp": "ライトアクス{c05}{br}",
-   "en": "",
+   "en": "Light Axe{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003597",
    "jp": "ヘヴィアクス{c05}{br}",
-   "en": "",
+   "en": "Heavy Axe{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00359F",
    "jp": "匠の斧{c05}{br}",
-   "en": "",
+   "en": "Master's Axe{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0035A6",
    "jp": "ブラッディアクス{c05}{br}",
-   "en": "",
+   "en": "Bloody Axe{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0035B0",
    "jp": "鉄の棒{c05}{br}",
-   "en": "",
+   "en": "Iron Rod{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0035B7",
    "jp": "鬼の金棒{c05}{br}",
-   "en": "",
+   "en": "Ogre's Club{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0035C0",
    "jp": "毘沙門金剛棒{c05}{br}",
-   "en": "",
+   "en": "Bishamon Rod{c05}",
    "list": true,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0035CE",
    "jp": "ブーメラン{c05}{br}",
-   "en": "",
+   "en": "Boomerang{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0035D5",
    "jp": "カットソーサー{c05}{br}",
-   "en": "",
+   "en": "Cut Saucer{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0035DE",
    "jp": "ループブーメラン{c05}{br}",
-   "en": "",
+   "en": "Loop Blade{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0035E8",
    "jp": "ジャックナイフ{c05}{br}",
-   "en": "",
+   "en": "Jackknife{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0035F1",
    "jp": "コンバットナイフ{c05}{br}",
-   "en": "",
+   "en": "Combat Knife{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0035FB",
    "jp": "アイスダガー{c05}{br}",
-   "en": "",
+   "en": "Ice Dagger{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003603",
    "jp": "鉄の爪{c05}{br}",
-   "en": "",
+   "en": "Iron Claw{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00360A",
    "jp": "フィーバークロウ{c05}{br}",
-   "en": "",
+   "en": "Fever Claw{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003614",
    "jp": "メリケンサック{c05}{br}",
-   "en": "",
+   "en": "Brass Knuckles{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00361D",
    "jp": "シルバーナックル{c05}{br}",
-   "en": "",
+   "en": "Silver Knuckles{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003627",
    "jp": "フレイムナックル{c05}{br}",
-   "en": "",
+   "en": "Flame Knuckles{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003631",
@@ -500,119 +500,119 @@
   {
    "id": "003640",
    "jp": "固い帽子{c05}{br}",
-   "en": "",
+   "en": "Hard Hat{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003649",
    "jp": "ドル箱３０００{c05}{br}",
-   "en": "",
+   "en": "Ball Box 3000{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003653",
    "jp": "アルミの半ヘル{c05}{br}",
-   "en": "",
+   "en": "Half Helmet{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00365D",
    "jp": "ドル箱５０００{c05}{br}",
-   "en": "",
+   "en": "Ball Box 5000{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003667",
    "jp": "チタンキャップ{c05}{br}",
-   "en": "",
+   "en": "Titanium Cap{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003670",
    "jp": "金のカチューシャ{c05}{br}",
-   "en": "",
+   "en": "Gold Headband{c05}",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00367B",
    "jp": "ハゲランス{c05}{br}",
-   "en": "",
+   "en": "Baldy Lance{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003682",
    "jp": "ダイヤのティアラ{c05}{br}",
-   "en": "",
+   "en": "Diamond Tiara{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00368C",
    "jp": "エアバック帽{c05}{br}",
-   "en": "",
+   "en": "Airbag Hat{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003695",
    "jp": "ゼロヨンメット{c05}{br}",
-   "en": "",
+   "en": "Zero-Yon Helm{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00369E",
    "jp": "ドル箱１００００{c05}{br}",
-   "en": "",
+   "en": "Ball Box 10000{c05}",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0036A9",
    "jp": "忍者頭巾{c05}{br}",
-   "en": "",
+   "en": "Ninja Hood{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0036B3",
    "jp": "カーボンヘルム{c05}{br}",
-   "en": "",
+   "en": "Carbon Helm{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0036BC",
@@ -635,200 +635,200 @@
   {
    "id": "0036C2",
    "jp": "腰痛コルセット{c05}{br}",
-   "en": "",
+   "en": "Back Brace{c05}",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0036CD",
    "jp": "負け犬ジャージ{c05}{br}",
-   "en": "",
+   "en": "Loser Sweats{c05}",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0036D8",
    "jp": "メタルの革ジャン{c05}{br}",
-   "en": "",
+   "en": "Metal Jacket{c05}",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0036E3",
    "jp": "ピンクのガーター{c05}{br}",
-   "en": "",
+   "en": "Pink Garter{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0036ED",
    "jp": "ラメ入りの腹巻{c05}{br}",
-   "en": "",
+   "en": "Glitter Wrap{c05}",
    "list": true,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0036F9",
    "jp": "くさりかたびら{c05}{br}",
-   "en": "",
+   "en": "Chain Shirt{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003702",
    "jp": "Ｔバックの水着{c05}{br}",
-   "en": "",
+   "en": "Thong Swimsuit{c05}",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00370D",
    "jp": "防護服{c05}{br}",
-   "en": "",
+   "en": "Hazmat Suit{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003715",
    "jp": "ボディスーツ{c05}{br}",
-   "en": "",
+   "en": "Bodysuit{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00371D",
    "jp": "鉄のプロテクター{c05}{br}",
-   "en": "",
+   "en": "Iron Protector{c05}",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003728",
    "jp": "黒いレオタード{c05}{br}",
-   "en": "",
+   "en": "Black Leotard{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003732",
    "jp": "ファイバースーツ{c05}{br}",
-   "en": "",
+   "en": "Fiber Suit{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00373C",
    "jp": "ケプラーのコート{c05}{br}",
-   "en": "",
+   "en": "Kevlar Coat{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003746",
    "jp": "防弾チョッキ{c05}{br}",
-   "en": "",
+   "en": "Flak Vest{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003750",
    "jp": "レーシングスーツ{c05}{br}",
-   "en": "",
+   "en": "Racing Suit{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00375A",
    "jp": "天使の白衣{c05}{br}",
-   "en": "",
+   "en": "Angel's Whites{c05}",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003765",
    "jp": "ジュリアナ衣装{c05}{br}",
-   "en": "",
+   "en": "Juliana's Dress{c05}",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003770",
    "jp": "アジャリのけさ{c05}{br}",
-   "en": "",
+   "en": "Abbot's Robe{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003779",
    "jp": "くノ一の服{c05}{br}",
-   "en": "",
+   "en": "Kunoichi Garb{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003782",
    "jp": "アスベストの背広{c05}{br}",
-   "en": "",
+   "en": "Asbestos Suit{c05}",
    "list": true,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00378E",
    "jp": "カーボンアーマー{c05}{br}",
-   "en": "",
+   "en": "Carbon Armor{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003798",
    "jp": "チェーンメイル{c05}{br}",
-   "en": "",
+   "en": "Chain Mail{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0037A1",
@@ -860,74 +860,74 @@
   {
    "id": "0037AA",
    "jp": "木の盾{c05}{br}",
-   "en": "",
+   "en": "Wood Shield{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0037B1",
    "jp": "アルミの盾{c05}{br}",
-   "en": "",
+   "en": "Aluminum Shield{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0037B9",
    "jp": "鋼鉄の盾{c05}{br}",
-   "en": "",
+   "en": "Steel Shield{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0037C2",
    "jp": "チタンの盾{c05}{br}",
-   "en": "",
+   "en": "Titanium Shield{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0037CA",
    "jp": "セラミックの盾{c05}{br}",
-   "en": "",
+   "en": "Ceramic Shield{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0037D4",
    "jp": "カーボンシールド{c05}{br}",
-   "en": "",
+   "en": "Carbon Shield{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0037DE",
    "jp": "ラフィットの盾{c05}{br}",
-   "en": "",
+   "en": "Lafite Shield{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0037E8",
    "jp": "パワーシールド{c05}{br}",
-   "en": "",
+   "en": "Power Shield{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0037F1",
@@ -950,65 +950,65 @@
   {
    "id": "0037F7",
    "jp": "栄養ドリンク{c05}{br}",
-   "en": "",
+   "en": "Energy Drink{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003801",
    "jp": "きず薬{c05}{br}",
-   "en": "",
+   "en": "Salve{c05}",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003807",
    "jp": "魔法の薬{c05}{br}",
-   "en": "",
+   "en": "Magic Potion{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003810",
    "jp": "ソニアのつゆ{c05}{br}",
-   "en": "",
+   "en": "Sonia Dew{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003818",
    "jp": "ソニアの葉{c05}{br}",
-   "en": "",
+   "en": "Sonia Leaf{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003820",
    "jp": "ソニアのたね{c05}{br}",
-   "en": "",
+   "en": "Sonia Seed{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003828",
    "jp": "センナの実{c05}{br}",
-   "en": "",
+   "en": "Senna Fruit{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003830",
@@ -1040,20 +1040,20 @@
   {
    "id": "003839",
    "jp": "金のさかずき{c05}{br}",
-   "en": "",
+   "en": "Gold Cup{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003842",
    "jp": "銀のさかずき{c05}{br}",
-   "en": "",
+   "en": "Silver Cup{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
