@@ -273,6 +273,83 @@ VwfDraw:                    ; A8 X8. In: glyph in $06C0 (left col 32 B) / $06E0 
 .done:
     jml $00DCD6             ; an RTS in bank $00 (the routine was JSR'd)
 
+; ---------------------------------------------------------------------------------------------------------------
+; HUD month name (D9 revised): the month field calls the game's number drawer $02:8125 with 3 dummy digits at
+; columns 2-4, then overwrites the 3x2 tile words it queued in its buffer with the month's letters (digit
+; style, palette 0 | $0B like the digits). Buffer = ($2F:$2E before the call) * 2 in bank $7E/$7F: top row,
+; then the bottom row count*2 bytes later (docs/re/graphics.md, HUD). Month = BCD $1780 (01-12).
+MonthDraw:                  ; A8 X8, called with JSL in place of the month's JSL $028125
+    lda $2F
+    pha
+    lda $2E
+    pha
+    lda #$42                ; VRAM $4A42: row 18, column 2
+    sta $00
+    lda #$03
+    sta $02
+    lda #$01                ; non-zero dummy digits (the drawer blanks leading zeros)
+    sta $F0
+    sta $F1
+    sta $F2
+    jsl $028125
+    pla
+    asl a
+    sta $03
+    pla
+    rol a
+    sta $04
+    lda #$3F
+    rol a
+    sta $05                 ; [$03] = top row of this field's buffer
+    lda.l $001780           ; BCD month -> 0..11
+    and #$0F
+    sta $06
+    lda.l $001780
+    and #$F0
+    beq +
+    lda #10
++   clc
+    adc $06
+    dec a
+    cmp #12
+    bcc +
+    lda #$00                ; out of range: show JAN rather than garbage
++   sta $06
+    asl a
+    adc $06                 ; *3 (carry clear: a <= 22)
+    tax
+    lda #$21
+    ora $0B
+    sta $07                 ; high byte: tile bit 8, priority, palette 0 (+4 when the game highlights it)
+    ldy #$00
+.top:
+    lda.l MonthTiles,x
+    sta [$03],y
+    iny
+    lda $07
+    sta [$03],y
+    iny
+    inx
+    cpy #$06
+    bcc .top
+    dex
+    dex
+    dex
+.bot:
+    lda.l MonthTiles,x
+    inc a                   ; bottom tile = top + 1
+    sta [$03],y
+    iny
+    lda $07
+    sta [$03],y
+    iny
+    inx
+    cpy #$0C
+    bcc .bot
+    rtl
+
+incsrc "gen/hud_months.asm"
+
 Widths:
     incbin "gen/widths.bin"
 Widths2:
@@ -281,4 +358,12 @@ assert pc() <= $5F9000
 
 incsrc "gen/font.asm"
 incsrc "gen/kbd.asm"        ; name-entry key labels DEL / END (tools/kbdglyphs.py)
-incsrc "gen/hud.asm"        ; HUD labels / YRS RANK YEN, recompressed block $13:874C (tools/hudfont.py)
+incsrc "gen/hud.asm"        ; HUD block (labels YRS / NO. / YEN, month letters), relocated (tools/hudfont.py)
+
+; HUD layout hooks (D9 revised): month name via MonthDraw, day one column right, rank digits after "NO."
+org $028034
+    jsl MonthDraw           ; was JSL $028125 for the 2 month digits at $4A41
+org $028049
+    db $46                  ; day: VRAM $4A45 -> $4A46 (columns 6-7)
+org $0280BA
+    db $51                  ; rank: VRAM $4A4F -> $4A51 (columns 17-19, after the NO. label at 15-16)

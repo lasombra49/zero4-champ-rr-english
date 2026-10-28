@@ -12,8 +12,19 @@ Decompressor `$00:89C1` (block pointer `$39-$3B`), per-tile loop `$00:89E9`, mod
   `tools/hudfont.py` (D9), recompressed in place (1064 -> 1024 B).
 - 193648, 1A8022, 1AAA1B, 098B96, 098002, 09836E, 062BDB: seen while booting / entering the opening; not surveyed.
 
-## HUD (date / age / ranking / money bar; verified in-game work/qa/hud2)
-BG3 tilemap row 18-19 at VRAM $9000; each label is 4 tiles (t, t+1 top; t+10, t+11 bottom).
+## HUD (date / age / ranking / money bar; verified in-game work/qa/hud3-5, all months work/qa/months.png)
+- Screen load lists: entries {u16 VRAM word, 24-bit file}, `FF FF` end; the HUD file $13:872A (u8 ?, u8
+  palette count, 32 B palettes, then block 09874C) is listed at $00:D6E0/D6F6/D702 for VRAM $4800. Files
+  decompress back to back into WRAM from $7F:E000 and each uploads from its own output, so a block can grow.
+- The block holds the BG3 32x32 tilemap (bytes 0-0x7FF; rows 18/19 = the bar, rows 30/31 an off-screen copy of
+  the digit table) and tiles $180-$1AF. Labels are 16x16 quads (t, t+1 top; t+10, t+11 bottom).
+- Numbers: $02:8000-$02:8110 call the drawer $02:8125 with digits in $F0.., VRAM in $00/$01 ($4A41 month,
+  $4A45 day, $4A4A age, $4A4F rank, $4A55 money), count in $02, palette bits in $0B. Values are BCD: month
+  $1780, day $1781, age $1782, rank $1784 (hundreds) $1783, money $1787... Digit tiles: table $00:D688 (top),
+  $00:D6A0 (bottom), entry $0A = blank, $0B = small 円 (used elsewhere: shop prices? survey).
+- Patch (D10): MonthDraw (asm/main.asm) writes 3 month letters (new tiles $1B0-$1D5) over the drawer's buffer;
+  day moved to $4A46, rank to $4A51; labels YRS / NO. / YEN in the 才 位 円 quads; file relocated to $5F:A000.
+- Other Japanese tiles in this block: circled 優 ($1A0-$1A1/$1AD-$1AE), ▲▼ ($19F/$1AC), small 円 (entry $0B).
 
 ## Survey (graphics.md of the skill: every tile-drawn Japanese element)
 | Screen | Element | Layer | Source | Status |
