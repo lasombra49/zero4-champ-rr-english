@@ -5,218 +5,218 @@
   {
    "id": "017508",
    "jp": "その本は　もう見たな{eom}",
-   "en": "",
+   "en": "Already looked at that book.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017517",
    "jp": "今度こそゼロヨンのライセンスを取らなきゃな{br}さっそく　取りに行くか{eom}",
-   "en": "",
+   "en": "This time I've gotta get my Zero-Yon license. Let's go get it right away.",
    "list": false,
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017540",
    "jp": "もうちょっとチューンしてからにしよ{eom}",
-   "en": "",
+   "en": "Better tune it up a bit more first.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017554",
    "jp": "あら　また来たの{br}今日こそはがんばってね{eom}",
-   "en": "",
+   "en": "Oh, you're back. Do your best today.",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01756E",
    "jp": "くそっ　しくじったぜ！{br}あと１回負けたら失格か{br}気合い入れていくぜ！{eom}",
-   "en": "",
+   "en": "Dammit, I blew it! One more loss and I'm out! Time to get serious!",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01759A",
    "jp": "このオレが負けるとは・・・{br}くそっ　この次はきっと合格してやるっ！{eom}",
-   "en": "",
+   "en": "I can't believe I lost... Dammit, next time I'll pass for sure!",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0175C2",
    "jp": "やったぜ！{br}この調子でいきゃあいいんだな{br}ちょろいちょろい{eom}",
-   "en": "",
+   "en": "All right! Just keep it up like this. Piece of cake!",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0175E4",
    "jp": "この本は　もう見たけど・・・{eom}",
-   "en": "",
+   "en": "I've already looked at this book, but...",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0175F7",
    "jp": "こ　これは！　ゼロヨンのライセンス！？{eom}",
-   "en": "",
+   "en": "Wh-what's this?! A Zero-Yon license?!",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01760D",
    "jp": "どれどれ{eom}",
-   "en": "",
+   "en": "Let's see...",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017614",
    "jp": "えーっと　フムフム{eom}",
-   "en": "",
+   "en": "Uh, hmm, hmm...",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017620",
    "jp": "・・・・・・・・・・・・・・・・・・・・{br}・・・・・・・・・・・・・・・・・・・・{eom}",
-   "en": "",
+   "en": "....................{br}....................",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01764C",
    "jp": "なるほど{br}そうか　正式なゼロヨンに出場するには{br}ライセンスが必要なのか・・・{eom}",
-   "en": "",
+   "en": "I see... So to enter official Zero-Yon races, you need a license...",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01767B",
    "jp": "ふーん　実さいに走るのか・・・{br}さっそく　取りに行こう{eom}",
-   "en": "",
+   "en": "Huh, you actually have to race for it... Let's go get one right away.",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01769D",
    "jp": "へえ　ここがゼロヨンのサーキットか{br}今いち　客が少ねえなあ・・・{eom}",
-   "en": "",
+   "en": "Huh, so this is the Zero-Yon circuit... Not much of a crowd, though...",
    "list": false,
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0176C3",
    "jp": "ライセンスを取りに来た方ですね{br}前に来られたことは　ありますか？{eom}",
-   "en": "",
+   "en": "You're here for your license, right? Have you been here before?",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0176EB",
    "jp": "いや　今日が初めてなんだ{eom}",
-   "en": "",
+   "en": "No, today's my first time.",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0176FD",
    "jp": "（おお　ナイスバデーな　ねーちゃん）{eom}",
-   "en": "",
+   "en": "(Whoa, now THAT is a nice bod.)",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017712",
    "jp": "じゃ　ライセンスの取り方を説明しますね{end}やり方はとってもカンタン{br}４回中　３回勝てば合格{br}ライセンスがもらえます{end}でも２回負けちゃうとその時点で失格{br}また後日　ということになります{end}そして　これはゼロヨンのレースすべてに{br}共通することだけど{br}フライングは２回で　負けになります{end}それと　ドローは上位ランクの人の{br}勝ちになります{br}あなたは　一番下のランクになります{end}ライセンス取得めざして　がんばってね{br}対戦相手は　すでに抽選で決めてあります{eom}",
-   "en": "",
+   "en": "Then let me explain how to get your license.{p}It's very simple. Win three out of four races, and you pass and get your license.{p}But if you lose twice, you're disqualified on the spot. You'll have to try again another day.{p}And this goes for every Zero-Yon race: two false starts, and you lose.{p}Also, in a draw, the higher-ranked driver wins. You'll be starting at the very bottom rank.{p}Good luck getting your license! Your opponents have already been chosen by lottery.",
    "list": false,
    "max": 267,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01781D",
    "jp": "（うーん　それにしてもナイスバデー）{eom}",
-   "en": "",
+   "en": "(Mmm, what a nice bod, though.)",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017832",
    "jp": "順番が来たみたいです{br}相手の車は　{c05}ですね{br}スタートラインについてください{eom}",
-   "en": "",
+   "en": "Looks like it's your turn. Your opponent's car is the {c05}. Please take your place at the starting line.",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017860",
    "jp": "うおおお　やったぜ！{eom}",
-   "en": "",
+   "en": "Woo-hoo! I did it!",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01786D",
    "jp": "おめでとうございます{br}これで正式なレースに出場できますよ{br}あなたの日本ランキングは３１９位です{end}はい　認定証{br}レースに出場するときは　これに書いてある{br}電話番号に直接申し込んで下さい{eom}",
-   "en": "",
+   "en": "Congratulations! Now you can enter official races. Your Japan ranking is No. 319.{p}Here's your certificate. When you enter a race, sign up directly at the phone number written on it.",
    "list": false,
    "max": 117,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0178E2",
    "jp": "（うーん　まったくナイスバデー）{eom}",
-   "en": "",
+   "en": "(Mmm, a really, REALLY nice bod.)",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

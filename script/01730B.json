@@ -5,29 +5,29 @@
   {
    "id": "017311",
    "jp": "する{br}",
-   "en": "",
+   "en": "Race",
    "list": true,
    "max": 3,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017314",
    "jp": "しない{br}",
-   "en": "",
+   "en": "Pass",
    "list": true,
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017318",
    "jp": "帰る{br}",
-   "en": "",
+   "en": "Leave",
    "list": true,
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

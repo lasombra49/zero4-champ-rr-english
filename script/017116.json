@@ -5,182 +5,182 @@
   {
    "id": "017144",
    "jp": "あら　レースに来たのね{eom}",
-   "en": "",
+   "en": "Oh, you came to race?",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017153",
    "jp": "参加料は　{c06}円よ{br}相手の車を探してあげる{eom}",
-   "en": "",
+   "en": "The entry fee is {c06} yen. I'll find you an opponent.",
    "list": false,
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017172",
    "jp": "やべえ　金がたりない・・・{eom}",
-   "en": "",
+   "en": "Crap, I don't have enough money...",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017183",
    "jp": "相手の車は　{c05}よ{br}勝負する？{eom}",
-   "en": "",
+   "en": "Your opponent's car is the {c05}. Wanna race?",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017199",
    "jp": "じゃあ　他の車を紹介するわ{eom}",
-   "en": "",
+   "en": "Then I'll find you another car.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0171AD",
    "jp": "がんばってね{eom}",
-   "en": "",
+   "en": "Good luck.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0171B6",
    "jp": "やるじゃないの{br}賞金の　{c06}円よ{eom}",
-   "en": "",
+   "en": "Not bad! Here's your prize: {c06} yen.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0171CB",
    "jp": "残念だったわね{eom}",
-   "en": "",
+   "en": "Too bad.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0171D7",
    "jp": "もう１回やるでしょ{eom}",
-   "en": "",
+   "en": "You'll go again, right?",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0171E4",
    "jp": "夜が明けてきたわ{br}今日は　もうおしまいよ{eom}",
-   "en": "",
+   "en": "The sun's coming up. That's it for today.",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0171FF",
    "jp": "また　いらっしゃい{eom}",
-   "en": "",
+   "en": "Come again.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01720B",
    "jp": "アラ　見ない顔ね{br}ゼロヨンしに来たの？{eom}",
-   "en": "",
+   "en": "Well, I don't know your face. Here to run some Zero-Yon?",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017224",
    "jp": "ああ　まあな{eom}",
-   "en": "",
+   "en": "Yeah, something like that.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01722D",
    "jp": "ここのルールを知ってる？{eom}",
-   "en": "",
+   "en": "You know the rules here?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01723D",
    "jp": "いや　知らねえ{eom}",
-   "en": "",
+   "en": "Nope.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017248",
    "jp": "ここではね{br}ゼロヨンをやる度に　参加料を払うの{br}当然勝てば　賞金がもらえるわ{end}だいたい　同じ速さの車同士を戦わせるの{br}あんまり　差があると　つまんないでしょ{end}どう　これでもやる？{eom}",
-   "en": "",
+   "en": "Here, you pay an entry fee every time you race. Win, and you get prize money, of course.{p}We pair up cars that are about the same speed. Too big a gap, and it's no fun, right?{p}So, still want to race?",
    "list": false,
    "max": 111,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0172B7",
    "jp": "おもしれえ　のぞむところだ{eom}",
-   "en": "",
+   "en": "Sounds fun. Bring it on.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0172C7",
    "jp": "そうこなくっちゃ{end}フライングは２回で負けになるわ{br}ドローはやり直しね{eom}",
-   "en": "",
+   "en": "That's the spirit!{p}Two false starts and you lose. A draw means a rerun.",
    "list": false,
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0172F0",
    "jp": "草レースにでも行くかな{eom}",
-   "en": "",
+   "en": "Maybe I'll hit the street races.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "017300",
    "jp": "やっぱ　やめとこ{eom}",
-   "en": "",
+   "en": "Nah, forget it.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
