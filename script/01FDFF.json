@@ -5,92 +5,92 @@
   {
    "id": "01FE19",
    "jp": "どの駐車場を担当してくれる？{br}むずかしい駐車場ほど{br}バイト代は高いよ{eom}",
-   "en": "",
+   "en": "Which parking lot will you handle? The tougher the lot, the better the pay.",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01FE48",
    "jp": "重い車が置いてあるパレットは{br}動くのに時間がかかるから注意してな{br}じゃ　よろしく頼むよ{eom}",
-   "en": "",
+   "en": "The pallets with heavy cars on 'em take longer to move, so watch out. Well, I'm counting on you.",
    "list": false,
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01FE7F",
    "jp": "おつかれさん{br}まだやってってくれるだろ{eom}",
-   "en": "",
+   "en": "Nice work. You'll keep going, right?",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01FE95",
    "jp": "はいよ　今日のバイト代　{c06}円だ{br}また来てくれよな{eom}",
-   "en": "",
+   "en": "Here you go, today's pay: {c06} yen. Come back again, okay?",
    "list": false,
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01FEB5",
    "jp": "駐車場のバイトにでも行くかな{eom}",
-   "en": "",
+   "en": "Maybe I'll go to my parking lot job.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01FECA",
    "jp": "ちわっす{eom}",
-   "en": "",
+   "en": "Hey there.",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01FED1",
    "jp": "よお　{c05}ちゃん{br}今日もよろしく頼むよ{br}いつものように車を駐車場から出してくれ{end}時間内に出した車の台数によって{br}バイト代を払うよ{eom}",
-   "en": "",
+   "en": "Hey, {c05}! Counting on you again today. Get the cars out of the lot for me, same as always.{p}I'll pay you by how many cars you get out in time.",
    "list": false,
    "max": 84,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01FF25",
    "jp": "やっぱ　やめとこ{eom}",
-   "en": "",
+   "en": "Nah, forget it.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01FF30",
    "jp": "しっかりしてくれよ！{br}今日のバイト代はナシだ{eom}",
-   "en": "",
+   "en": "Get it together! No pay for you today.",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01FF4C",
    "jp": "ゲッ！！　ショーック！！！{eom}",
-   "en": "",
+   "en": "Gah!! What a SHOCK!!!",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

@@ -5,38 +5,38 @@
   {
    "id": "01FF64",
    "jp": "左右に動かすと{br}駐車場を選べるぞ{end}",
-   "en": "",
+   "en": "Press left/right to choose a parking lot.",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01FF7D",
    "jp": "駐車場　Ｎｏ．{c06}{br}一台　{c06}円{end}",
-   "en": "",
+   "en": "Lot No. {c06}{br}{c06} yen per car",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01FF93",
    "jp": "この駐車場でいいかい？{end}",
-   "en": "",
+   "en": "This lot okay?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01FFA3",
    "jp": "ＮＯ．{c06}の車を{br}出してくれ{end}ぽ～{br}りびｓぽ～{end}",
-   "en": "",
+   "en": "Bring out car No. {c06}!",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

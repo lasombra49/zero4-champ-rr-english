@@ -110,8 +110,11 @@ def segment_end(o, targets, list_mode, strict=False):
         while True:
             if i != o and i in targets:
                 return i
-            if ROM[i] == 0:
-                return i + 1
+            if ROM[i] == 0:  # keep a list terminator (00 00 / 00 00 00) that follows the last item
+                j = i + 1
+                while j < i + 3 and ROM[j] == 0 and j not in targets:
+                    j += 1
+                return j
             n = tok_len(i)
             if n is None:
                 return i
@@ -168,6 +171,12 @@ def build():
             list_mode = e is None or (nxt is not None and e > nxt)
             segs[o] = {"start": o, "end": segment_end(o, tset, list_mode, strict=t["kind"] != "scene"),
                        "list": list_mode}
+        # a list's last item has no next pointer to stop it: if most of the table is list items, all of it is
+        mine = sorted({bank | (p & 0x7FFF) for _, p in t["ptrs"]})
+        if t["kind"] != "scene" and sum(segs[o]["list"] for o in mine) * 2 > len(mine):
+            for o in mine:
+                if not segs[o]["list"]:
+                    segs[o] = {"start": o, "end": segment_end(o, tset, True), "list": True}
     return tables, targets, segs
 
 

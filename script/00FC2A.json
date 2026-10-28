@@ -33,7 +33,7 @@
    "id": "00FC4E",
    "jp": "麻雀{eom}",
    "en": "Mahjong",
-   "list": false,
+   "list": true,
    "max": 7,
    "notes": "",
    "status": "translated"
