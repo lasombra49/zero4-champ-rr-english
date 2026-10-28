@@ -5,443 +5,443 @@
   {
    "id": "1E80E8",
    "jp": "武器の一種じゃ　攻撃力は＋５{br}特殊効果はなさそうじゃのお{br}装備できるのは　主　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +5.{br}No special effect that I can see.{br}Suits you.",
    "list": false,
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8121",
    "jp": "武器の一種じゃ　攻撃力は＋８{br}特殊効果はなさそうじゃのお{br}装備できるのは　主　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +8.{br}No special effect that I can see.{br}Suits you.",
    "list": false,
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E815A",
    "jp": "武器の一種じゃ　攻撃力は＋１０{br}特殊効果はなさそうじゃのお{br}装備できるのは　主　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +10.{br}No special effect that I can see.{br}Suits you.",
    "list": false,
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8194",
    "jp": "武器の一種じゃ　攻撃力は＋２０{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・あ　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +20.{br}No special effect that I can see.{br}Suits you and Akane.",
    "list": false,
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E81D0",
    "jp": "武器の一種じゃ　攻撃力は＋２５{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +25.{br}No special effect that I can see.{br}Suits you and Mudo.",
    "list": false,
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E820D",
    "jp": "武器の一種じゃ　攻撃力は＋３０{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・マ・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +30.{br}No special effect that I can see.{br}Suits you, Marian and Shoko.",
    "list": false,
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E824B",
    "jp": "武器の一種じゃ　攻撃力は＋３３{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・マ・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +33.{br}No special effect that I can see.{br}Suits you, Marian and Shoko.",
    "list": false,
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8289",
    "jp": "武器の一種じゃ　攻撃力は＋３５{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・あ　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +35.{br}No special effect that I can see.{br}Suits you and Akane.",
    "list": false,
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E82C5",
    "jp": "武器の一種じゃ　攻撃力は＋４０{br}特殊効果はなさそうじゃのお{br}装備できるのは　マ・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +40.{br}No special effect that I can see.{br}Suits Marian and Shoko.",
    "list": false,
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8300",
    "jp": "武器の一種じゃ　攻撃力は＋４５{br}特殊効果はなさそうじゃのお{br}装備できるのは　主　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +45.{br}No special effect that I can see.{br}Suits you.",
    "list": false,
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E833A",
    "jp": "武器の一種じゃ　攻撃力は＋５０{br}特殊効果はありそうじゃのお{br}装備できるのは　あ・マ・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +50.{br}Got a special effect, I reckon.{br}Suits Akane, Marian and Shoko.",
    "list": false,
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8377",
    "jp": "武器の一種じゃ　攻撃力は＋５５{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +55.{br}No special effect that I can see.{br}Suits you and Shoko.",
    "list": false,
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E83B3",
    "jp": "武器の一種じゃ　攻撃力は＋２８{br}特殊効果はありそうじゃのお{br}装備できるのは　主・マ・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +28.{br}Got a special effect, I reckon.{br}Suits you, Marian and Shoko.",
    "list": false,
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E83F1",
    "jp": "武器の一種じゃ　攻撃力は＋４０{br}特殊効果はありそうじゃのお{br}装備できるのは　マ・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +40.{br}Got a special effect, I reckon.{br}Suits Marian and Shoko.",
    "list": false,
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E842C",
    "jp": "武器の一種じゃ　攻撃力は＋５０{br}特殊効果はありそうじゃのお{br}装備できるのは　あ　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +50.{br}Got a special effect, I reckon.{br}Suits Akane.",
    "list": false,
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8465",
    "jp": "武器の一種じゃ　攻撃力は＋５５{br}特殊効果はありそうじゃのお{br}装備できるのは　主・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +55.{br}Got a special effect, I reckon.{br}Suits you and Shoko.",
    "list": false,
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E84A1",
    "jp": "武器の一種じゃ　攻撃力は＋３０{br}特殊効果はありそうじゃのお{br}装備できるのは　主・無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +30.{br}Got a special effect, I reckon.{br}Suits you and Mudo.",
    "list": false,
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E84DE",
    "jp": "武器の一種じゃ　攻撃力は＋７０{br}特殊効果はなさそうじゃのお{br}装備できるのは　マ・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +70.{br}No special effect that I can see.{br}Suits Marian and Shoko.",
    "list": false,
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8519",
    "jp": "武器の一種じゃ　攻撃力は＋０{br}特殊効果はありそうじゃのお{br}装備できるのは　主・マ・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +0.{br}Got a special effect, I reckon.{br}Suits you, Marian and Shoko.",
    "list": false,
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8556",
    "jp": "武器の一種じゃ　攻撃力は＋８５{br}特殊効果はなさそうじゃのお{br}装備できるのは　マ・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +85.{br}No special effect that I can see.{br}Suits Marian and Shoko.",
    "list": false,
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8591",
    "jp": "武器の一種じゃ　攻撃力は＋１１０{br}特殊効果はありそうじゃのお{br}装備できるのは　主・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +110.{br}Got a special effect, I reckon.{br}Suits you and Shoko.",
    "list": false,
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E85CE",
    "jp": "武器の一種じゃ　攻撃力は＋１００{br}特殊効果はありそうじゃのお{br}装備できるのは　主・マ・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +100.{br}Got a special effect, I reckon.{br}Suits you, Marian and Shoko.",
    "list": false,
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E860D",
    "jp": "武器の一種じゃ　攻撃力は＋１２８{br}特殊効果はありそうじゃのお{br}装備できるのは　主　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +128.{br}Got a special effect, I reckon.{br}Suits you.",
    "list": false,
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8648",
    "jp": "武器の一種じゃ　攻撃力は＋１５{br}特殊効果はなさそうじゃのお{br}装備できるのは　あ・マ・無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +15.{br}No special effect that I can see.{br}Suits Akane, Marian and Mudo.",
    "list": false,
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8686",
    "jp": "武器の一種じゃ　攻撃力は＋２５{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・マ・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +25.{br}No special effect that I can see.{br}Suits you, Marian and Shoko.",
    "list": false,
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E86C4",
    "jp": "武器の一種じゃ　攻撃力は＋２５{br}特殊効果はありそうじゃのお{br}装備できるのは　マ・し・無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +25.{br}Got a special effect, I reckon.{br}Suits Marian, Shoko and Mudo.",
    "list": false,
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8702",
    "jp": "武器の一種じゃ　攻撃力は＋１５{br}特殊効果はありそうじゃのお{br}装備できるのは　主・あ・マ・し・無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +15.{br}Got a special effect, I reckon.{br}Suits everybody but Pops.",
    "list": false,
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8745",
    "jp": "武器の一種じゃ　攻撃力は＋３０{br}特殊効果はありそうじゃのお{br}装備できるのは　し・無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +30.{br}Got a special effect, I reckon.{br}Suits Shoko and Mudo.",
    "list": false,
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8781",
    "jp": "武器の一種じゃ　攻撃力は＋３０{br}特殊効果はありそうじゃのお{br}装備できるのは　マ・し・無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +30.{br}Got a special effect, I reckon.{br}Suits Marian, Shoko and Mudo.",
    "list": false,
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E87BF",
    "jp": "武器の一種じゃ　攻撃力は＋３５{br}特殊効果はありそうじゃのお{br}装備できるのは　主・あ・マ・し・無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +35.{br}Got a special effect, I reckon.{br}Suits everybody but Pops.",
    "list": false,
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8802",
    "jp": "武器の一種じゃ　攻撃力は＋４０{br}特殊効果はありそうじゃのお{br}装備できるのは　主・マ・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +40.{br}Got a special effect, I reckon.{br}Suits you, Marian and Shoko.",
    "list": false,
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8840",
    "jp": "武器の一種じゃ　攻撃力は＋３３{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +33.{br}No special effect that I can see.{br}Suits you and Mudo.",
    "list": false,
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E887D",
    "jp": "武器の一種じゃ　攻撃力は＋５３{br}特殊効果はありそうじゃのお{br}装備できるのは　主・無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +53.{br}Got a special effect, I reckon.{br}Suits you and Mudo.",
    "list": false,
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E88BA",
    "jp": "武器の一種じゃ　攻撃力は＋６３{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +63.{br}No special effect that I can see.{br}Suits you and Mudo.",
    "list": false,
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E88F7",
    "jp": "武器の一種じゃ　攻撃力は＋１０３{br}特殊効果はありそうじゃのお{br}装備できるのは　主・無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +103.{br}Got a special effect, I reckon.{br}Suits you and Mudo.",
    "list": false,
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8935",
    "jp": "武器の一種じゃ　攻撃力は＋４０{br}特殊効果はなさそうじゃのお{br}装備できるのは　無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +40.{br}No special effect that I can see.{br}Suits Mudo.",
    "list": false,
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E896F",
    "jp": "武器の一種じゃ　攻撃力は＋７５{br}特殊効果はなさそうじゃのお{br}装備できるのは　無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +75.{br}No special effect that I can see.{br}Suits Mudo.",
    "list": false,
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E89A9",
    "jp": "武器の一種じゃ　攻撃力は＋１１０{br}特殊効果はありそうじゃのお{br}装備できるのは　無　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +110.{br}Got a special effect, I reckon.{br}Suits Mudo.",
    "list": false,
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E89E4",
    "jp": "武器の一種じゃ　攻撃力は＋３０{br}特殊効果はなさそうじゃのお{br}装備できるのは　し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +30.{br}No special effect that I can see.{br}Suits Shoko.",
    "list": false,
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8A1D",
    "jp": "武器の一種じゃ　攻撃力は＋４５{br}特殊効果はなさそうじゃのお{br}装備できるのは　し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +45.{br}No special effect that I can see.{br}Suits Shoko.",
    "list": false,
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8A56",
    "jp": "武器の一種じゃ　攻撃力は＋５０{br}特殊効果はありそうじゃのお{br}装備できるのは　し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +50.{br}Got a special effect, I reckon.{br}Suits Shoko.",
    "list": false,
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8A8F",
    "jp": "武器の一種じゃ　攻撃力は＋２０{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・あ・マ・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +20.{br}No special effect that I can see.{br}Suits you, Akane, Marian and Shoko.",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8ACF",
    "jp": "武器の一種じゃ　攻撃力は＋３５{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・あ・マ・し　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +35.{br}No special effect that I can see.{br}Suits you, Akane, Marian and Shoko.",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8B0F",
    "jp": "武器の一種じゃ　攻撃力は＋３５{br}特殊効果はありそうじゃのお{br}装備できるのは　あ・マ　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +35.{br}Got a special effect, I reckon.{br}Suits Akane and Marian.",
    "list": false,
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8B4A",
    "jp": "武器の一種じゃ　攻撃力は＋４０{br}特殊効果はなさそうじゃのお{br}装備できるのは　銀　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +40.{br}No special effect that I can see.{br}Suits Pops.",
    "list": false,
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8B84",
    "jp": "武器の一種じゃ　攻撃力は＋７５{br}特殊効果はありそうじゃのお{br}装備できるのは　銀　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +75.{br}Got a special effect, I reckon.{br}Suits Pops.",
    "list": false,
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8BBE",
    "jp": "武器の一種じゃ　攻撃力は＋２５{br}特殊効果はなさそうじゃのお{br}装備できるのは　銀　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +25.{br}No special effect that I can see.{br}Suits Pops.",
    "list": false,
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8BF8",
    "jp": "武器の一種じゃ　攻撃力は＋５５{br}特殊効果はなさそうじゃのお{br}装備できるのは　銀　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +55.{br}No special effect that I can see.{br}Suits Pops.",
    "list": false,
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8C32",
    "jp": "武器の一種じゃ　攻撃力は＋１００{br}特殊効果はありそうじゃのお{br}装備できるのは　銀　じゃ{end}",
-   "en": "",
+   "en": "A weapon, this. Attack +100.{br}Got a special effect, I reckon.{br}Suits Pops.",
    "list": false,
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8C6D",
@@ -491,119 +491,119 @@
   {
    "id": "1E8C7C",
    "jp": "頭につける防具の一種じゃ　防御力は＋１０{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・マ・し　じゃ{end}",
-   "en": "",
+   "en": "Headgear, this. Defense +10.{br}No special effect that I can see.{br}Suits you, Marian and Shoko.",
    "list": false,
    "max": 68,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8CC0",
    "jp": "頭につける防具の一種じゃ　防御力は＋１５{br}特殊効果はなさそうじゃのお{br}装備できるのは　銀　じゃ{end}",
-   "en": "",
+   "en": "Headgear, this. Defense +15.{br}No special effect that I can see.{br}Suits Pops.",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8D00",
    "jp": "頭につける防具の一種じゃ　防御力は＋２０{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・あ　じゃ{end}",
-   "en": "",
+   "en": "Headgear, this. Defense +20.{br}No special effect that I can see.{br}Suits you and Akane.",
    "list": false,
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8D42",
    "jp": "頭につける防具の一種じゃ　防御力は＋２５{br}特殊効果はなさそうじゃのお{br}装備できるのは　銀　じゃ{end}",
-   "en": "",
+   "en": "Headgear, this. Defense +25.{br}No special effect that I can see.{br}Suits Pops.",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8D82",
    "jp": "頭につける防具の一種じゃ　防御力は＋２８{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・マ・し　じゃ{end}",
-   "en": "",
+   "en": "Headgear, this. Defense +28.{br}No special effect that I can see.{br}Suits you, Marian and Shoko.",
    "list": false,
    "max": 68,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8DC6",
    "jp": "頭につける防具の一種じゃ　防御力は＋３０{br}特殊効果はなさそうじゃのお{br}装備できるのは　あ・マ・し　じゃ{end}",
-   "en": "",
+   "en": "Headgear, this. Defense +30.{br}No special effect that I can see.{br}Suits Akane, Marian and Shoko.",
    "list": false,
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8E09",
    "jp": "頭につける防具の一種じゃ　防御力は＋３５{br}特殊効果はなさそうじゃのお{br}装備できるのは　無　じゃ{end}",
-   "en": "",
+   "en": "Headgear, this. Defense +35.{br}No special effect that I can see.{br}Suits Mudo.",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8E49",
    "jp": "頭につける防具の一種じゃ　防御力は＋４０{br}特殊効果はありそうじゃのお{br}装備できるのは　し　じゃ{end}",
-   "en": "",
+   "en": "Headgear, this. Defense +40.{br}Got a special effect, I reckon.{br}Suits Shoko.",
    "list": false,
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8E88",
    "jp": "頭につける防具の一種じゃ　防御力は＋４３{br}特殊効果はなさそうじゃのお{br}装備できるのは　マ　じゃ{end}",
-   "en": "",
+   "en": "Headgear, this. Defense +43.{br}No special effect that I can see.{br}Suits Marian.",
    "list": false,
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8EC7",
    "jp": "頭につける防具の一種じゃ　防御力は＋４５{br}特殊効果はありそうじゃのお{br}装備できるのは　主　じゃ{end}",
-   "en": "",
+   "en": "Headgear, this. Defense +45.{br}Got a special effect, I reckon.{br}Suits you.",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8F07",
    "jp": "頭につける防具の一種じゃ　防御力は＋５０{br}特殊効果はなさそうじゃのお{br}装備できるのは　銀　じゃ{end}",
-   "en": "",
+   "en": "Headgear, this. Defense +50.{br}No special effect that I can see.{br}Suits Pops.",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8F47",
    "jp": "頭につける防具の一種じゃ　防御力は＋５３{br}特殊効果はありそうじゃのお{br}装備できるのは　あ　じゃ{end}",
-   "en": "",
+   "en": "Headgear, this. Defense +53.{br}Got a special effect, I reckon.{br}Suits Akane.",
    "list": false,
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8F86",
    "jp": "頭につける防具の一種じゃ　防御力は＋５５{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・マ・し　じゃ{end}",
-   "en": "",
+   "en": "Headgear, this. Defense +55.{br}No special effect that I can see.{br}Suits you, Marian and Shoko.",
    "list": false,
    "max": 68,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E8FCA",
@@ -626,200 +626,200 @@
   {
    "id": "1E8FD0",
    "jp": "体につける防具の一種じゃ　防御力は＋５{br}特殊効果はなさそうじゃのお{br}装備できるのは　主　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +5.{br}No special effect that I can see.{br}Suits you.",
    "list": false,
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E900F",
    "jp": "体につける防具の一種じゃ　防御力は＋１０{br}特殊効果はなさそうじゃのお{br}装備できるのは　主　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +10.{br}No special effect that I can see.{br}Suits you.",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E904F",
    "jp": "体につける防具の一種じゃ　防御力は＋１３{br}特殊効果はなさそうじゃのお{br}装備できるのは　主　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +13.{br}No special effect that I can see.{br}Suits you.",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E908F",
    "jp": "体につける防具の一種じゃ　防御力は＋１５{br}特殊効果はなさそうじゃのお{br}装備できるのは　マ・し　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +15.{br}No special effect that I can see.{br}Suits Marian and Shoko.",
    "list": false,
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E90D0",
    "jp": "体につける防具の一種じゃ　防御力は＋１８{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・無・銀　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +18.{br}No special effect that I can see.{br}Suits you, Mudo and Pops.",
    "list": false,
    "max": 70,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E9116",
    "jp": "体につける防具の一種じゃ　防御力は＋２５{br}特殊効果はなさそうじゃのお{br}装備できるのは　あ・無　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +25.{br}No special effect that I can see.{br}Suits Akane and Mudo.",
    "list": false,
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E9158",
    "jp": "体につける防具の一種じゃ　防御力は＋２８{br}特殊効果はなさそうじゃのお{br}装備できるのは　マ・し　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +28.{br}No special effect that I can see.{br}Suits Marian and Shoko.",
    "list": false,
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E9199",
    "jp": "体につける防具の一種じゃ　防御力は＋３５{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・し　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +35.{br}No special effect that I can see.{br}Suits you and Shoko.",
    "list": false,
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E91DB",
    "jp": "体につける防具の一種じゃ　防御力は＋４０{br}特殊効果はなさそうじゃのお{br}装備できるのは　あ・マ・し　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +40.{br}No special effect that I can see.{br}Suits Akane, Marian and Shoko.",
    "list": false,
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E921E",
    "jp": "体につける防具の一種じゃ　防御力は＋４３{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・無　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +43.{br}No special effect that I can see.{br}Suits you and Mudo.",
    "list": false,
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E9261",
    "jp": "体につける防具の一種じゃ　防御力は＋４５{br}特殊効果はなさそうじゃのお{br}装備できるのは　あ・マ・し　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +45.{br}No special effect that I can see.{br}Suits Akane, Marian and Shoko.",
    "list": false,
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E92A4",
    "jp": "体につける防具の一種じゃ　防御力は＋４８{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・銀　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +48.{br}No special effect that I can see.{br}Suits you and Pops.",
    "list": false,
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E92E7",
    "jp": "体につける防具の一種じゃ　防御力は＋５０{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・マ・し　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +50.{br}No special effect that I can see.{br}Suits you, Marian and Shoko.",
    "list": false,
    "max": 68,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E932B",
    "jp": "体につける防具の一種じゃ　防御力は＋６０{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・あ・無・銀　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +60.{br}No special effect that I can see.{br}Suits you, Akane, Mudo and Pops.",
    "list": false,
    "max": 72,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E9373",
    "jp": "体につける防具の一種じゃ　防御力は＋７５{br}特殊効果はなさそうじゃのお{br}装備できるのは　主　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +75.{br}No special effect that I can see.{br}Suits you.",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E93B3",
    "jp": "体につける防具の一種じゃ　防御力は＋９０{br}特殊効果はなさそうじゃのお{br}装備できるのは　マ　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +90.{br}No special effect that I can see.{br}Suits Marian.",
    "list": false,
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E93F2",
    "jp": "体につける防具の一種じゃ　防御力は＋９０{br}特殊効果はなさそうじゃのお{br}装備できるのは　し　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +90.{br}No special effect that I can see.{br}Suits Shoko.",
    "list": false,
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E9431",
    "jp": "体につける防具の一種じゃ　防御力は＋９０{br}特殊効果はなさそうじゃのお{br}装備できるのは　無　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +90.{br}No special effect that I can see.{br}Suits Mudo.",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E9471",
    "jp": "体につける防具の一種じゃ　防御力は＋９３{br}特殊効果はなさそうじゃのお{br}装備できるのは　あ　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +93.{br}No special effect that I can see.{br}Suits Akane.",
    "list": false,
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E94B0",
    "jp": "体につける防具の一種じゃ　防御力は＋９５{br}特殊効果はなさそうじゃのお{br}装備できるのは　銀　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +95.{br}No special effect that I can see.{br}Suits Pops.",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E94F0",
    "jp": "体につける防具の一種じゃ　防御力は＋１００{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・あ・マ・し　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +100.{br}No special effect that I can see.{br}Suits you, Akane, Marian and Shoko.",
    "list": false,
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E9537",
    "jp": "体につける防具の一種じゃ　防御力は＋１２５{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・し　じゃ{end}",
-   "en": "",
+   "en": "Body armor, this. Defense +125.{br}No special effect that I can see.{br}Suits you and Shoko.",
    "list": false,
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E957A",
@@ -851,74 +851,74 @@
   {
    "id": "1E9583",
    "jp": "盾の一種じゃ　防御力は＋５　　{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・無　じゃ{end}",
-   "en": "",
+   "en": "A shield, this. Defense +5.{br}No special effect that I can see.{br}Suits you and Mudo.",
    "list": false,
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E95BF",
    "jp": "盾の一種じゃ　防御力は＋１０　{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・あ・マ・し　じゃ{end}",
-   "en": "",
+   "en": "A shield, this. Defense +10.{br}No special effect that I can see.{br}Suits you, Akane, Marian and Shoko.",
    "list": false,
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E95FE",
    "jp": "盾の一種じゃ　防御力は＋１５　{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・無　じゃ{end}",
-   "en": "",
+   "en": "A shield, this. Defense +15.{br}No special effect that I can see.{br}Suits you and Mudo.",
    "list": false,
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E963A",
    "jp": "盾の一種じゃ　防御力は＋２０　{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・あ・マ・し　じゃ{end}",
-   "en": "",
+   "en": "A shield, this. Defense +20.{br}No special effect that I can see.{br}Suits you, Akane, Marian and Shoko.",
    "list": false,
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E9679",
    "jp": "盾の一種じゃ　防御力は＋２５　{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・マ・無　じゃ{end}",
-   "en": "",
+   "en": "A shield, this. Defense +25.{br}No special effect that I can see.{br}Suits you, Marian and Mudo.",
    "list": false,
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E96B7",
    "jp": "盾の一種じゃ　防御力は＋３０　{br}特殊効果はなさそうじゃのお{br}装備できるのは　主・し　じゃ{end}",
-   "en": "",
+   "en": "A shield, this. Defense +30.{br}No special effect that I can see.{br}Suits you and Shoko.",
    "list": false,
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E96F2",
    "jp": "盾の一種じゃ　防御力は＋４０　{br}特殊効果はなさそうじゃのお{br}装備できるのは　主　じゃ{end}",
-   "en": "",
+   "en": "A shield, this. Defense +40.{br}No special effect that I can see.{br}Suits you.",
    "list": false,
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E972B",
    "jp": "盾の一種じゃ　防御力は＋４３　{br}特殊効果はありそうじゃのお{br}装備できるのは　主・あ・マ・し・無　じゃ{end}",
-   "en": "",
+   "en": "A shield, this. Defense +43.{br}Got a special effect, I reckon.{br}Suits everybody but Pops.",
    "list": false,
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E976D",
@@ -941,65 +941,65 @@
   {
    "id": "1E9773",
    "jp": "飲むと　体力が少し回復するのじゃ{end}",
-   "en": "",
+   "en": "Drink it, and it'll restore a little stamina.",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E978B",
    "jp": "使うと　体力がかなり回復するのじゃ{end}",
-   "en": "",
+   "en": "Use it, and it'll restore a good deal of stamina.",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E97A3",
    "jp": "使うと　体力が完全に回復するのじゃ{end}",
-   "en": "",
+   "en": "Use it, and it'll restore your stamina completely.",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E97BD",
    "jp": "使うと　魔力が少し回復するのじゃ{end}",
-   "en": "",
+   "en": "Use it, and it'll restore a little magic power.",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E97D5",
    "jp": "使うと　魔力がかなり回復するのじゃ{end}",
-   "en": "",
+   "en": "Use it, and it'll restore a good deal of magic power.",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E97ED",
    "jp": "使うと　体力　魔力ともに完全に{br}回復するのじゃ{br}失神していても効果があるのじゃ{end}",
-   "en": "",
+   "en": "Use it, and it'll restore stamina and magic power completely. Works even on someone who's passed out.",
    "list": false,
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E9823",
    "jp": "戦闘中に使うと　すいみん　混乱　もうもく{br}しびれが　全て快復するのじゃ{end}",
-   "en": "",
+   "en": "Use it in battle, and it'll cure sleep, confusion, blindness and paralysis, every one.",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E9851",
@@ -1031,20 +1031,20 @@
   {
    "id": "1E985A",
    "jp": "戦闘中に使うことはできんが{br}純金でできた高価な　さかずきじゃ{end}",
-   "en": "",
+   "en": "Can't be used in battle, mind you, but{br}it's a fine cup made of pure gold.",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "1E9882",
    "jp": "戦闘中に使うことはできんが{br}銀でできた高価な　さかずきじゃ{end}",
-   "en": "",
+   "en": "Can't be used in battle, mind you, but{br}it's a fine cup made of silver.",
    "list": false,
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

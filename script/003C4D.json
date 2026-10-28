@@ -5,443 +5,443 @@
   {
    "id": "003D35",
    "jp": "武器　攻撃力＋５　　　特殊効果ナシ{br}装備可能キャラ　主{end}",
-   "en": "",
+   "en": "Weapon   ATK +5   Special: None{br}Equip: You",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003D60",
    "jp": "武器　攻撃力＋８　　　特殊効果ナシ{br}装備可能キャラ　主{end}",
-   "en": "",
+   "en": "Weapon   ATK +8   Special: None{br}Equip: You",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003D8B",
    "jp": "武器　攻撃力＋１０　　特殊効果ナシ{br}装備可能キャラ　主{end}",
-   "en": "",
+   "en": "Weapon   ATK +10   Special: None{br}Equip: You",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003DB6",
    "jp": "武器　攻撃力＋２０　　特殊効果ナシ{br}装備可能キャラ　主・あ{end}",
-   "en": "",
+   "en": "Weapon   ATK +20   Special: None{br}Equip: You/Akane",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003DE3",
    "jp": "武器　攻撃力＋２５　　特殊効果ナシ{br}装備可能キャラ　主・無{end}",
-   "en": "",
+   "en": "Weapon   ATK +25   Special: None{br}Equip: You/Mudo",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003E11",
    "jp": "武器　攻撃力＋３０　　特殊効果ナシ{br}装備可能キャラ　主・マ・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +30   Special: None{br}Equip: You/Marian/Shoko",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003E40",
    "jp": "武器　攻撃力＋３３　　特殊効果ナシ{br}装備可能キャラ　主・マ・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +33   Special: None{br}Equip: You/Marian/Shoko",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003E6F",
    "jp": "武器　攻撃力＋３５　　特殊効果ナシ{br}装備可能キャラ　主・あ{end}",
-   "en": "",
+   "en": "Weapon   ATK +35   Special: None{br}Equip: You/Akane",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003E9C",
    "jp": "武器　攻撃力＋４０　　特殊効果ナシ{br}装備可能キャラ　マ・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +40   Special: None{br}Equip: Marian/Shoko",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003EC8",
    "jp": "武器　攻撃力＋４５　　特殊効果ナシ{br}装備可能キャラ　主{end}",
-   "en": "",
+   "en": "Weapon   ATK +45   Special: None{br}Equip: You",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003EF3",
    "jp": "武器　攻撃力＋５０　　特殊効果アリ{br}装備可能キャラ　あ・マ・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +50   Special: Yes{br}Equip: Akane/Marian/Shoko",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003F21",
    "jp": "武器　攻撃力＋５５　　特殊効果ナシ{br}装備可能キャラ　主・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +55   Special: None{br}Equip: You/Shoko",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003F4E",
    "jp": "武器　攻撃力＋２８　　特殊効果アリ{br}装備可能キャラ　主・マ・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +28   Special: Yes{br}Equip: You/Marian/Shoko",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003F7D",
    "jp": "武器　攻撃力＋４０　　特殊効果アリ{br}装備可能キャラ　マ・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +40   Special: Yes{br}Equip: Marian/Shoko",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003FA9",
    "jp": "武器　攻撃力＋５０　　特殊効果アリ{br}装備可能キャラ　あ{end}",
-   "en": "",
+   "en": "Weapon   ATK +50   Special: Yes{br}Equip: Akane",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003FD3",
    "jp": "武器　攻撃力＋５５　　特殊効果アリ{br}装備可能キャラ　主・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +55   Special: Yes{br}Equip: You/Shoko",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004000",
    "jp": "武器　攻撃力＋３０　　特殊効果アリ{br}装備可能キャラ　主・無{end}",
-   "en": "",
+   "en": "Weapon   ATK +30   Special: Yes{br}Equip: You/Mudo",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00402E",
    "jp": "武器　攻撃力＋７０　　特殊効果ナシ{br}装備可能キャラ　マ・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +70   Special: None{br}Equip: Marian/Shoko",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00405A",
    "jp": "武器　攻撃力＋０　　　特殊効果アリ{br}装備可能キャラ　主・マ・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +0   Special: Yes{br}Equip: You/Marian/Shoko",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004089",
    "jp": "武器　攻撃力＋８５　　特殊効果ナシ{br}装備可能キャラ　マ・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +85   Special: None{br}Equip: Marian/Shoko",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0040B5",
    "jp": "武器　攻撃力＋１１０　特殊効果アリ{br}装備可能キャラ　主・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +110   Special: Yes{br}Equip: You/Shoko",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0040E2",
    "jp": "武器　攻撃力＋１００　特殊効果アリ{br}装備可能キャラ　主・マ・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +100   Special: Yes{br}Equip: You/Marian/Shoko",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004111",
    "jp": "武器　攻撃力＋１２８　特殊効果アリ{br}装備可能キャラ　主{end}",
-   "en": "",
+   "en": "Weapon   ATK +128   Special: Yes{br}Equip: You",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00413C",
    "jp": "武器　攻撃力＋１５　　特殊効果ナシ{br}装備可能キャラ　あ・マ・無{end}",
-   "en": "",
+   "en": "Weapon   ATK +15   Special: None{br}Equip: Akane/Marian/Mudo",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00416B",
    "jp": "武器　攻撃力＋２５　　特殊効果ナシ{br}装備可能キャラ　主・マ・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +25   Special: None{br}Equip: You/Marian/Shoko",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00419A",
    "jp": "武器　攻撃力＋２５　　特殊効果アリ{br}装備可能キャラ　マ・し・無{end}",
-   "en": "",
+   "en": "Weapon   ATK +25   Special: Yes{br}Equip: Marian/Shoko/Mudo",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0041C9",
    "jp": "武器　攻撃力＋１５　　特殊効果アリ{br}装備可能キャラ　主・あ・マ・し・無{end}",
-   "en": "",
+   "en": "Weapon   ATK +15   Special: Yes{br}Equip: Everyone but Pops",
    "list": false,
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0041FD",
    "jp": "武器　攻撃力＋３０　　特殊効果アリ{br}装備可能キャラ　し・無{end}",
-   "en": "",
+   "en": "Weapon   ATK +30   Special: Yes{br}Equip: Shoko/Mudo",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00422A",
    "jp": "武器　攻撃力＋３０　　特殊効果アリ{br}装備可能キャラ　マ・し・無{end}",
-   "en": "",
+   "en": "Weapon   ATK +30   Special: Yes{br}Equip: Marian/Shoko/Mudo",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004259",
    "jp": "武器　攻撃力＋３５　　特殊効果アリ{br}装備可能キャラ　主・あ・マ・し・無{end}",
-   "en": "",
+   "en": "Weapon   ATK +35   Special: Yes{br}Equip: Everyone but Pops",
    "list": false,
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00428D",
    "jp": "武器　攻撃力＋４０　　特殊効果アリ{br}装備可能キャラ　主・マ・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +40   Special: Yes{br}Equip: You/Marian/Shoko",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0042BC",
    "jp": "武器　攻撃力＋３３　　特殊効果ナシ{br}装備可能キャラ　主・無{end}",
-   "en": "",
+   "en": "Weapon   ATK +33   Special: None{br}Equip: You/Mudo",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0042EA",
    "jp": "武器　攻撃力＋５３　　特殊効果アリ{br}装備可能キャラ　主・無{end}",
-   "en": "",
+   "en": "Weapon   ATK +53   Special: Yes{br}Equip: You/Mudo",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004318",
    "jp": "武器　攻撃力＋６３　　特殊効果ナシ{br}装備可能キャラ　主・無{end}",
-   "en": "",
+   "en": "Weapon   ATK +63   Special: None{br}Equip: You/Mudo",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004346",
    "jp": "武器　攻撃力＋１０３　特殊効果アリ{br}装備可能キャラ　主・無{end}",
-   "en": "",
+   "en": "Weapon   ATK +103   Special: Yes{br}Equip: You/Mudo",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004374",
    "jp": "武器　攻撃力＋４０　　特殊効果ナシ{br}装備可能キャラ　無{end}",
-   "en": "",
+   "en": "Weapon   ATK +40   Special: None{br}Equip: Mudo",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00439F",
    "jp": "武器　攻撃力＋７５　　特殊効果ナシ{br}装備可能キャラ　無{end}",
-   "en": "",
+   "en": "Weapon   ATK +75   Special: None{br}Equip: Mudo",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0043CA",
    "jp": "武器　攻撃力＋１１０　特殊効果アリ{br}装備可能キャラ　無{end}",
-   "en": "",
+   "en": "Weapon   ATK +110   Special: Yes{br}Equip: Mudo",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0043F5",
    "jp": "武器　攻撃力＋３０　　特殊効果ナシ{br}装備可能キャラ　し{end}",
-   "en": "",
+   "en": "Weapon   ATK +30   Special: None{br}Equip: Shoko",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00441F",
    "jp": "武器　攻撃力＋４５　　特殊効果ナシ{br}装備可能キャラ　し{end}",
-   "en": "",
+   "en": "Weapon   ATK +45   Special: None{br}Equip: Shoko",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004449",
    "jp": "武器　攻撃力＋５０　　特殊効果アリ{br}装備可能キャラ　し{end}",
-   "en": "",
+   "en": "Weapon   ATK +50   Special: Yes{br}Equip: Shoko",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004473",
    "jp": "武器　攻撃力＋２０　　特殊効果ナシ{br}装備可能キャラ　主・あ・マ・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +20   Special: None{br}Equip: You/Akane/Marian/Shoko",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0044A4",
    "jp": "武器　攻撃力＋３５　　特殊効果ナシ{br}装備可能キャラ　主・あ・マ・し{end}",
-   "en": "",
+   "en": "Weapon   ATK +35   Special: None{br}Equip: You/Akane/Marian/Shoko",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0044D5",
    "jp": "武器　攻撃力＋３５　　特殊効果アリ{br}装備可能キャラ　あ・マ{end}",
-   "en": "",
+   "en": "Weapon   ATK +35   Special: Yes{br}Equip: Akane/Marian",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004501",
    "jp": "武器　攻撃力＋４０　　特殊効果ナシ{br}装備可能キャラ　銀{end}",
-   "en": "",
+   "en": "Weapon   ATK +40   Special: None{br}Equip: Pops",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00452C",
    "jp": "武器　攻撃力＋７５　　特殊効果アリ{br}装備可能キャラ　銀{end}",
-   "en": "",
+   "en": "Weapon   ATK +75   Special: Yes{br}Equip: Pops",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004557",
    "jp": "武器　攻撃力＋２５　　特殊効果ナシ{br}装備可能キャラ　銀{end}",
-   "en": "",
+   "en": "Weapon   ATK +25   Special: None{br}Equip: Pops",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004582",
    "jp": "武器　攻撃力＋５５　　特殊効果ナシ{br}装備可能キャラ　銀{end}",
-   "en": "",
+   "en": "Weapon   ATK +55   Special: None{br}Equip: Pops",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0045AD",
    "jp": "武器　攻撃力＋１００　特殊効果アリ{br}装備可能キャラ　銀{end}",
-   "en": "",
+   "en": "Weapon   ATK +100   Special: Yes{br}Equip: Pops",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0045D8",
@@ -491,119 +491,119 @@
   {
    "id": "0045E7",
    "jp": "防具（頭）　防御力＋１０　　特殊効果ナシ{br}装備可能キャラ　主・マ・し{end}",
-   "en": "",
+   "en": "Head   DEF +10   Special: None{br}Equip: You/Marian/Shoko",
    "list": false,
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00461A",
    "jp": "防具（頭）　防御力＋１５　　特殊効果ナシ{br}装備可能キャラ　銀{end}",
-   "en": "",
+   "en": "Head   DEF +15   Special: None{br}Equip: Pops",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004649",
    "jp": "防具（頭）　防御力＋２０　　特殊効果ナシ{br}装備可能キャラ　主・あ{end}",
-   "en": "",
+   "en": "Head   DEF +20   Special: None{br}Equip: You/Akane",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00467A",
    "jp": "防具（頭）　防御力＋２５　　特殊効果ナシ{br}装備可能キャラ　銀{end}",
-   "en": "",
+   "en": "Head   DEF +25   Special: None{br}Equip: Pops",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0046A9",
    "jp": "防具（頭）　防御力＋２８　　特殊効果ナシ{br}装備可能キャラ　主・マ・し{end}",
-   "en": "",
+   "en": "Head   DEF +28   Special: None{br}Equip: You/Marian/Shoko",
    "list": false,
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0046DC",
    "jp": "防具（頭）　防御力＋３０　　特殊効果ナシ{br}装備可能キャラ　あ・マ・し{end}",
-   "en": "",
+   "en": "Head   DEF +30   Special: None{br}Equip: Akane/Marian/Shoko",
    "list": false,
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00470E",
    "jp": "防具（頭）　防御力＋３５　　特殊効果ナシ{br}装備可能キャラ　無{end}",
-   "en": "",
+   "en": "Head   DEF +35   Special: None{br}Equip: Mudo",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00473D",
    "jp": "防具（頭）　防御力＋４０　　特殊効果アリ{br}装備可能キャラ　し{end}",
-   "en": "",
+   "en": "Head   DEF +40   Special: Yes{br}Equip: Shoko",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00476B",
    "jp": "防具（頭）　防御力＋４３　　特殊効果ナシ{br}装備可能キャラ　マ{end}",
-   "en": "",
+   "en": "Head   DEF +43   Special: None{br}Equip: Marian",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004799",
    "jp": "防具（頭）　防御力＋４５　　特殊効果アリ{br}装備可能キャラ　主{end}",
-   "en": "",
+   "en": "Head   DEF +45   Special: Yes{br}Equip: You",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0047C8",
    "jp": "防具（頭）　防御力＋５０　　特殊効果ナシ{br}装備可能キャラ　銀{end}",
-   "en": "",
+   "en": "Head   DEF +50   Special: None{br}Equip: Pops",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0047F7",
    "jp": "防具（頭）　防御力＋５３　　特殊効果アリ{br}装備可能キャラ　あ{end}",
-   "en": "",
+   "en": "Head   DEF +53   Special: Yes{br}Equip: Akane",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004825",
    "jp": "防具（頭）　防御力＋５５　　特殊効果ナシ{br}装備可能キャラ　主・マ・し{end}",
-   "en": "",
+   "en": "Head   DEF +55   Special: None{br}Equip: You/Marian/Shoko",
    "list": false,
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004858",
@@ -626,200 +626,200 @@
   {
    "id": "00485E",
    "jp": "防具（体）　防御力＋５　　　特殊効果ナシ{br}装備可能キャラ　主{end}",
-   "en": "",
+   "en": "Body   DEF +5   Special: None{br}Equip: You",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00488D",
    "jp": "防具（体）　防御力＋１０　　特殊効果ナシ{br}装備可能キャラ　主{end}",
-   "en": "",
+   "en": "Body   DEF +10   Special: None{br}Equip: You",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0048BC",
    "jp": "防具（体）　防御力＋１３　　特殊効果ナシ{br}装備可能キャラ　主{end}",
-   "en": "",
+   "en": "Body   DEF +13   Special: None{br}Equip: You",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0048EB",
    "jp": "防具（体）　防御力＋１５　　特殊効果ナシ{br}装備可能キャラ　マ・し{end}",
-   "en": "",
+   "en": "Body   DEF +15   Special: None{br}Equip: Marian/Shoko",
    "list": false,
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00491B",
    "jp": "防具（体）　防御力＋１８　　特殊効果ナシ{br}装備可能キャラ　主・無・銀{end}",
-   "en": "",
+   "en": "Body   DEF +18   Special: None{br}Equip: You/Mudo/Pops",
    "list": false,
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004950",
    "jp": "防具（体）　防御力＋２５　　特殊効果ナシ{br}装備可能キャラ　あ・無{end}",
-   "en": "",
+   "en": "Body   DEF +25   Special: None{br}Equip: Akane/Mudo",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004981",
    "jp": "防具（体）　防御力＋２８　　特殊効果ナシ{br}装備可能キャラ　マ・し{end}",
-   "en": "",
+   "en": "Body   DEF +28   Special: None{br}Equip: Marian/Shoko",
    "list": false,
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0049B1",
    "jp": "防具（体）　防御力＋３５　　特殊効果ナシ{br}装備可能キャラ　主・し{end}",
-   "en": "",
+   "en": "Body   DEF +35   Special: None{br}Equip: You/Shoko",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0049E2",
    "jp": "防具（体）　防御力＋４０　　特殊効果ナシ{br}装備可能キャラ　あ・マ・し{end}",
-   "en": "",
+   "en": "Body   DEF +40   Special: None{br}Equip: Akane/Marian/Shoko",
    "list": false,
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004A14",
    "jp": "防具（体）　防御力＋４３　　特殊効果ナシ{br}装備可能キャラ　主・無{end}",
-   "en": "",
+   "en": "Body   DEF +43   Special: None{br}Equip: You/Mudo",
    "list": false,
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004A46",
    "jp": "防具（体）　防御力＋４５　　特殊効果ナシ{br}装備可能キャラ　あ・マ・し{end}",
-   "en": "",
+   "en": "Body   DEF +45   Special: None{br}Equip: Akane/Marian/Shoko",
    "list": false,
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004A78",
    "jp": "防具（体）　防御力＋４８　　特殊効果ナシ{br}装備可能キャラ　主・銀{end}",
-   "en": "",
+   "en": "Body   DEF +48   Special: None{br}Equip: You/Pops",
    "list": false,
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004AAA",
    "jp": "防具（体）　防御力＋５０　　特殊効果ナシ{br}装備可能キャラ　主・マ・し{end}",
-   "en": "",
+   "en": "Body   DEF +50   Special: None{br}Equip: You/Marian/Shoko",
    "list": false,
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004ADD",
    "jp": "防具（体）　防御力＋６０　　特殊効果ナシ{br}装備可能キャラ　主・あ・無・銀{end}",
-   "en": "",
+   "en": "Body   DEF +60   Special: None{br}Equip: You/Akane/Mudo/Pops",
    "list": false,
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004B14",
    "jp": "防具（体）　防御力＋７５　　特殊効果ナシ{br}装備可能キャラ　主{end}",
-   "en": "",
+   "en": "Body   DEF +75   Special: None{br}Equip: You",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004B43",
    "jp": "防具（体）　防御力＋９０　　特殊効果ナシ{br}装備可能キャラ　マ{end}",
-   "en": "",
+   "en": "Body   DEF +90   Special: None{br}Equip: Marian",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004B71",
    "jp": "防具（体）　防御力＋９０　　特殊効果ナシ{br}装備可能キャラ　し{end}",
-   "en": "",
+   "en": "Body   DEF +90   Special: None{br}Equip: Shoko",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004B9F",
    "jp": "防具（体）　防御力＋９０　　特殊効果ナシ{br}装備可能キャラ　無{end}",
-   "en": "",
+   "en": "Body   DEF +90   Special: None{br}Equip: Mudo",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004BCE",
    "jp": "防具（体）　防御力＋９３　　特殊効果ナシ{br}装備可能キャラ　あ{end}",
-   "en": "",
+   "en": "Body   DEF +93   Special: None{br}Equip: Akane",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004BFC",
    "jp": "防具（体）　防御力＋９５　　特殊効果ナシ{br}装備可能キャラ　銀{end}",
-   "en": "",
+   "en": "Body   DEF +95   Special: None{br}Equip: Pops",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004C2B",
    "jp": "防具（体）　防御力＋１００　特殊効果ナシ{br}装備可能キャラ　主・あ・マ・し{end}",
-   "en": "",
+   "en": "Body   DEF +100   Special: None{br}Equip: You/Akane/Marian/Shoko",
    "list": false,
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004C60",
    "jp": "防具（体）　防御力＋１２５　特殊効果ナシ{br}装備可能キャラ　主・し{end}",
-   "en": "",
+   "en": "Body   DEF +125   Special: None{br}Equip: You/Shoko",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004C91",
@@ -851,74 +851,74 @@
   {
    "id": "004C9A",
    "jp": "防具（盾）　防御力＋５　　　特殊効果ナシ{br}装備可能キャラ　主・無{end}",
-   "en": "",
+   "en": "Shield   DEF +5   Special: None{br}Equip: You/Mudo",
    "list": false,
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004CCC",
    "jp": "防具（盾）　防御力＋１０　　特殊効果ナシ{br}装備可能キャラ　主・あ・マ・し{end}",
-   "en": "",
+   "en": "Shield   DEF +10   Special: None{br}Equip: You/Akane/Marian/Shoko",
    "list": false,
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004D01",
    "jp": "防具（盾）　防御力＋１５　　特殊効果ナシ{br}装備可能キャラ　主・無{end}",
-   "en": "",
+   "en": "Shield   DEF +15   Special: None{br}Equip: You/Mudo",
    "list": false,
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004D33",
    "jp": "防具（盾）　防御力＋２０　　特殊効果ナシ{br}装備可能キャラ　主・あ・マ・し{end}",
-   "en": "",
+   "en": "Shield   DEF +20   Special: None{br}Equip: You/Akane/Marian/Shoko",
    "list": false,
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004D68",
    "jp": "防具（盾）　防御力＋２５　　特殊効果ナシ{br}装備可能キャラ　主・マ・無{end}",
-   "en": "",
+   "en": "Shield   DEF +25   Special: None{br}Equip: You/Marian/Mudo",
    "list": false,
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004D9C",
    "jp": "防具（盾）　防御力＋３０　　特殊効果ナシ{br}装備可能キャラ　主・し{end}",
-   "en": "",
+   "en": "Shield   DEF +30   Special: None{br}Equip: You/Shoko",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004DCD",
    "jp": "防具（盾）　防御力＋４０　　特殊効果ナシ{br}装備可能キャラ　主{end}",
-   "en": "",
+   "en": "Shield   DEF +40   Special: None{br}Equip: You",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004DFC",
    "jp": "防具（盾）　防御力＋４３　　特殊効果アリ{br}装備可能キャラ　主・あ・マ・し・無{end}",
-   "en": "",
+   "en": "Shield   DEF +43   Special: Yes{br}Equip: Everyone but Pops",
    "list": false,
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004E34",
@@ -941,65 +941,65 @@
   {
    "id": "004E3A",
    "jp": "使うと　ＨＰが少し回復します{end}",
-   "en": "",
+   "en": "Restores a little HP when used.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004E4E",
    "jp": "使うと　ＨＰがかなり回復します{end}",
-   "en": "",
+   "en": "Restores a lot of HP when used.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004E62",
    "jp": "使うと　ＨＰが完全に回復します{end}",
-   "en": "",
+   "en": "Fully restores HP when used.",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004E78",
    "jp": "使うと　ＭＰが少し回復します{end}",
-   "en": "",
+   "en": "Restores a little MP when used.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004E8C",
    "jp": "使うと　ＭＰがかなり回復します{end}",
-   "en": "",
+   "en": "Restores a lot of MP when used.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004EA0",
    "jp": "使うと　ＨＰ・ＭＰともに完全に回復します{br}失神していても効果があります{end}",
-   "en": "",
+   "en": "Fully restores HP and MP when used.{br}Works even on someone knocked out.",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004ECE",
    "jp": "戦闘中に使うと　すいみん　混乱　もうもく{br}しびれが　全て快復します{end}",
-   "en": "",
+   "en": "Used in battle, cures sleep, confusion,{br}blindness and paralysis.",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004EFA",
@@ -1031,20 +1031,20 @@
   {
    "id": "004F03",
    "jp": "戦闘中に使うことはできませんが{br}純金でできた高価な　さかずきです{end}",
-   "en": "",
+   "en": "Can't be used in battle. A valuable{br}cup made of solid gold.",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "004F2D",
    "jp": "戦闘中に使うことはできませんが{br}銀でできた高価な　さかずきです{end}",
-   "en": "",
+   "en": "Can't be used in battle. A valuable{br}cup made of silver.",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

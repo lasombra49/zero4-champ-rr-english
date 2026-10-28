@@ -5,191 +5,191 @@
   {
    "id": "0039E6",
    "jp": "レース中　ＬＲボタンを同時に押すと{br}ジェットエンジンで走り出す{end}",
-   "en": "",
+   "en": "During a race, press L and R together to fire up the jet engine.",
    "list": false,
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003A0D",
    "jp": "タイヤのグリップが良くなります{end}",
-   "en": "",
+   "en": "Improves your tires' grip.",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003A1F",
    "jp": "警備のとき　敵の出現率が低くなります{end}",
-   "en": "",
+   "en": "Fewer enemies show up on guard duty.",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003A3A",
    "jp": "警備のとき　敵の出現率が高くなります{end}",
-   "en": "",
+   "en": "More enemies show up on guard duty.",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003A55",
    "jp": "銀玉おやじがフィーバー攻撃をする確率が{br}アップします{end}",
-   "en": "",
+   "en": "Raises the odds that Silver Ball Pops pulls a Fever Attack.",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003A77",
    "jp": "レース中の音楽が変わります{end}",
-   "en": "",
+   "en": "Changes the music during races.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003A8A",
    "jp": "レース中の音楽が変わります{end}",
-   "en": "",
+   "en": "Changes the music during races.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003A9D",
    "jp": "レース中の音楽が変わります{end}",
-   "en": "",
+   "en": "Changes the music during races.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003AB0",
    "jp": "レース中の音楽が変わります{end}",
-   "en": "",
+   "en": "Changes the music during races.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003AC3",
    "jp": "駐車場で車を動かす速度が{br}少し速くなります{end}",
-   "en": "",
+   "en": "Cars move a little faster in the parking-lot job.",
    "list": false,
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003AE3",
    "jp": "駐車場で車を動かす速度が{br}かなり速くなります{end}",
-   "en": "",
+   "en": "Cars move much faster in the parking-lot job.",
    "list": false,
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003B03",
    "jp": "ただのハンカチです{end}",
-   "en": "",
+   "en": "Just an ordinary handkerchief.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003B0E",
    "jp": "銀でできたバングルです{end}",
-   "en": "",
+   "en": "A bangle made of silver.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003B1C",
    "jp": "１８金のネックレスです{end}",
-   "en": "",
+   "en": "An 18-karat gold necklace.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003B2A",
    "jp": "ダイヤのついた指輪です{end}",
-   "en": "",
+   "en": "A ring with a diamond on it.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003B39",
    "jp": "ドラがのりやすくなります{end}",
-   "en": "",
+   "en": "Makes dora tiles come your way more often.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003B47",
    "jp": "配牌で一色系の手が来やすくなります{end}",
-   "en": "",
+   "en": "Your starting hand tends toward one-suit hands.",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003B61",
    "jp": "配牌で刻子系の手が来やすくなります{end}",
-   "en": "",
+   "en": "Your starting hand tends toward triplet hands.",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003B7B",
    "jp": "配牌でタンヤオ牌が来やすくなります{end}",
-   "en": "",
+   "en": "Your starting hand tends toward all-simples tiles.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003B92",
    "jp": "仲間を呼び出すことができます{end}",
-   "en": "",
+   "en": "Lets you call your companions.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003BA6",
    "jp": "戦車対戦のゲームソフトです{end}",
-   "en": "",
+   "en": "A Tank Battle game cartridge.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003BB9",
@@ -257,38 +257,38 @@
   {
    "id": "003BCE",
    "jp": "ヒミツです{end}",
-   "en": "",
+   "en": "It's a secret.",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003BD5",
    "jp": "ヒミツです{end}",
-   "en": "",
+   "en": "It's a secret.",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003BDC",
    "jp": "ヒミツです{end}",
-   "en": "",
+   "en": "It's a secret.",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003BE3",
    "jp": "ヒミツです{end}",
-   "en": "",
+   "en": "It's a secret.",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "003BEA",
