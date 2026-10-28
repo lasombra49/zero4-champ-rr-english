@@ -127,6 +127,8 @@ def segment_end(o, targets, list_mode):
         nxt = page_end(e)
         if nxt is None:
             return e
+        if any(t in targets for t in range(e + 1, nxt)):  # a "page" that runs over another string: not ours
+            return e
         e = nxt
 
 

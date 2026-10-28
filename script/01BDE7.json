@@ -14,110 +14,110 @@
   {
    "id": "01BE03",
    "jp": "スモールターボ{br}",
-   "en": "",
+   "en": "Small Turbo",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BE0B",
    "jp": "ミドルターボ{br}",
-   "en": "",
+   "en": "Medium Turbo",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BE12",
    "jp": "ビッグターボ{br}",
-   "en": "",
+   "en": "Big Turbo",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BE19",
    "jp": "スーパーチャージャー{br}",
-   "en": "",
+   "en": "Supercharger",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BE24",
    "jp": "ハイパーチャージャー{br}",
-   "en": "",
+   "en": "Hypercharger",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BE2F",
    "jp": "インタークーラー{br}",
-   "en": "",
+   "en": "Intercooler",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BE38",
    "jp": "４速ＭＴ{br}",
-   "en": "",
+   "en": "4-Speed MT",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BE3E",
    "jp": "６速ＭＴ{br}",
-   "en": "",
+   "en": "6-Speed MT",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BE44",
    "jp": "オートクラッチ{br}",
-   "en": "",
+   "en": "Auto Clutch",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BE4C",
    "jp": "スリックタイヤ{br}",
-   "en": "",
+   "en": "Slick Tires",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BE54",
    "jp": "レインタイヤ{br}",
-   "en": "",
+   "en": "Rain Tires",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BE5B",
    "jp": "スタッドレスタイヤ{br}",
-   "en": "",
+   "en": "Snow Tires",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

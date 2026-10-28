@@ -1,8 +1,39 @@
 {
  "_doc": "Per-table box overrides for tools/textfit.py. '*' applies to the whole table: px/lines for wrapped text, item_px for menu items. Verify each in game (docs/re/windows.md).",
- "00FC11": {"*": {"item_px": 48}},
- "00FC2A": {"*": {"item_px": 96, "px": 96}},
- "012151": {"*": {"item_px": 60}},
- "01730B": {"*": {"item_px": 40}},
- "018F96": {"*": {"item_px": 232}}
+ "00FC11": {
+  "*": {
+   "item_px": 48
+  }
+ },
+ "00FC2A": {
+  "*": {
+   "item_px": 96,
+   "px": 96
+  }
+ },
+ "012151": {
+  "*": {
+   "item_px": 60
+  }
+ },
+ "01730B": {
+  "*": {
+   "item_px": 40
+  }
+ },
+ "018F96": {
+  "*": {
+   "item_px": 232
+  }
+ },
+ "01BCB1": {
+  "*": {
+   "item_px": 156
+  }
+ },
+ "01BDE7": {
+  "*": {
+   "item_px": 84
+  }
+ }
 }

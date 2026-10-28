@@ -102,7 +102,8 @@ def profile(table_name, kind, segments):
                 lines = max(lines, len(page))
                 for ln in page:
                     px = max(px, jp_line_w(ln))
-        prof = {"px": min(max(px, 24), 236), "lines": max(lines, 1)}
+        # non-scene text may be drawn by paths that never page (instant menus): no pages beyond the JP's
+        prof = {"px": min(max(px, 24), 236), "lines": max(lines, 1), "pages_free": False}
     prof.update(over.get("*", {}))
     return prof, over
 
@@ -152,7 +153,8 @@ def fit_segment(seg, prof):
     text, probs = wrap(en, prof["px"], prof["lines"], term)
     if term == "{br}":
         pass
-    pages_en = text.count("{end}") + 1
+    body = text[: -len(term)] if term and text.endswith(term) else text
+    pages_en = body.count("{end}") + 1
     if pages_en > pages_jp and not prof.get("pages_free", True):
         probs.append(f"{pages_en} pages > {pages_jp} JP pages")
     return text, probs

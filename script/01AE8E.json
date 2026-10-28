@@ -5,524 +5,524 @@
   {
    "id": "01AF12",
    "jp": "ショップに行くか{eom}",
-   "en": "",
+   "en": "Guess I'll go to the shop.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01AF1E",
    "jp": "あいって娘が教えてくれた{br}ショップに行ってみるか{eom}",
-   "en": "",
+   "en": "Maybe I'll check out that shop Ai told me about.",
    "list": false,
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01AF3C",
    "jp": "やっぱ　やめとこ{eom}",
-   "en": "",
+   "en": "Nah, forget it.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01AF47",
    "jp": "いらっしゃいませ{eom}",
-   "en": "",
+   "en": "Welcome!",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01AF52",
    "jp": "もう帰るんですか？{eom}",
-   "en": "",
+   "en": "Leaving already?",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01AF5F",
    "jp": "また　おいでください{eom}",
-   "en": "",
+   "en": "Please come again.",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01AF6C",
    "jp": "今　車が１台も無いんですよ{br}すみません{eom}",
-   "en": "",
+   "en": "We don't have a single car in stock right now. Sorry.",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01AF86",
    "jp": "今は　こんな車があります{eom}",
-   "en": "",
+   "en": "Here's what we have right now.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01AF97",
    "jp": "車を下取りに出しますか？{eom}",
-   "en": "",
+   "en": "Would you like to trade in a car?",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01AFAA",
    "jp": "どの車を下取りに出しますか{eom}",
-   "en": "",
+   "en": "Which car would you like to trade in?",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01AFBE",
    "jp": "その車なら{c06}になります{br}いいですか？{eom}",
-   "en": "",
+   "en": "For that car, we can give you {c06}. Is that all right?",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01AFD4",
    "jp": "他の車を下取りに出しますか？{eom}",
-   "en": "",
+   "en": "Would you like to trade in another car?",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01AFEA",
    "jp": "お客さん{br}お金がたりませんよ{eom}",
-   "en": "",
+   "en": "Sir, you don't have enough money.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01AFFD",
    "jp": "どうもありがとうございます{br}車は整備して車庫に入れておきます{eom}",
-   "en": "",
+   "en": "Thank you very much! We'll service the car and put it in your garage.",
    "list": false,
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B024",
    "jp": "チューンルーレット　おやりになりますか？{eom}",
-   "en": "",
+   "en": "Would you like to try the Tune Roulette?",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B03B",
    "jp": "どうもありがとう{eom}",
-   "en": "",
+   "en": "Thank you very much.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B046",
    "jp": "うちのパーツは２０００ｃｃクラス以上の{br}車にしかつきませんから{br}注意してください{eom}",
-   "en": "",
+   "en": "Please note, our parts only fit cars in the 2000cc class and up.",
    "list": false,
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B076",
    "jp": "これを買いますか？{eom}",
-   "en": "",
+   "en": "Would you like to buy this?",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B083",
    "jp": "パーツは車につんでおきます{br}装着するのを忘れないようにしてください{br}じゃないと　レースに勝てませんよ{eom}",
-   "en": "",
+   "en": "We'll put the parts in your car. Don't forget to install them, or you won't win any races.",
    "list": false,
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B0BD",
    "jp": "お客さん　駐車場の方は・・・{eom}",
-   "en": "",
+   "en": "Sir, about your parking space...",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B0D3",
    "jp": "もう大丈夫{br}何台だって置けるよ{eom}",
-   "en": "",
+   "en": "It's all taken care of. I can park as many as I want.",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B0EB",
    "jp": "そうですか　そりゃ良かった{br}ところで　どんな車をお探しですか？{br}当店にはいろんな車がそろっておりますよ{eom}",
-   "en": "",
+   "en": "Is that so? Glad to hear it. So, what kind of car are you looking for? We have all sorts of cars in stock.",
    "list": false,
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B127",
    "jp": "ゼロヨンやるんだ{br}だから　加速が良くてかっこいいやつかな{br}それと　なるべく安いやつね{eom}",
-   "en": "",
+   "en": "I'm gonna race Zero-Yon. So something with great acceleration that looks cool. And as cheap as possible.",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B158",
    "jp": "そうですか{br}うちはスポーティーカー専門店だから{br}きっと気に入る車が　みつかりますよ{end}まあ　じかに見てもらうのが一番{br}さあどうぞ　こちらです{eom}",
-   "en": "",
+   "en": "I see. We specialize in sporty cars, so I'm sure you'll find one you like.{p}Of course, it's best to see them in person. Right this way.",
    "list": false,
    "max": 82,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B1AA",
    "jp": "どうもありがとうございます{br}今　車を整備してますから{br}少々お待ちください{end}お客さん　ゼロヨンやるそうですが{br}埠頭の方へは　よく行かれるんですか？{eom}",
-   "en": "",
+   "en": "Thank you very much. We're servicing the car now, so please wait a moment.{p}I hear you race Zero-Yon, sir. Do you go down to the wharf often?",
    "list": false,
    "max": 88,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B202",
    "jp": "埠頭？　なにそれ{eom}",
-   "en": "",
+   "en": "The wharf? What's that?",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B20F",
    "jp": "えっ　ご存じないんですか{br}埠頭といえば草ゼロヨンの{br}メッカじゃないですか{eom}",
-   "en": "",
+   "en": "Huh? You don't know? The wharf is the mecca of street Zero-Yon!",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B23A",
    "jp": "そうなの？{br}今度行ってみよ{br}場所教えてくれる？{eom}",
-   "en": "",
+   "en": "Really? I'll have to check it out. Can you tell me where it is?",
    "list": false,
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B25A",
    "jp": "いいですけど　ノーマルで行っても{br}まず　勝てませんよ{br}それなりのチューンしなきゃ{eom}",
-   "en": "",
+   "en": "Sure, but if you go with a stock car, you won't stand a chance. You've got to tune it up properly.",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B287",
    "jp": "チューンって・・・{br}オレが買った車じゃ　勝てねえってのかよ{br}それとも　オレのうでが悪いってのか？{eom}",
-   "en": "",
+   "en": "Tune it up? Are you saying I can't win with the car I bought? Or are you saying I'm a lousy driver?",
    "list": false,
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B2BE",
    "jp": "そうじゃありませんよ{br}ゼロヨンはチューンが大切なんです{br}どんなにいい車でもノーマルじゃ勝てません{end}ノーマルで日本一速い車だって{br}ゼロヨン用にチューンした軽自動車には{br}かなわないんですよ{eom}",
-   "en": "",
+   "en": "Not at all. In Zero-Yon, tuning is everything. No matter how good the car, you can't win stock.{p}Even the fastest stock car in Japan can't beat a kei minicar tuned for Zero-Yon.",
    "list": false,
    "max": 110,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B32C",
    "jp": "おい　そりゃ本当か？{br}じゃあ　２８０馬力のスープラでも{br}チューンしたスターレットには・・・{eom}",
-   "en": "",
+   "en": "Hey, is that true? So even a 280-horsepower Supra can't beat a tuned Starlet...",
    "list": false,
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B360",
    "jp": "まず　勝てませんね{eom}",
-   "en": "",
+   "en": "Not a chance.",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B36D",
    "jp": "そうか・・・　そういうことだったのか・・{br}あの野郎　だから好きな車を選べなんて{br}余裕かまして　やがったんだな{eom}",
-   "en": "",
+   "en": "I see... So that's how it is... That's why that jerk was so cocky, telling me to pick any car I wanted.",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B3AD",
    "jp": "サンキュー{br}いろいろ勉強になったぜ！{eom}",
-   "en": "",
+   "en": "Thanks! You taught me a lot!",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B3C4",
    "jp": "いいえ　どういたしまして{br}うちはチューンナップパーツ等も{br}多数とりそろえておりますので{end}それから　車を買っていただいたお客様には{br}大変すばらしいサービスを行っております{eom}",
-   "en": "",
+   "en": "Not at all. We also carry a wide range of tune-up parts.{p}And for customers who buy a car from us, we offer a very special service.",
    "list": false,
    "max": 98,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B426",
    "jp": "サービス？{eom}",
-   "en": "",
+   "en": "A service?",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B42E",
    "jp": "はい{br}お客様に回転するマトを{br}Ａボタンで止めていただきまして{end}上の矢印の所に止まったチューンを{br}ただで　やらせていただきます{br}名づけて　チューンルーレット！{eom}",
-   "en": "",
+   "en": "Yes. You stop a spinning wheel with the A Button...{p}And we'll do whichever tune-up it stops on, under the arrow, for free. We call it the Tune Roulette!",
    "list": false,
    "max": 93,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B48B",
    "jp": "ふーん{eom}",
-   "en": "",
+   "en": "Huh.",
    "list": false,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B491",
    "jp": "おめでとうございます{br}{c05}が当たりました{end}さっそく　お取り付けいたします{eom}",
-   "en": "",
+   "en": "Congratulations! You won the {c05}!{p}We'll install it right away.",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B4BB",
    "jp": "おめでとうございます{br}{c05}と{c05}が{br}当たりました{end}さっそく　お取り付けいたします{eom}",
-   "en": "",
+   "en": "Congratulations! You won the {c05} and the {c05}!{p}We'll install them right away.",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B4E8",
    "jp": "サンキュー{eom}",
-   "en": "",
+   "en": "Thanks!",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B4F0",
    "jp": "いや　やめとくよ{br}ノーマルのときの性能も知っておきたいし{eom}",
-   "en": "",
+   "en": "Nah, I'll pass. I want to know how it performs stock first.",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B512",
    "jp": "そうですか{br}では　この「銀のさかずき」をさしあげます{eom}",
-   "en": "",
+   "en": "I see. Then please accept this \"Silver Cup.\"",
    "list": false,
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B530",
    "jp": "サンキュー{eom}",
-   "en": "",
+   "en": "Thanks!",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B538",
    "jp": "どの車をチューンしますか？{eom}",
-   "en": "",
+   "en": "Which car would you like tuned?",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B549",
    "jp": "その車は　もう全部やってあります{eom}",
-   "en": "",
+   "en": "That car's already had everything done.",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B55F",
    "jp": "このチューンをやりますか？{eom}",
-   "en": "",
+   "en": "Would you like this tune-up?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B56F",
    "jp": "あの　ここプロストリートって店？{eom}",
-   "en": "",
+   "en": "Um, is this the shop called Pro Street?",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B583",
    "jp": "はい　そうですよ{eom}",
-   "en": "",
+   "en": "Yes, it is.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B58E",
    "jp": "オレ　あいって娘に紹介されて来たんだけど{eom}",
-   "en": "",
+   "en": "A girl named Ai sent me.",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B5A9",
    "jp": "ああ　そうですか　あなたが{eom}",
-   "en": "",
+   "en": "Ah, so you're the one.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B5B9",
    "jp": "あの娘　この店の・・・{eom}",
-   "en": "",
+   "en": "Is she... from this shop?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B5C9",
    "jp": "あの娘は　私の妹なんですよ{br}ファッションモデルをやってましてね{br}今度ニューヨークに行くんです{end}あなたのことは　あいから聞いています{br}安くしてやってくれって言われてますよ{eom}",
-   "en": "",
+   "en": "She's my little sister. She works as a fashion model, and she's going to New York soon.{p}Ai told me about you. She asked me to give you a good price.",
    "list": false,
    "max": 97,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B62A",
    "jp": "ニューヨークって・・・{br}いつ帰ってくるんですか？{eom}",
-   "en": "",
+   "en": "New York... When's she coming back?",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B646",
    "jp": "さあ　２年になるのか３年になるのか{br}本人は売れっ子になるまで絶対に{br}帰ってこないって言ってますがね・・・{eom}",
-   "en": "",
+   "en": "Who knows? Two years, maybe three. She says she won't come back until she's made it big...",
    "list": false,
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B687",
    "jp": "そうなんだ・・・{eom}",
-   "en": "",
+   "en": "I see...",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01B692",
    "jp": "ゼロヨンやってるんですって？{br}うちはゼロヨンには　めっぽう強いですよ{br}車もパーツも　いい物がそろってます{end}ただし　２０００ｃｃクラス以上の物しか{br}ありませんがね{br}ゼロヨンやるのなら　その方がいいでしょう{eom}",
-   "en": "",
+   "en": "I hear you race Zero-Yon? We're very strong in Zero-Yon here. We carry great cars and parts.{p}Only for the 2000cc class and up, though. If you're racing Zero-Yon, that's for the best.",
    "list": false,
    "max": 112,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

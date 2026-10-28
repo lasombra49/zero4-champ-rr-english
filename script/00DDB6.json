@@ -5,7 +5,7 @@
   {
    "id": "00DDBE",
    "jp": "刃先一帯の白く見える部分が　ぐの目という{br}美しい波形をしておるのじゃ{c05}{end}",
-   "en": "The pale band along the edge, called the temper line, forms a lovely wavy pattern.{c05}",
+   "en": "The pale temper line along the edge forms a lovely wavy pattern.{c05}",
    "list": false,
    "max": 49,
    "notes": "",
@@ -32,7 +32,7 @@
   {
    "id": "00DE38",
    "jp": "さやは黒光りしていて　その両端に{br}筒金と呼ばれる美しい金具がついておる{c05}{end}",
-   "en": "The scabbard is glossy black, with lovely metal fittings on both ends.{c05}",
+   "en": "The scabbard is glossy black, with lovely fittings at both ends.{c05}",
    "list": false,
    "max": 48,
    "notes": "",
