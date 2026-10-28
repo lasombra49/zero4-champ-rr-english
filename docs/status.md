@@ -13,7 +13,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     per-table overrides in `tools/windows.json` (menu widths marked there still need an in-game check).
   - Translated tables (script/*.json en): 00A2D5 00AAA5 00BE0A 00D1A9 00DDB6 00DE68 00E07A 00F7DD 00FC11 00FC2A
     010788 011ABE 012151 012472 01331F 014560 0156B5 0169F8 017116 01730B 0174CE 018374 018A2D 018F96.
+  - Source research (D8): `docs/style-reference.md` now carries sourced series canon, Yokohama setting, era
+    notes, voices for every recurring character, racing/RPG terms; `tools/terms.json` + lint gate period terms.
 - **Next:**
+  - Tone review of all 2497 translated lines against the style reference (the lint only catches words):
+    Daisuke's flip, Mayumi, the Champ, Kansai/Kyoto/samurai voices, RPG wording. Then the remaining 337.
   - Translate the remaining tables (`python3 tools/batches.py export <TABLE>`; list: `ls script`).
   - Name-entry keyboard (009A9D) is text: redo for English letters, and the name-entry renderer DMAs 64 bytes per
     glyph, so VWF letters there get cut (seen as green junk right of ABCDE). Handle with the keyboard rework.
