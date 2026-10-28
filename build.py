@@ -22,6 +22,7 @@ from tbl import Table  # noqa: E402
 ORIG = ROOT / "rom" / "Zero 4 Champ RR (Japan) (Rev 1).sfc"
 SIZE = 0x300000           # 3 MB
 FREE_START = 0x200000      # bank $40
+CODE_START = 0x2F8000      # bank $5F: engine code and data (asm/main.asm); text stays below
 ASAR = ROOT / "tools" / "asar" / "asar"
 
 
@@ -73,7 +74,7 @@ def marker(s):
             tail = t
             break
     head = "".join(tok for tok in ("{c05}",) if jp.startswith(tok))
-    return f"{head}[{s['id']}]" .replace("[", "<").replace("]", ">") + tail
+    return f"{head}#{s['id']}" + tail
 
 
 def build(mode):
@@ -95,7 +96,7 @@ def build(mode):
 
     rom += bytes([0xFF]) * (SIZE - len(rom))
     rom[0x7FD7] = 0x0C
-    alloc = Bank()
+    alloc = Bank(end=CODE_START)
     tables, _, _ = inventory.build()
     codec = jp if mode in ("jp",) else en
     for t in tables:

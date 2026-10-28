@@ -105,16 +105,13 @@ def page_end(o, limit=1500):
 
 def segment_end(o, targets, list_mode):
     """End of the segment starting at o."""
-    if list_mode:  # menu list item: runs to the next target, or to the list's 00 00
+    if list_mode:  # menu list item: one line, through its 00 (a list's last item is followed by code/data)
         i = o
         while True:
             if i != o and i in targets:
                 return i
-            if ROM[i] == 0 and ROM[i + 1] == 0:
-                return i + 2
             if ROM[i] == 0:
-                i += 1
-                continue
+                return i + 1
             n = tok_len(i)
             if n is None:
                 return i
