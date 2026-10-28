@@ -5,506 +5,506 @@
   {
    "id": "011B46",
    "jp": "そんな安物いらないわ{eom}",
-   "en": "",
+   "en": "I don't want cheap junk like that.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011B55",
    "jp": "あーあ　行っちゃった{end}とっとと帰ろう{eom}",
-   "en": "",
+   "en": "Aww, she's gone.{p}Guess I'll head home.",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011B6D",
    "jp": "ねー　彼女　お茶しない？{eom}",
-   "en": "",
+   "en": "Hey, babe, wanna grab some coffee?",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011B7F",
    "jp": "あんた　何いってんの{br}身のほど知りなさいよ{eom}",
-   "en": "",
+   "en": "What are you saying? Know your place.",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011B9A",
    "jp": "まあ　そういわないで{br}オレって　いい男だぜ{eom}",
-   "en": "",
+   "en": "Aw, don't be like that. I'm a pretty great guy, y'know.",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011BB3",
    "jp": "ふーん　お金持ってる？{eom}",
-   "en": "",
+   "en": "Hmm. Do you have money?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011BC3",
    "jp": "も　持ってるよ{eom}",
-   "en": "",
+   "en": "S-sure I do.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011BCE",
    "jp": "年収は？{eom}",
-   "en": "",
+   "en": "What's your annual income?",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011BD7",
    "jp": "ねんしゅうって・・・{eom}",
-   "en": "",
+   "en": "Annual income...?",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011BE4",
    "jp": "あなたどうせ　プー太郎なんでしょ{br}私　お金持ってて気前のいい人じゃなきゃ{br}いやなのよね{end}それなのに　声かけてくる奴は{br}びんぼうなプー太郎ばっかり{br}いやんなっちゃうわ{eom}",
-   "en": "",
+   "en": "You're just some jobless bum, aren't you? I only date guys who have money and know how to spend it.{p}But the only ones who ever hit on me are broke bums. It's so annoying.",
    "list": false,
    "max": 98,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011C46",
    "jp": "あの　オレ　ゼロヨンやってて・・・{eom}",
-   "en": "",
+   "en": "Well, uh, I'm into Zero-Yon, so...",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011C5A",
    "jp": "そういうわけだから{br}じゃあね{eom}",
-   "en": "",
+   "en": "So that's how it is. Bye now.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011C6B",
    "jp": "ねー　彼女　お茶しよう{eom}",
-   "en": "",
+   "en": "Hey, babe, let's go for coffee.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011C7C",
    "jp": "また　あんたなの{br}ほんっとに　ヒマよね{br}他にやることないの？{eom}",
-   "en": "",
+   "en": "You again? You really have too much time on your hands. Don't you have anything better to do?",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011C9E",
    "jp": "まあ　そう言うなって{eom}",
-   "en": "",
+   "en": "Aw, don't say that.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011CAC",
    "jp": "私　忙しいんだから{br}あんたなんか相手してるヒマないの{br}じゃあね{eom}",
-   "en": "",
+   "en": "I'm busy, okay? I don't have time to waste on you. Bye.",
    "list": false,
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011CD2",
    "jp": "ちょっと　待った{br}今日はプレゼントがあるんだ{eom}",
-   "en": "",
+   "en": "Hold on a sec! I've got a present for you today.",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011CEE",
    "jp": "プレゼント？{eom}",
-   "en": "",
+   "en": "A present?",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011CF7",
    "jp": "ほら　これだよ{eom}",
-   "en": "",
+   "en": "Here, check it out.",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011D01",
    "jp": "ねーねー　オレとお茶しようよ{eom}",
-   "en": "",
+   "en": "C'mon, c'mon, come have coffee with me.",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011D13",
    "jp": "あんた　ほんっとに　しつこいわね！{eom}",
-   "en": "",
+   "en": "You are SO persistent!",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011D27",
    "jp": "そう　オレってしつこいの{eom}",
-   "en": "",
+   "en": "Yep, I'm persistent.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011D36",
    "jp": "まったく　バッカじゃないの{eom}",
-   "en": "",
+   "en": "Honestly, are you an idiot or what?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011D46",
    "jp": "そう　オレってバカなんだ{br}だからデートしよ{eom}",
-   "en": "",
+   "en": "Yep, I'm an idiot. So let's go on a date.",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011D5E",
    "jp": "・・・・・・・・・{eom}",
-   "en": "",
+   "en": ".........",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011D6A",
    "jp": "フー　あんたには負けたわ{br}わかったわよ　デートしてあげる{br}そのかわり　楽しませてよ{eom}",
-   "en": "",
+   "en": "Whew... You win. Fine, I'll go on a date with you. But you'd better show me a good time.",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011D98",
    "jp": "まかしとけ！{eom}",
-   "en": "",
+   "en": "Leave it to me!",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011DA1",
    "jp": "えっ！　これダイヤじゃない！{br}私にくれるの？{eom}",
-   "en": "",
+   "en": "Wha--! Is this a diamond?! You're giving it to me?",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011DBB",
    "jp": "なっ　オレびんぼうじゃないだろ{eom}",
-   "en": "",
+   "en": "See? I'm not broke, right?",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011DCD",
    "jp": "あんたって　本当に女にうえてるのね{br}いいわ　デートしてあげる{eom}",
-   "en": "",
+   "en": "You're really desperate for a girl, huh? Fine, I'll go on a date with you.",
    "list": false,
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011DF1",
    "jp": "やった！{eom}",
-   "en": "",
+   "en": "All right!",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011DF8",
    "jp": "でも　デートするんだったら{br}楽しませてくれなきゃイヤよ{eom}",
-   "en": "",
+   "en": "But if we're going on a date, you'd better show me a good time.",
    "list": false,
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011E17",
    "jp": "まかしとけ！{eom}",
-   "en": "",
+   "en": "Leave it to me!",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011E20",
    "jp": "どこに連れて行ってくれるの？{eom}",
-   "en": "",
+   "en": "Where are you taking me?",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011E33",
    "jp": "うーん　どこにしよう{eom}",
-   "en": "",
+   "en": "Hmm, where to...",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011E40",
    "jp": "ちょちょっと待った　他のとこ行こう{eom}",
-   "en": "",
+   "en": "W-wait a sec, let's go somewhere else.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011E57",
    "jp": "海の見える公園っていいねー{eom}",
-   "en": "",
+   "en": "A park with an ocean view is nice, huh?",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011E6B",
    "jp": "あんた　こんなとこ来て楽しいわけ？{br}ガキじゃあるまいし　私帰るわよ{eom}",
-   "en": "",
+   "en": "You actually think this is fun? I'm not a little kid. I'm going home.",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011E93",
    "jp": "ここが新しい空港　ビッグバードだ{br}トレンディーな　デートスポットだぜ{eom}",
-   "en": "",
+   "en": "This is the new airport, Big Bird! The trendiest date spot around!",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011EBB",
    "jp": "あんた　今ごろ何言ってんの？{br}もう何度も来たわよ{eom}",
-   "en": "",
+   "en": "What, are you just finding out now? I've been here tons of times.",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011EDC",
    "jp": "肉まんのうまい店知ってんだ{br}具がたっぷり入ってんだぜ{eom}",
-   "en": "",
+   "en": "I know a place with great pork buns. They're stuffed full!",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011EFE",
    "jp": "おなかなんか　へってないわよ{br}もっと他にいいとこ知らないの{br}つまんないわね{eom}",
-   "en": "",
+   "en": "I'm not hungry. Don't you know any better places? This is so boring.",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011F28",
    "jp": "ここはどこ？{eom}",
-   "en": "",
+   "en": "Where are we?",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011F31",
    "jp": "ゼロヨンのサーキットさ！{eom}",
-   "en": "",
+   "en": "The Zero-Yon circuit!",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011F40",
    "jp": "だから？{eom}",
-   "en": "",
+   "en": "And?",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011F47",
    "jp": "い　いやその{br}オレ　ゼロヨンやってて・・・{eom}",
-   "en": "",
+   "en": "W-well, uh, it's just, I'm into Zero-Yon, so...",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011F5F",
    "jp": "私　帰る{eom}",
-   "en": "",
+   "en": "I'm going home.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011F68",
    "jp": "もういいわ{eom}",
-   "en": "",
+   "en": "Forget it.",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011F70",
    "jp": "そんなこと言わないで{eom}",
-   "en": "",
+   "en": "Don't say that.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011F7E",
    "jp": "私　びんぼうはキライって言ったでしょ{eom}",
-   "en": "",
+   "en": "I told you, I hate broke guys.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011F95",
    "jp": "オレ　びんぼうじゃないってば・・・{eom}",
-   "en": "",
+   "en": "I keep telling you, I'm not broke...",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011FA9",
    "jp": "そんな小さい車に乗っててよく言うわね{br}外車じゃなくてもいいけど{br}せめて２０００ＣＣ以上の車に乗りなさいよ{eom}",
-   "en": "",
+   "en": "Big talk, driving such a tiny car. It doesn't have to be an import, but at least drive something over 2000cc.",
    "list": false,
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011FEA",
    "jp": "でもオレの知ってるショップ{br}小さい車しか　おいてなくて・・・{eom}",
-   "en": "",
+   "en": "But the shop I know only carries small cars...",
    "list": false,
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01200E",
    "jp": "だったら私の知ってる店　教えてあげるわ{br}元町のプロストリートに行ってみなさい{br}ゼロヨン用のパーツも売ってるわ{end}あいって娘に聞いて来たって言えば{br}サービスしてもらえるはずよ{end}あと　このダイヤのリングは返すわ{br}あなたみたいな　びんぼうな人から{br}こんな高い物もらえないもの{end}じゃあね　さよなら{eom}",
-   "en": "",
+   "en": "Then I'll tell you about a shop I know. Go to Pro Street in Motomachi. They sell Zero-Yon parts, too.{p}Tell them Ai sent you, and they should give you a good deal.{p}And I'm giving this diamond ring back. I can't take something this expensive from a broke guy like you.{p}Well, see you. Bye.",
    "list": false,
    "max": 166,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0120B4",
    "jp": "だったら私の知ってる店　教えてあげるわ{br}中通りのプロストリートって店に行きなさい{br}ゼロヨン用のパーツも売ってるわ{end}あいって娘に聞いて来たって言えば{br}サービスしてもらえるはずよ{end}じゃあね　さよなら{eom}",
-   "en": "",
+   "en": "Then I'll tell you about a shop I know. Go to Pro Street, the shop on Naka-dori. They sell Zero-Yon parts, too.{p}Tell them Ai sent you, and they should give you a good deal.{p}Well, see you. Bye.",
    "list": false,
    "max": 116,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012128",
    "jp": "おーい　待ってくれ――！！{end}あーあ　いっちゃった{end}とっとと帰ろう{eom}",
-   "en": "",
+   "en": "Hey! Waaait!!{p}Aww, she's gone.{p}Guess I'll head home.",
    "list": false,
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

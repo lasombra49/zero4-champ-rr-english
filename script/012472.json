@@ -5,920 +5,920 @@
   {
    "id": "01254E",
    "jp": "はい{eom}",
-   "en": "",
+   "en": "Hello?",
    "list": false,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012553",
    "jp": "私　ヒロコ{eom}",
-   "en": "",
+   "en": "It's me, Hiroko.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01255C",
    "jp": "ああ　ヒロコか{br}どうした？{eom}",
-   "en": "",
+   "en": "Oh, Hiroko. What's up?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01256C",
    "jp": "あのね　この間紹介したリツコがね{br}{c05}君に会いたいっていうの{eom}",
-   "en": "",
+   "en": "Listen, Ritsuko, the girl I introduced you to the other day... She says she wants to see you, {c05}.",
    "list": false,
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012591",
    "jp": "えっ　リツコちゃんが？{eom}",
-   "en": "",
+   "en": "Huh? Ritsuko does?",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01259F",
    "jp": "そうなのよ　あの後あなたのことを{br}とんでもない男だって言ってたのに{br}いったい　どういう風の吹きまわしかしら{eom}",
-   "en": "",
+   "en": "That's right. After last time, she was saying what an awful guy you were... I wonder what changed her mind.",
    "list": false,
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0125DC",
    "jp": "やっとオレの良さに気づいたんじゃないかな{eom}",
-   "en": "",
+   "en": "Maybe she finally noticed what a great guy I am.",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0125F5",
    "jp": "それは　ないだろうけど{eom}",
-   "en": "",
+   "en": "I doubt it's THAT.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012603",
    "jp": "どういう意味だよ！{eom}",
-   "en": "",
+   "en": "What's that supposed to mean?!",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012611",
    "jp": "そんなことより　今日ヒマでしょ{eom}",
-   "en": "",
+   "en": "Never mind that. You're free today, right?",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012625",
    "jp": "なんで　ヒマだって決めつけるんだよ{eom}",
-   "en": "",
+   "en": "Why do you just assume I'm free?",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01263A",
    "jp": "だって　彼女もいない浪人生が{br}ヒマじゃないわけ　ないじゃない{eom}",
-   "en": "",
+   "en": "Because there's no way a ronin with no girlfriend has anything to do.",
    "list": false,
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012660",
    "jp": "・・・・・・・・・・{eom}",
-   "en": "",
+   "en": "..........",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01266D",
    "jp": "ヒマな自分が情けない・・・{eom}",
-   "en": "",
+   "en": "It's pathetic how free I am...",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012680",
    "jp": "じゃ　１２時に港公園ね{br}さよなら{eom}",
-   "en": "",
+   "en": "Okay, Harbor Park at 12. Bye.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012697",
    "jp": "オレも　なめられたもんだよなあ・・・{end}でも　リツコちゃん何の用だろ{eom}",
-   "en": "",
+   "en": "Man, she really takes me for a chump...{p}But I wonder what Ritsuko wants...",
    "list": false,
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0126BE",
    "jp": "もしかして・・・{eom}",
-   "en": "",
+   "en": "Could it be...",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0126C9",
    "jp": "「私　一目見て　{c05}君のこと{br}　好きになっちゃった」{eom}",
-   "en": "",
+   "en": "\"I fell for you, {c05}, the moment I saw you.\"",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0126EB",
    "jp": "実はボクもなんだ{eom}",
-   "en": "",
+   "en": "\"Actually, so did I.\"",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0126F7",
    "jp": "「あんな心にもないこと言って{br}　ごめんなさいね」{eom}",
-   "en": "",
+   "en": "\"I'm so sorry for saying all those things I didn't mean.\"",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012714",
    "jp": "いいんだよ　よくあることさ{eom}",
-   "en": "",
+   "en": "\"It's okay. It happens.\"",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012724",
    "jp": "「あなたって　やさしいのね{br}　もう私　がまんできない{br}　どうにでもしてっ！」{eom}",
-   "en": "",
+   "en": "\"You're so sweet... I can't hold back anymore... I'm all yours!\"",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01274E",
    "jp": "なんちって　なんちって！{br}うひ―――――っ{br}たまんねえ！{eom}",
-   "en": "",
+   "en": "Ooh, ooh! Yeee-hee-hee! I can't stand it!",
    "list": false,
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012772",
    "jp": "あっ　こんなことやってる場合じゃねえ{br}港公園に行かなきゃ{eom}",
-   "en": "",
+   "en": "Oh crap, no time for this! I gotta get to Harbor Park!",
    "list": false,
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012797",
    "jp": "リツコちゃん！{eom}",
-   "en": "",
+   "en": "Ritsuko!",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0127A1",
    "jp": "こんちは{eom}",
-   "en": "",
+   "en": "Hi there.",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0127A8",
    "jp": "あれ　君は？{eom}",
-   "en": "",
+   "en": "Huh? You're...",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0127B2",
    "jp": "紹介するわ　私の友達でまゆみっていうの{br}アメリカに　いっしょに行ってた娘よ{end}今日は彼女が　ぜひあなたに会いたいって{br}言うから　しょうがなく来たの{eom}",
-   "en": "",
+   "en": "Let me introduce you. This is my friend Mayumi. She went to America with me.{p}She said she just HAD to meet you today, so I had no choice but to come along.",
    "list": false,
    "max": 90,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01280C",
    "jp": "またそんな　心にもないことを・・・{eom}",
-   "en": "",
+   "en": "There you go again, saying things you don't mean...",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012821",
    "jp": "まゆみちゃんっていうのかあ{br}この間　港タワーで会ったよね{eom}",
-   "en": "",
+   "en": "So your name's Mayumi, huh? We met at Harbor Tower the other day, didn't we?",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012843",
    "jp": "あのときは　どうも{eom}",
-   "en": "",
+   "en": "Thanks for that time.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01284F",
    "jp": "あなた達　知り合いだったの？{eom}",
-   "en": "",
+   "en": "You two know each other?",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012863",
    "jp": "知り合いってほどの　もんじゃないけど{br}２度ほど会ったことあるわ{eom}",
-   "en": "",
+   "en": "I wouldn't say we KNOW each other. We've met a couple of times.",
    "list": false,
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012889",
    "jp": "あっそう　だったら私は必要ないわね{br}さよなら{eom}",
-   "en": "",
+   "en": "Oh, really? Then you don't need me here. Goodbye.",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0128A5",
    "jp": "あっ　リツコちゃん！{eom}",
-   "en": "",
+   "en": "Ah, Ritsuko!",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0128B2",
    "jp": "まあ　まゆみちゃんがいるからいいか{eom}",
-   "en": "",
+   "en": "Well, I've got Mayumi here, so I guess it's fine.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0128C6",
    "jp": "そんな　どっちつかずだから{br}彼女ができないのよ{eom}",
-   "en": "",
+   "en": "You're so wishy-washy. That's why you can't get a girlfriend.",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0128E2",
    "jp": "ゲッ　こりゃまた手きびしい{eom}",
-   "en": "",
+   "en": "Ouch! That's harsh.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0128F3",
    "jp": "君さ　サーキットでチャンプのこと{br}かばってたよね{eom}",
-   "en": "",
+   "en": "Hey, you were sticking up for the Champ at the circuit, weren't you?",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01290F",
    "jp": "別に　かばってたわけじゃないわ{br}本当のことよ{end}現に　彼の速さは圧倒的だったでしょ{br}彼に勝てる人は　日本にはいないわ{br}世界中探しても　いないかも{eom}",
-   "en": "",
+   "en": "I wasn't sticking up for him. It's the truth.{p}You saw how fast he was. There's nobody in Japan who can beat him. Maybe nobody in the whole world.",
    "list": false,
    "max": 93,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01296C",
    "jp": "ここに　いるだろ{br}もうすぐオレが　チャンプをやぶって{br}Ｎｏ．１になるぜ{eom}",
-   "en": "",
+   "en": "Sure there is. Right here. Pretty soon I'm gonna beat the Champ and be Number One!",
    "list": false,
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012992",
    "jp": "まずムリね{br}レベルが違いすぎるわ{eom}",
-   "en": "",
+   "en": "Not a chance. You're in a whole different league.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0129A6",
    "jp": "そんなことねえよ{br}オレとチャンプの差は１秒くらいのもんだぜ{eom}",
-   "en": "",
+   "en": "No way. There's only about a second between me and the Champ.",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0129C8",
    "jp": "あなた　本当にゼロヨンやってるの？{br}１秒の差が　どれほどのものか{br}ぜんぜんわかってないじゃない{end}いいこと？{br}この場合の１秒の差っていうのはね{end}あなたが　４００ｍを走りきる頃には{br}チャンプは　５００ｍ地点を走ってるって{br}ことなのよ{eom}",
-   "en": "",
+   "en": "Do you really race Zero-Yon? You have no idea what one second means.{p}Listen. In this case, a one-second gap means...{p}By the time you finish your 400 meters, the Champ is already crossing the 500-meter mark.",
    "list": false,
    "max": 132,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012A4C",
    "jp": "そ　そんな{br}１００ｍも　差が出るってのか？{eom}",
-   "en": "",
+   "en": "N-no way... You mean there's a 100-meter difference?",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012A66",
    "jp": "そうよ{br}あなたに　１００ｍも先にいる{br}チャンプを　追い抜くことができるかしら{eom}",
-   "en": "",
+   "en": "That's right. Do you think you can overtake the Champ when he's 100 meters ahead of you?",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012A92",
    "jp": "・・・・・・・・・・{eom}",
-   "en": "",
+   "en": "..........",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012A9F",
    "jp": "そこでね{br}相談があるの{eom}",
-   "en": "",
+   "en": "So, about that... I have a proposal.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012AAF",
    "jp": "何だよ{eom}",
-   "en": "",
+   "en": "What is it?",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012AB6",
    "jp": "私を　チューナーとして使ってくれない？{eom}",
-   "en": "",
+   "en": "Will you take me on as your tuner?",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012ACE",
    "jp": "えっ！　君を{br}そんなの無理だよ{eom}",
-   "en": "",
+   "en": "Huh?! You? There's no way!",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012AE3",
    "jp": "どうして{eom}",
-   "en": "",
+   "en": "Why not?",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012AEA",
    "jp": "君　いくつだよ{br}チューンっていうのはね{br}長年のカンが必要なんだよ{end}君のような若い娘に{br}できるような仕事じゃない{eom}",
-   "en": "",
+   "en": "How old are you, anyway? Tuning takes years of experience and instinct.{p}It's not a job for a young girl like you.",
    "list": false,
    "max": 69,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012B2F",
    "jp": "やってみなくちゃ　わからないでしょ{eom}",
-   "en": "",
+   "en": "You won't know until you let me try.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012B43",
    "jp": "わかるよ　君には無理だ{eom}",
-   "en": "",
+   "en": "I do know. You can't do it.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012B54",
    "jp": "じゃ　賭ける？{eom}",
-   "en": "",
+   "en": "Then want to make a bet?",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012B5F",
    "jp": "賭けるって？{eom}",
-   "en": "",
+   "en": "A bet?",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012B69",
    "jp": "あなた　今日車で来てるんでしょ{br}その車を　今私に１時間だけいじらせて{end}それでパワーが上がったら　私の勝ち{br}上がらなかったら　あなたの勝ち{br}これでどう？{eom}",
-   "en": "",
+   "en": "You came here by car today, right? Let me tinker with it for just one hour.{p}If the power goes up, I win. If it doesn't, you win. How about it?",
    "list": false,
    "max": 93,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012BC6",
    "jp": "いいけど　何を賭ける？{eom}",
-   "en": "",
+   "en": "Sure. But what are we betting?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012BD6",
    "jp": "私が勝ったら　あなたがチャンプと戦う車を{br}私にチューンさせる{br}あなたが勝ったら・・・{eom}",
-   "en": "",
+   "en": "If I win, you let me tune the car you race against the Champ. If you win...",
    "list": false,
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012C09",
    "jp": "勝ったら？{eom}",
-   "en": "",
+   "en": "If I win?",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012C12",
    "jp": "あなたの言うことを　何でもきくわ{eom}",
-   "en": "",
+   "en": "I'll do anything you say.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012C27",
    "jp": "何でも？{eom}",
-   "en": "",
+   "en": "Anything?",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012C2F",
    "jp": "ええ{eom}",
-   "en": "",
+   "en": "Yes.",
    "list": false,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012C34",
    "jp": "（何でもっていったら{br}あんなことも　こんなことも・・・{br}グヘヘ）{eom}",
-   "en": "",
+   "en": "(Anything... That means this, and that, and... Heh heh heh...)",
    "list": false,
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012C58",
    "jp": "何やってるの？{eom}",
-   "en": "",
+   "en": "What are you doing?",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012C63",
    "jp": "い　いや　何でもない{eom}",
-   "en": "",
+   "en": "N-nothing! Nothing at all.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012C71",
    "jp": "どう？　賭ける？{eom}",
-   "en": "",
+   "en": "Well? Is it a bet?",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012C7D",
    "jp": "（そうか　わかったぞ{br}この娘　ただ単にオレの彼女に{br}なりたいんだ）{end}（だから　できもしないチューンを{br}やるなんていって・・・）{end}（そうならそうって　言えばいいのに{br}まあ　それが女心ってやつか・・・）{eom}",
-   "en": "",
+   "en": "(Aha, I get it. This girl just wants to be my girlfriend.){p}(That's why she's acting like she can do a tune-up she can't...){p}(She should just say so. Well, I guess that's how girls are...)",
    "list": false,
    "max": 111,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012CEC",
    "jp": "どうなの？{eom}",
-   "en": "",
+   "en": "Well?",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012CF4",
    "jp": "よし　わかった{br}君がそこまで言うのなら　試してみよう{end}オレは１時間その辺で時間をつぶしてるから{br}これ車のキーね{end}じゃあ　１時間後に・・・{eom}",
-   "en": "",
+   "en": "All right, you're on. If you're that set on it, let's give it a try.{p}I'll kill an hour around here somewhere. Here are the keys.{p}See you in an hour, then...",
    "list": false,
    "max": 85,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012D49",
    "jp": "そろそろ　１時間たつな・・・{eom}",
-   "en": "",
+   "en": "It's been almost an hour...",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012D5C",
    "jp": "・・・・・・・・・・{eom}",
-   "en": "",
+   "en": "..........",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012D69",
    "jp": "まさか　もう帰って来なかったりして・・・{end}そんなはずないよな{br}あんなかわいい娘が・・・{end}でも　人は見かけによらないっていうし・・{eom}",
-   "en": "",
+   "en": "What if she never comes back...{p}Nah, no way. Not a cute girl like that...{p}But they do say you can't judge a book by its cover...",
    "list": false,
    "max": 74,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012DB3",
    "jp": "いかんいかん{br}どうも人間不信におちいってる{br}こんなことだから　女の子にもてないんだ{eom}",
-   "en": "",
+   "en": "No, no, no! I'm turning into a paranoid wreck. This is exactly why girls don't like me.",
    "list": false,
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012DE5",
    "jp": "お待たせ{eom}",
-   "en": "",
+   "en": "Sorry I kept you waiting.",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012DED",
    "jp": "まゆみちゃん！{br}帰って来てくれたんだね{br}オレ　信じてたよ{eom}",
-   "en": "",
+   "en": "Mayumi! You came back! I knew I could trust you!",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012E0F",
    "jp": "何言ってんのよ{br}とにかく見てみてよ{br}私のチューンした　あなたの車{end}緑色のグラフが私がチューンする前のパワー{br}赤いグラフが　チューンした後よ{br}くらべてみて{eom}",
-   "en": "",
+   "en": "What are you talking about? Anyway, take a look at your car. I tuned it.{p}The green graph is the power before my tune-up. The red graph is after. Compare them.",
    "list": false,
    "max": 91,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012E6A",
    "jp": "すげえ　段違いにパワーアップしてる{eom}",
-   "en": "",
+   "en": "Whoa... It's way more powerful.",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012E80",
    "jp": "どう？　私のチューンは{eom}",
-   "en": "",
+   "en": "Well? What do you think of my tuning?",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012E8F",
    "jp": "すごいよ　これならチャンプに勝てるかも{eom}",
-   "en": "",
+   "en": "It's amazing! With this, maybe I can beat the Champ!",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012EA6",
    "jp": "フフ　やっとゼロヨンのドライバーらしい{br}顔になってきたわね{eom}",
-   "en": "",
+   "en": "Heh. Finally you're starting to look like a real Zero-Yon driver.",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012EC7",
    "jp": "お願いだ　オレのチューナーになってくれ{eom}",
-   "en": "",
+   "en": "Please, be my tuner!",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012EDE",
    "jp": "いいわよ{br}最初から　そのつもりだったんだから{br}ただし　私のチューンは長持ちしないわよ{eom}",
-   "en": "",
+   "en": "Sure. That was my plan from the start. But my tune-ups don't last long.",
    "list": false,
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012F10",
    "jp": "えっ　どういうこと{eom}",
-   "en": "",
+   "en": "Huh? What do you mean?",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012F1C",
    "jp": "私のチューンはね　車の持っている性能を{br}限界まで引き出すの{end}だから　３回も走ったらエンジンを{br}オーバーホールしないと　いけないわ{eom}",
-   "en": "",
+   "en": "My tuning pushes everything the car has right to the limit.{p}So after three runs, the engine needs an overhaul.",
    "list": false,
    "max": 79,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012F6B",
    "jp": "ということは　普段はそのチューンじゃ{br}走れないってわけだ{br}それじゃ　どうすんだよ{eom}",
-   "en": "",
+   "en": "Which means I can't drive around on that tune normally. So what do I do?",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012F99",
    "jp": "あなたの出場するレースに私もついていくわ{br}そしてサーキットピットでチューンするの{br}それだったら　問題ないでしょ{eom}",
-   "en": "",
+   "en": "I'll come along to the races you enter, and tune your car in the circuit pit. No problem that way, right?",
    "list": false,
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012FD8",
    "jp": "うーん　まあね{eom}",
-   "en": "",
+   "en": "Hmm... I guess.",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "012FE2",
    "jp": "これで決まりね{br}私の電話番号　教えとくわ{br}レースの前に連絡して{eom}",
-   "en": "",
+   "en": "Then it's settled. I'll give you my number. Call me before a race.",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01300E",
    "jp": "うん　わかった{eom}",
-   "en": "",
+   "en": "Okay, got it.",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "013018",
    "jp": "あっ　それから　これあげるわ{br}トリートメント{eom}",
-   "en": "",
+   "en": "Oh, and one more thing. Here, take this. It's Treatment.",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "013031",
    "jp": "トリートメントって{br}髪に栄養の？{eom}",
-   "en": "",
+   "en": "Treatment? Like the stuff you put in your hair?",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "013047",
    "jp": "くだらないギャグはやめて{eom}",
-   "en": "",
+   "en": "Spare me the lame jokes.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "013056",
    "jp": "いや　別にギャグって訳じゃあ・・・{eom}",
-   "en": "",
+   "en": "No, I wasn't really joking...",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01306C",
    "jp": "えっ？{br}あなた　トリートメント知らないの？{eom}",
-   "en": "",
+   "en": "Huh? You don't know what Treatment is?",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "013085",
    "jp": "ま　まあ・・・{eom}",
-   "en": "",
+   "en": "W-well...",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01308F",
    "jp": "あきれた{br}トリートメントっていうのはねえ{br}タイヤのグリップ力をあげるのよ{eom}",
-   "en": "",
+   "en": "Unbelievable. Treatment is something that improves your tires' grip.",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0130B7",
    "jp": "じゃあ　ＶＨＴみたいなもんか？{eom}",
-   "en": "",
+   "en": "So, like VHT?",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0130C9",
    "jp": "効果は同じだけど耐久性がぜんぜん上なの{br}アメリカじゃ　これがないと{br}ゼロヨンができないって言われてるくらいよ{end}もちろん　チャンプも使ってるわ{br}だから私もアメリカに行ったとき{br}手に入れておいたの{eom}",
-   "en": "",
+   "en": "Same effect, but it lasts way longer. In America, they say you can't run Zero-Yon without it.{p}The Champ uses it, of course. So I picked some up while I was in America.",
    "list": false,
    "max": 113,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01313A",
    "jp": "そうか{br}トリートメントか・・・{eom}",
-   "en": "",
+   "en": "I see... Treatment, huh...",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01314C",
    "jp": "じゃあね　私は帰るわ・・・{br}さよなら{eom}",
-   "en": "",
+   "en": "Well, I'm heading home. Bye.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
