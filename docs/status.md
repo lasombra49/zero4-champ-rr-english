@@ -16,8 +16,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Source research (D8): `docs/style-reference.md` now carries sourced series canon, Yokohama setting, era
     notes, voices for every recurring character, racing/RPG terms; `tools/terms.json` + lint gate period terms.
 - **Next:**
-  - Tone review of all 2497 translated lines against the style reference (the lint only catches words):
-    Daisuke's flip, Mayumi, the Champ, Kansai/Kyoto/samurai voices, RPG wording. Then the remaining 337.
+  - DONE 2026-10-28: tone review of all translated tables (20 fixes, work/review/r01-r10), RPG messages 03F87F
+    translated. Script complete except the name-entry keyboard 009A9D and 4 junk kana items in 0031C7 (unused).
   - Translate the remaining tables (`python3 tools/batches.py export <TABLE>`; list: `ls script`).
   - Name-entry keyboard (009A9D) is text: redo for English letters, and the name-entry renderer DMAs 64 bytes per
     glyph, so VWF letters there get cut (seen as green junk right of ABCDE). Handle with the keyboard rework.
