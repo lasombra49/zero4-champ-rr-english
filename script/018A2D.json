@@ -5,236 +5,236 @@
   {
    "id": "018A61",
    "jp": "あなたはこれから　おそろしい魔王を{br}退治しに行きます{br}その目的は次のどれですか？{end}",
-   "en": "",
+   "en": "You are about to set out to defeat a terrible Demon King. What is your reason for going?",
    "list": false,
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018A93",
    "jp": "あなたはこれから　おそろしい魔王を{br}退治しに行きます{br}あなたの肩に止まっている小鳥の正体は？{end}",
-   "en": "",
+   "en": "You are about to set out to defeat a terrible Demon King. What is the little bird on your shoulder, really?",
    "list": false,
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018ACE",
    "jp": "あなたはこれから　おそろしい魔王を{br}退治しに行きます{br}次の中から　何を持っていきますか？{end}",
-   "en": "",
+   "en": "You are about to set out to defeat a terrible Demon King. Which of these will you take with you?",
    "list": false,
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018B05",
    "jp": "あなたはこれから　おそろしい魔王を{br}退治しに行きます{br}次のうち　だれを連れて行きますか？{end}",
-   "en": "",
+   "en": "You are about to set out to defeat a terrible Demon King. Who will you take along?",
    "list": false,
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018B3B",
    "jp": "あなたはこれから　おそろしい魔王を{br}退治しに行きます{br}魔王の城までどうやって行きますか？{end}",
-   "en": "",
+   "en": "You are about to set out to defeat a terrible Demon King. How will you get to his castle?",
    "list": false,
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018B72",
    "jp": "あなたが森の中を歩いていると{br}１人の老婆が現れました{br}あなたはどうしますか？{end}",
-   "en": "",
+   "en": "As you walk through the forest, an old woman appears. What do you do?",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018BA1",
    "jp": "あなたが森の中を歩いていると{br}１件の家がありました{br}あなたはどうしますか？{end}",
-   "en": "",
+   "en": "As you walk through the forest, you come upon a house. What do you do?",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018BCD",
    "jp": "あなたが森の中を歩いていると{br}動物が現れました{br}その動物は次のどれだと思いますか？{end}",
-   "en": "",
+   "en": "As you walk through the forest, an animal appears. Which of these animals do you think it is?",
    "list": false,
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018C02",
    "jp": "あなたが森の中を歩いていると{br}ワナがしかけてありました{br}どんなワナですか？{end}",
-   "en": "",
+   "en": "As you walk through the forest, you find a trap someone has set. What kind of trap is it?",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018C2C",
    "jp": "あなたが森の中を歩いていると{br}１本の大きな木があります{br}それはどんな木でしょう？{end}",
-   "en": "",
+   "en": "As you walk through the forest, you see a huge tree. What kind of tree is it?",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018C5D",
    "jp": "長い旅の途中　仲間が病気になって{br}しまいました{br}あなたは　どうしますか{end}",
-   "en": "",
+   "en": "Partway through your long journey, a companion falls ill. What do you do?",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018C8A",
    "jp": "宿屋に泊まっていると{br}１人の旅の男が話しかけてきました{br}男は何と言ってきたと思いますか？{end}",
-   "en": "",
+   "en": "At an inn, a traveling man strikes up a conversation. What do you think he says?",
    "list": false,
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018CC3",
    "jp": "木かげで休んでいたら　魔王の手下が{br}あなたの大事な物を　盗んでいきました{br}それは何ですか？{end}",
-   "en": "",
+   "en": "While you rest in the shade, the Demon King's minion steals something precious to you. What is it?",
    "list": false,
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018CFD",
    "jp": "旅の途中　あなたはよく同じ夢を見ます{br}それは　どんな夢ですか？{end}",
-   "en": "",
+   "en": "During your journey, you often have the same dream. What is that dream?",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018D25",
    "jp": "あなたの目の前に　妖精が現れました{br}その妖精はどんな姿をしていますか？{end}",
-   "en": "",
+   "en": "A fairy appears before you. What does the fairy look like?",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018D52",
    "jp": "あなたの目の前に　おそろしい魔王が{br}現れました{br}その正体は　何ですか？{end}",
-   "en": "",
+   "en": "The terrible Demon King appears before you. What is his true form?",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018D7F",
    "jp": "あなたの目の前に　おそろしい魔王が{br}現れました{br}あなたは　どういう戦い方をしますか？{end}",
-   "en": "",
+   "en": "The terrible Demon King appears before you. How do you fight?",
    "list": false,
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018DB2",
    "jp": "あなたの目の前に　おそろしい魔王が{br}現れました{br}魔王の弱点は　どこだと思いますか？{end}",
-   "en": "",
+   "en": "The terrible Demon King appears before you. Where do you think his weak spot is?",
    "list": false,
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018DE7",
    "jp": "あなたの目の前に　おそろしい魔王が{br}現れました{br}まずあなたは　どうやって戦いますか？{end}",
-   "en": "",
+   "en": "The terrible Demon King appears before you. How do you begin the battle?",
    "list": false,
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018E19",
    "jp": "あなたは　魔王に剣で切りかかりましたが{br}まったくダメージを与えることができません{br}あなたは　どうしますか？{end}",
-   "en": "",
+   "en": "You slash at the Demon King with your sword, but you can't do any damage at all. What do you do?",
    "list": false,
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018E55",
    "jp": "あなたが魔王にとどめを刺そうとしたところ{br}魔王が「命だけは助けてくれ」と言いました{br}あなたは　どうしますか？{end}",
-   "en": "",
+   "en": "As you go to finish off the Demon King, he begs, \"Please, spare my life!\" What do you do?",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018E95",
    "jp": "あなたは　魔王を倒した後{br}かくし部屋を見つけました{br}その部屋には　何がありますか？{end}",
-   "en": "",
+   "en": "After defeating the Demon King, you find a hidden room. What is inside?",
    "list": false,
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018ECA",
    "jp": "あなたが魔王にとどめを刺そうとしたところ{br}魔王が変形しだしました{br}あなたは　どうしますか？{end}",
-   "en": "",
+   "en": "As you go to finish off the Demon King, he begins to transform. What do you do?",
    "list": false,
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018F00",
    "jp": "あなたは魔王を倒し　そのことを人々に{br}話しました{br}それを聞いた人々は何と言いましたか？{end}",
-   "en": "",
+   "en": "You defeat the Demon King and tell everyone about it. What do the people say?",
    "list": false,
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018F38",
    "jp": "あなたは　見事魔王を倒し　村に戻りました{br}その後　あなたはどうしますか？{end}",
-   "en": "",
+   "en": "You defeat the Demon King and return to your village a hero. What do you do next?",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018F66",
    "jp": "あなたが生きていくうえで{br}一番大事だと思うことは{br}次の３つのうち　どれですか？{end}",
-   "en": "",
+   "en": "In living your life, which of these three things do you think matters most?",
    "list": false,
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

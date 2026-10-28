@@ -5,542 +5,542 @@
   {
    "id": "0183F8",
    "jp": "そこの美しい　おじょうさん{eom}",
-   "en": "",
+   "en": "Excuse me, you lovely young lady.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018409",
    "jp": "えっ？{eom}",
-   "en": "",
+   "en": "Huh?",
    "list": false,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01840F",
    "jp": "もしよければ{end}自衛隊に入りませんか？{eom}",
-   "en": "",
+   "en": "If you don't mind...{p}Would you be interested in joining the Self-Defense Forces?",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018429",
    "jp": "ぷっ　クスクス{br}おもしろい人ね{eom}",
-   "en": "",
+   "en": "Pfft... Hee hee... You're funny.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01843C",
    "jp": "でしょう{br}おもしろいだけじゃなくて{br}やさしくて　たくましいんだぜ{end}オレ　{c05}{br}君は？{eom}",
-   "en": "",
+   "en": "Aren't I? And I'm not just funny. I'm sweet, and tough, too.{p}I'm {c05}. And you?",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01846A",
    "jp": "私　さやか{eom}",
-   "en": "",
+   "en": "I'm Sayaka.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018473",
    "jp": "何やってる人？{eom}",
-   "en": "",
+   "en": "What do you do?",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01847F",
    "jp": "ＯＬよ{eom}",
-   "en": "",
+   "en": "I work in an office.",
    "list": false,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018485",
    "jp": "へえ{br}君みたいな　かわいいコがいたら{br}仕事も楽しいだろうなあ{eom}",
-   "en": "",
+   "en": "Huh. With a cute girl like you around, work must be a lot of fun.",
    "list": false,
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0184AA",
    "jp": "そんなことないけど{eom}",
-   "en": "",
+   "en": "Not really.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0184B6",
    "jp": "ところでさ{br}彼氏いるの？{eom}",
-   "en": "",
+   "en": "So, uh... Do you have a boyfriend?",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0184C7",
    "jp": "今は　いないの{eom}",
-   "en": "",
+   "en": "Not right now.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0184D2",
    "jp": "えっ　どうして？{br}君みたいなかわいいコに彼氏がいないなんて{br}理想が高いのかな？{eom}",
-   "en": "",
+   "en": "What? How come? A cute girl like you, with no boyfriend? Got high standards?",
    "list": false,
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018502",
    "jp": "そういうわけじゃないけど{eom}",
-   "en": "",
+   "en": "It's not that.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018511",
    "jp": "どんな男がタイプ？{eom}",
-   "en": "",
+   "en": "What kind of guy's your type?",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01851E",
    "jp": "私ね　心理テストが好きなの{br}それで相性が良ければ{br}その他はあんまり気にしないわ{eom}",
-   "en": "",
+   "en": "I love personality tests. If we're compatible on those, I don't really care about the rest.",
    "list": false,
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018551",
    "jp": "へえ　心理テストかあ・・・{end}どんなの？{br}オレやってみたいなあ{eom}",
-   "en": "",
+   "en": "Huh, personality tests...{p}What kind? I wanna try one!",
    "list": false,
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018575",
    "jp": "えっ　ほんと？{br}じゃ　やりましょう{eom}",
-   "en": "",
+   "en": "Really? Then let's do it.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018589",
    "jp": "その結果によっちゃあ{br}オレが　さやかちゃんの理想の男ってことに{br}なるんでしょ{eom}",
-   "en": "",
+   "en": "Depending on the results, I could turn out to be your ideal guy, right?",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0185B7",
    "jp": "そうよ　８０点以上の人となら{br}私　うまくやっていけると思うの{eom}",
-   "en": "",
+   "en": "That's right. If you score 80 or more, I think we'd get along great.",
    "list": false,
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0185DE",
    "jp": "８０点以上かあ　オレがんばるぜ{eom}",
-   "en": "",
+   "en": "80 or more, huh? I'll do my best!",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0185F3",
    "jp": "じゃあいくわよ　３択で答えていってね{eom}",
-   "en": "",
+   "en": "Here we go, then. Pick one of three answers for each.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01860A",
    "jp": "さーやかちゃわん！{eom}",
-   "en": "",
+   "en": "Sayaka, babyyy!",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018616",
    "jp": "あら　{c05}君{eom}",
-   "en": "",
+   "en": "Oh, {c05}.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01861F",
    "jp": "ちこっと　お話ししない？{eom}",
-   "en": "",
+   "en": "Wanna talk for a teeny bit?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01862F",
    "jp": "私　忙しいんだけど・・・{eom}",
-   "en": "",
+   "en": "I'm kind of busy...",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018640",
    "jp": "例の心理テストやりたいんだ{eom}",
-   "en": "",
+   "en": "I wanna take that personality test.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018653",
    "jp": "あっそう{br}だったらいいわよ{br}出題してあげる{eom}",
-   "en": "",
+   "en": "Oh, okay. In that case, sure. I'll give you the questions.",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01866D",
    "jp": "８０点以上だったら{br}オレとさやかちゃんの相性は{br}バッチリなんだよね{eom}",
-   "en": "",
+   "en": "If I score 80 or more, that means you and I are a perfect match, right?",
    "list": false,
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018696",
    "jp": "そうよ{eom}",
-   "en": "",
+   "en": "That's right.",
    "list": false,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01869C",
    "jp": "オレ　がんばる！{eom}",
-   "en": "",
+   "en": "I'll do my best!",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0186A7",
    "jp": "心理テストは　がんばるものじゃないわよ{br}じゃあ　いくわね{br}３択で答えるのよ{eom}",
-   "en": "",
+   "en": "It's not the kind of test you try hard on. Okay, here we go. Pick one of three answers.",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0186D3",
    "jp": "じゃあ　第２問ね{eom}",
-   "en": "",
+   "en": "Okay, question 2.",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0186E0",
    "jp": "第３問いくわよ{eom}",
-   "en": "",
+   "en": "Here's question 3.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0186EC",
    "jp": "第４問目ね{eom}",
-   "en": "",
+   "en": "Question 4.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0186F7",
    "jp": "第５問目よ{eom}",
-   "en": "",
+   "en": "Question 5.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018702",
    "jp": "次が最後の質問よ{br}私にとっては　この答えが一番大事なの{end}じゃあ　いくわよ{eom}",
-   "en": "",
+   "en": "This is the last question. For me, this answer matters most of all.{p}Okay, here it comes.",
    "list": false,
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018735",
    "jp": "これで一通り　テストは終わったわ{eom}",
-   "en": "",
+   "en": "That's the whole test.",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01874B",
    "jp": "で　どうなの？{br}オレの点数は？{br}さやかちゃんとの相性は？{eom}",
-   "en": "",
+   "en": "So? How'd I do? What's my score? Are we compatible?",
    "list": false,
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01876E",
    "jp": "あなたの点数は　{c06}点{eom}",
-   "en": "",
+   "en": "Your score is {c06} points.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01877E",
    "jp": "えっ　それって{br}オレとさやかちゃんは{br}相性バッチリってこと？{eom}",
-   "en": "",
+   "en": "Whoa, does that mean you and I are a perfect match?",
    "list": false,
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0187A1",
    "jp": "そうね{eom}",
-   "en": "",
+   "en": "I guess so.",
    "list": false,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0187A7",
    "jp": "じゃ　じゃあ{br}オレたち　つき合ってもうまくいくよね{eom}",
-   "en": "",
+   "en": "Th-then... If we went out, it'd go great, right?",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0187C4",
    "jp": "たぶん　そうだと思うけど{eom}",
-   "en": "",
+   "en": "I think so, probably.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0187D4",
    "jp": "だったらさ　その{br}デ　デートしよ{eom}",
-   "en": "",
+   "en": "Then, uh... L-let's go on a date.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0187E7",
    "jp": "でも私　あなたの事　何も知らないし・・・{eom}",
-   "en": "",
+   "en": "But I don't know anything about you...",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018802",
    "jp": "じゃあオレ　自己紹介するよ{end}えっと　名前は赤沢{c05}{br}両親にアネキが１人の４人家族{end}趣味は車{br}今　ゼロヨンっていう車のレースに{br}夢中なんだ{end}今はそんなに速くないけど{br}いつかきっと　日本チャンプになる！{br}絶対に！！{eom}",
-   "en": "",
+   "en": "Then I'll introduce myself.{p}Uh, my name's {c05} Akazawa. Four in the family: my folks and my big sister.{p}My hobby's cars. Right now I'm crazy about a kind of car race called Zero-Yon.{p}I'm not that fast yet, but someday I'm gonna be the Japan Champ! No matter what!!",
    "list": false,
    "max": 137,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01888B",
    "jp": "へえ　かっこいいなあ・・・{br}世の中　お金がすべてって人　多いけど{br}私は夢を持っている人が好き{eom}",
-   "en": "",
+   "en": "Wow, that's so cool... Lots of people think money is everything, but I like people with dreams.",
    "list": false,
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0188C6",
    "jp": "そうだよね{br}金なんかなくても　夢を持ってる方が{br}いいに決まってるよね{eom}",
-   "en": "",
+   "en": "Right?! It's way better to have a dream than a bunch of money!",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0188F0",
    "jp": "絶対そうよ！{br}お金なんて　そんなにいらないわ{br}必要最低限あればいいのよ{end}私　ぜひゼロヨンが見てみたいわ{br}今度　見に行ってもいい？{eom}",
-   "en": "",
+   "en": "Absolutely! I don't need that much money. Just enough to get by.{p}I'd really love to see Zero-Yon. Can I come watch sometime?",
    "list": false,
    "max": 82,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018942",
    "jp": "いいよ　かっこいいとこ見せるよ{eom}",
-   "en": "",
+   "en": "Sure. I'll show you how cool I am.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018955",
    "jp": "じゃあ　電話して{br}これ　うちの電話番号{eom}",
-   "en": "",
+   "en": "Then give me a call. Here's my phone number.",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018971",
    "jp": "うん　わかった{eom}",
-   "en": "",
+   "en": "Okay, got it.",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01897B",
    "jp": "じゃあね　さよなら{eom}",
-   "en": "",
+   "en": "Okay, see you. Bye!",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018987",
    "jp": "いい娘だなあ・・・{end}今どき　あんな娘がいたなんて{br}オレにも　ツキが回ってきたぞお{end}このツキをのがさないように帰ろうっと{eom}",
-   "en": "",
+   "en": "What a great girl...{p}Who knew girls like that still existed? My luck's finally turning around!{p}Better go home before my luck runs out.",
    "list": false,
    "max": 69,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0189CC",
    "jp": "けっこういないのよね{br}私と相性がいい人って{eom}",
-   "en": "",
+   "en": "It's not easy finding somebody compatible with me.",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0189E8",
    "jp": "も　もう一度やろうよ{eom}",
-   "en": "",
+   "en": "L-let's try again!",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0189F7",
    "jp": "ゴメンね　約束があるの{br}じゃあね{eom}",
-   "en": "",
+   "en": "Sorry, I have plans. Bye.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018A0C",
    "jp": "・・・・・・・・・・{eom}",
-   "en": "",
+   "en": "..........",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "018A19",
    "jp": "がっくし{end}とっとと家へ帰ろう{eom}",
-   "en": "",
+   "en": "Sigh...{p}Guess I'll just go home.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

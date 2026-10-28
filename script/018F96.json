@@ -5,29 +5,29 @@
   {
    "id": "019066",
    "jp": "１．財宝を手に入れる為{br}",
-   "en": "",
+   "en": "1. To get the treasure",
    "list": true,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019077",
    "jp": "２．不老不死の薬を手に入れる為{br}",
-   "en": "",
+   "en": "2. To get the elixir of immortality",
    "list": true,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01908F",
    "jp": "３．囚われた王女を助け出す為{br}",
-   "en": "",
+   "en": "3. To rescue the captive princess",
    "list": true,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0190A4",
@@ -41,29 +41,29 @@
   {
    "id": "0190A6",
    "jp": "１．魔王のスパイ{br}",
-   "en": "",
+   "en": "1. The Demon King's spy",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0190B1",
    "jp": "２．姿を変えられた王女{br}",
-   "en": "",
+   "en": "2. A princess under a spell",
    "list": true,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0190C1",
    "jp": "３．人間の言葉が話せるオウム{br}",
-   "en": "",
+   "en": "3. A parrot that can talk",
    "list": true,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0190D5",
@@ -77,29 +77,29 @@
   {
    "id": "0190D7",
    "jp": "１．伝説の剣{br}",
-   "en": "",
+   "en": "1. A legendary sword",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0190E1",
    "jp": "２．１回だけ生き返れる薬{br}",
-   "en": "",
+   "en": "2. A potion that revives you once",
    "list": true,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0190F2",
    "jp": "３．魔王の魔力を封じる水晶{br}",
-   "en": "",
+   "en": "3. A crystal that seals the King's magic",
    "list": true,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019107",
@@ -113,29 +113,29 @@
   {
    "id": "019109",
    "jp": "１．回復呪文が得意な僧侶{br}",
-   "en": "",
+   "en": "1. A priest skilled in healing spells",
    "list": true,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01911E",
    "jp": "２．攻撃呪文が得意な魔法使い{br}",
-   "en": "",
+   "en": "2. A wizard skilled in attack spells",
    "list": true,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019136",
    "jp": "３．会心の一撃が多い武道家{br}",
-   "en": "",
+   "en": "3. A fighter who lands critical hits",
    "list": true,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01914C",
@@ -149,29 +149,29 @@
   {
    "id": "01914E",
    "jp": "１．物質転送機{br}",
-   "en": "",
+   "en": "1. A matter transporter",
    "list": true,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01915B",
    "jp": "２．天かけるペガサス{br}",
-   "en": "",
+   "en": "2. A soaring Pegasus",
    "list": true,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019167",
    "jp": "３．魔法のじゅうたん{br}",
-   "en": "",
+   "en": "3. A magic carpet",
    "list": true,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019174",
@@ -185,29 +185,29 @@
   {
    "id": "019176",
    "jp": "１．戦う{br}",
-   "en": "",
+   "en": "1. Fight it",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01917C",
    "jp": "２．無視する{br}",
-   "en": "",
+   "en": "2. Ignore it",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019185",
    "jp": "３．話しかける{br}",
-   "en": "",
+   "en": "3. Talk to it",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01918E",
@@ -221,29 +221,29 @@
   {
    "id": "019190",
    "jp": "１．宿を借りる{br}",
-   "en": "",
+   "en": "1. Ask for a room",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01919A",
    "jp": "２．情報を教えてもらう{br}",
-   "en": "",
+   "en": "2. Ask for information",
    "list": true,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0191A9",
    "jp": "３．金品を盗む{br}",
-   "en": "",
+   "en": "3. Steal their valuables",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0191B4",
@@ -257,29 +257,29 @@
   {
    "id": "0191B6",
    "jp": "１．おそろしい人食いグマ{br}",
-   "en": "",
+   "en": "1. A terrible man-eating bear",
    "list": true,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0191C5",
    "jp": "２．かわいいウサギ{br}",
-   "en": "",
+   "en": "2. A cute bunny",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0191CF",
    "jp": "３．魔王のところから逃げてきた馬{br}",
-   "en": "",
+   "en": "3. A horse that fled the Demon King",
    "list": true,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0191E4",
@@ -293,29 +293,29 @@
   {
    "id": "0191E6",
    "jp": "１．落とし穴{br}",
-   "en": "",
+   "en": "1. A pitfall",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0191EF",
    "jp": "２．毒の弓矢{br}",
-   "en": "",
+   "en": "2. Poison arrows",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0191F9",
    "jp": "３．首切りワイヤー{br}",
-   "en": "",
+   "en": "3. A beheading wire",
    "list": true,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019205",
@@ -329,29 +329,29 @@
   {
    "id": "019207",
    "jp": "１．美しい花を咲かせた桜の木{br}",
-   "en": "",
+   "en": "1. A cherry tree in full bloom",
    "list": true,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01921B",
    "jp": "２．朽ち果てた老木{br}",
-   "en": "",
+   "en": "2. A rotting old tree",
    "list": true,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019229",
    "jp": "３．魔王の手下の怪物{br}",
-   "en": "",
+   "en": "3. A monster, the King's minion",
    "list": true,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01923A",
@@ -365,29 +365,29 @@
   {
    "id": "01923C",
    "jp": "１．宿屋に残して　先に行く{br}",
-   "en": "",
+   "en": "1. Leave them at the inn, go on",
    "list": true,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01924F",
    "jp": "２．治るまで看病する{br}",
-   "en": "",
+   "en": "2. Nurse them until they recover",
    "list": true,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01925D",
    "jp": "３．病気のまま連れて行く{br}",
-   "en": "",
+   "en": "3. Take them along, sick or not",
    "list": true,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01926E",
@@ -401,29 +401,29 @@
   {
    "id": "019270",
    "jp": "１．いい武器があるんだ　買わないか？{br}",
-   "en": "",
+   "en": "1. \"I've got good weapons. Wanna buy?\"",
    "list": true,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019286",
    "jp": "２．オレも魔王退治に連れて行ってくれ{br}",
-   "en": "",
+   "en": "2. \"Take me with you to beat the King!\"",
    "list": true,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01929F",
    "jp": "３．いい娘がいるんだ　世話しようか？{br}",
-   "en": "",
+   "en": "3. \"I know a nice girl. Want an intro?\"",
    "list": true,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0192B5",
@@ -437,29 +437,29 @@
   {
    "id": "0192B7",
    "jp": "１．恋人の写真{br}",
-   "en": "",
+   "en": "1. A photo of my sweetheart",
    "list": true,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0192C3",
    "jp": "２．勇者の盾{br}",
-   "en": "",
+   "en": "2. The Hero's Shield",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0192CD",
    "jp": "３．お金{br}",
-   "en": "",
+   "en": "3. Money",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0192D3",
@@ -473,29 +473,29 @@
   {
    "id": "0192D5",
    "jp": "１．子供の頃の夢{br}",
-   "en": "",
+   "en": "1. A dream from my childhood",
    "list": true,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0192E2",
    "jp": "２．魔王を倒し　英雄になる夢{br}",
-   "en": "",
+   "en": "2. Beating the King and being a hero",
    "list": true,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0192F7",
    "jp": "３．苦しい戦いの夢{br}",
-   "en": "",
+   "en": "3. A dream of a hard-fought battle",
    "list": true,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019304",
@@ -509,29 +509,29 @@
   {
    "id": "019306",
    "jp": "１．小さなハダカの少女{br}",
-   "en": "",
+   "en": "1. A tiny naked girl",
    "list": true,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019315",
    "jp": "２．枯れかかった大木{br}",
-   "en": "",
+   "en": "2. A huge, withering tree",
    "list": true,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019323",
    "jp": "３．耳の大きなネズミ{br}",
-   "en": "",
+   "en": "3. A mouse with big ears",
    "list": true,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019330",
@@ -545,29 +545,29 @@
   {
    "id": "019331",
    "jp": "１．王様{br}",
-   "en": "",
+   "en": "1. The King himself",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019338",
    "jp": "２．巨大コンピュータ{br}",
-   "en": "",
+   "en": "2. A giant computer",
    "list": true,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019345",
    "jp": "３．人々のみにくい心{br}",
-   "en": "",
+   "en": "3. The ugliness in people's hearts",
    "list": true,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019353",
@@ -581,29 +581,29 @@
   {
    "id": "019355",
    "jp": "１．油断させておいて　いきなり切りかかる{br}",
-   "en": "",
+   "en": "1. Catch him off guard, then strike",
    "list": true,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01936D",
    "jp": "２．正々堂々と戦う{br}",
-   "en": "",
+   "en": "2. Fight fair and square",
    "list": true,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01937C",
    "jp": "３．わざと攻撃を受けて　敵の力を知る{br}",
-   "en": "",
+   "en": "3. Take a hit to gauge his strength",
    "list": true,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019395",
@@ -617,29 +617,29 @@
   {
    "id": "019397",
    "jp": "１．心ぞう{br}",
-   "en": "",
+   "en": "1. His heart",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01939E",
    "jp": "２．目{br}",
-   "en": "",
+   "en": "2. His eyes",
    "list": true,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0193A3",
    "jp": "３．弱点はない{br}",
-   "en": "",
+   "en": "3. He has no weak spot",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0193AD",
@@ -653,29 +653,29 @@
   {
    "id": "0193AF",
    "jp": "１．剣で切りかかる{br}",
-   "en": "",
+   "en": "1. Slash at him with my sword",
    "list": true,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0193BB",
    "jp": "２．死の呪文をとなえる{br}",
-   "en": "",
+   "en": "2. Cast a death spell",
    "list": true,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0193CA",
    "jp": "３．防ぎょ力をアップさせる魔法を使う{br}",
-   "en": "",
+   "en": "3. Cast a spell to raise my defense",
    "list": true,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0193E2",
@@ -689,29 +689,29 @@
   {
    "id": "0193E4",
    "jp": "１．魔法攻撃にきりかえる{br}",
-   "en": "",
+   "en": "1. Switch to magic attacks",
    "list": true,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0193F5",
    "jp": "２．しつこく剣で攻撃する{br}",
-   "en": "",
+   "en": "2. Keep hacking with my sword",
    "list": true,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019405",
    "jp": "３．剣を捨て　素手で攻撃する{br}",
-   "en": "",
+   "en": "3. Toss my sword, fight bare-handed",
    "list": true,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01941A",
@@ -725,29 +725,29 @@
   {
    "id": "01941C",
    "jp": "１．ちゅうちょせず　とどめを刺す{br}",
-   "en": "",
+   "en": "1. Finish him off without hesitation",
    "list": true,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01942E",
    "jp": "２．改心するとちかえば　許してやる{br}",
-   "en": "",
+   "en": "2. Spare him if he swears to reform",
    "list": true,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019443",
    "jp": "３．二度と現れないように封印する{br}",
-   "en": "",
+   "en": "3. Seal him away forever",
    "list": true,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019459",
@@ -761,29 +761,29 @@
   {
    "id": "01945B",
    "jp": "１．財宝{br}",
-   "en": "",
+   "en": "1. Treasure",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019462",
    "jp": "２．とらわれていた王女{br}",
-   "en": "",
+   "en": "2. The captive princess",
    "list": true,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019470",
    "jp": "３．もっと強い敵{br}",
-   "en": "",
+   "en": "3. An even stronger enemy",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01947B",
@@ -797,29 +797,29 @@
   {
    "id": "01947D",
    "jp": "１．変形し終わるのを待ってから戦う{br}",
-   "en": "",
+   "en": "1. Wait for him to finish, then fight",
    "list": true,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019494",
    "jp": "２．変形しているスキに逃げ出す{br}",
-   "en": "",
+   "en": "2. Escape while he's transforming",
    "list": true,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0194A8",
    "jp": "３．変形しているうちに殺してしまう{br}",
-   "en": "",
+   "en": "3. Kill him while he's transforming",
    "list": true,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0194BD",
@@ -833,29 +833,29 @@
   {
    "id": "0194BF",
    "jp": "１．お前に魔王を倒せるわけないだろ！{br}",
-   "en": "",
+   "en": "1. \"No way YOU beat the Demon King!\"",
    "list": true,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0194D6",
    "jp": "２．ありがとう　これで世界に平和が戻った{br}",
-   "en": "",
+   "en": "2. \"Thank you! Peace has returned!\"",
    "list": true,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0194F0",
    "jp": "３．キャー！！　サインしてっ！{br}",
-   "en": "",
+   "en": "3. \"Kyaaah!! Gimme your autograph!\"",
    "list": true,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019500",
@@ -869,29 +869,29 @@
   {
    "id": "019502",
    "jp": "１．恋人と結婚し　平凡な一生を送る{br}",
-   "en": "",
+   "en": "1. Marry my sweetheart, live quietly",
    "list": true,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01951D",
    "jp": "２．新たなる戦いを探し　人知れず旅に出る{br}",
-   "en": "",
+   "en": "2. Go off alone to seek new battles",
    "list": true,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019539",
    "jp": "３．王女と結婚し　王様になる{br}",
-   "en": "",
+   "en": "3. Marry the princess, become king",
    "list": true,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01954E",
@@ -905,29 +905,29 @@
   {
    "id": "019550",
    "jp": "１．夢を持っていること{br}",
-   "en": "",
+   "en": "1. Having a dream",
    "list": true,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01955E",
    "jp": "２．お金があること{br}",
-   "en": "",
+   "en": "2. Having money",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019569",
    "jp": "３．彼女がいること{br}",
-   "en": "",
+   "en": "3. Having a girlfriend",
    "list": true,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "019575",
