@@ -5,425 +5,425 @@
   {
    "id": "04F4C2",
    "jp": "警備のバイトにでも行くかな{eom}",
-   "en": "",
+   "en": "Maybe I'll go to my security job.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F4D5",
    "jp": "ちわっ{eom}",
-   "en": "",
+   "en": "Hey.",
    "list": false,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F4DB",
    "jp": "よお　{c05}ちゃん{br}今日も頼むよ{eom}",
-   "en": "",
+   "en": "Hey, {c05}! Counting on you again today.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F4EF",
    "jp": "やっぱ　やめとこ{eom}",
-   "en": "",
+   "en": "Nah, forget it.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F4FA",
    "jp": "ところで　{c05}ちゃん{br}九龍（クーロン）ビルって知ってるかい？{eom}",
-   "en": "",
+   "en": "By the way, {c05}... You know the Kowloon Building?",
    "list": false,
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F51D",
    "jp": "ならず者たちが大ぜいたむろしてるっていう{br}おっかないビルですか？{eom}",
-   "en": "",
+   "en": "That scary building where a whole gang of thugs hangs out?",
    "list": false,
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F542",
    "jp": "いや実は・・・{br}あそこのビルに警備に{br}行ってもらおうかと思うんだが・・・{eom}",
-   "en": "",
+   "en": "Well, actually... I was thinking I'd send you to guard that building...",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F56E",
    "jp": "え――！{br}いやですよ　あんなおそろしいとこ{eom}",
-   "en": "",
+   "en": "Whaaat?! No way! That place is terrifying!",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F588",
    "jp": "なにも１人で行けって{br}言ってるわけじゃないんだ{br}たのもしい仲間がいるんだよ{eom}",
-   "en": "",
+   "en": "I'm not telling you to go alone. You've got some reliable companions.",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F5B5",
    "jp": "仲間？{eom}",
-   "en": "",
+   "en": "Companions?",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F5BD",
    "jp": "そうなんだ{br}すばらしい力を持った仲間がいるんだ{br}その中から２人を選んで連れていっていいよ{end}さあみんな　こっちへ来て{br}１人ずつ　自己紹介をしておくれ{eom}",
-   "en": "",
+   "en": "That's right. Companions with amazing powers. You can pick two of them to take along.{p}Okay, everyone, come on over and introduce yourselves one at a time.",
    "list": false,
    "max": 91,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F618",
    "jp": "うちの名は　あかねどす{br}なんでも先祖が忍者らしいて{br}小さいときから　妙な術が使えるんどすわ{end}危ないから　よう使わんのですけど{br}悪い奴には　ついやってしもうて・・・{br}よろしゅう　お願いします{eom}",
-   "en": "",
+   "en": "My name is Akane, if you please. They say my ancestors were ninja, so I've known strange arts since I was little.{p}They're dangerous, so I try not to use them... but with bad folk, I just can't help myself. A pleasure to meet you.",
    "list": false,
    "max": 112,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F688",
    "jp": "私　マリアンっていいます{br}看護婦の卵だから　ケガしたときには{br}まかせてください{end}よろしくお願いします{eom}",
-   "en": "",
+   "en": "I'm Marian. I'm a nurse in training, so if you get hurt, leave it to me!{p}Nice to meet you.",
    "list": false,
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F6C4",
    "jp": "私　しょうこ{br}別に特技はないけど{br}このお仕事　お給料がいいからやってるの{end}趣味は海外旅行とスキューバダイビングよ{br}よろしくね{eom}",
-   "en": "",
+   "en": "I'm Shoko. I don't really have any special skills. I just do this job because the pay's good.{p}My hobbies are traveling abroad and scuba diving. Nice to meet you!",
    "list": false,
    "max": 80,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F714",
    "jp": "せっしゃの名は　無道{br}僧侶ゆえ　妖術を使うことにたけておる{br}修行のため　この仕事をしておるのじゃ{end}まがったことが　大きらいでな{br}よろしくたのむぞ{eom}",
-   "en": "",
+   "en": "I am called Mudo. As a monk, I am well versed in the mystic arts. I take this work as part of my training.{p}I cannot abide crookedness. I am in your hands.",
    "list": false,
    "max": 89,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F76D",
    "jp": "みんなからは　銀玉おやじと言われてます{br}特技はパチンコ{br}よろしくたのむわ{eom}",
-   "en": "",
+   "en": "Everybody calls me Silver Ball Pops. My specialty's pachinko. Pleased to meetcha.",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F799",
    "jp": "どうだい　みんな頼もしいだろ{br}彼らと３人でパーティーが組めるんだよ{br}鬼に金棒じゃないか{eom}",
-   "en": "",
+   "en": "Well? Pretty reliable bunch, huh? You can form a party of three with them. You'll be unstoppable!",
    "list": false,
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F7CE",
    "jp": "そうかなあ・・・{br}まあ　頼もしいのもいたけど・・・{eom}",
-   "en": "",
+   "en": "I dunno about that... Well, a couple of them seemed reliable...",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F7EB",
    "jp": "とうぜん九龍ビルは　バイト代も高くて{br}今までとは　大ちがいだよ{end}やってくれるよな！{eom}",
-   "en": "",
+   "en": "Of course, the Kowloon Building pays a lot better. Way more than you've been getting.{p}You'll do it, right?!",
    "list": false,
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F81E",
    "jp": "もちろん　九龍ビルに行ってくれるんだろ{br}みんな　待ってたよ{eom}",
-   "en": "",
+   "en": "You'll go to the Kowloon Building, of course? Everyone's been waiting for you.",
    "list": false,
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F842",
    "jp": "そうか{br}まあ仕方ないな{eom}",
-   "en": "",
+   "en": "I see. Well, can't be helped.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F852",
    "jp": "そうか　やってくれるか{br}じゃあ　彼らの中から{br}いっしょに行く仲間を２人選んでくれ{end}今のうちに装備もしといた方がいいぞ{eom}",
-   "en": "",
+   "en": "Great, you'll do it! Then pick two of them to go with you.{p}You'd better get your gear equipped now, too.",
    "list": false,
    "max": 73,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F89B",
    "jp": "じゃあ　港ビルに行ってくれ{br}上の階ほど危険だから注意してな{end}全部を見回った階が多いほど{br}バイト代も高くなるぞ{eom}",
-   "en": "",
+   "en": "Then head to the Harbor Building. The higher floors are more dangerous, so be careful.{p}The more floors you fully patrol, the more you get paid.",
    "list": false,
    "max": 74,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F8E5",
    "jp": "じゃあ　さっそく九龍ビルに行ってくれ{br}上の階ほど危険だから　気をつけてな{br}くれぐれも　無理はするなよ{eom}",
-   "en": "",
+   "en": "Off to the Kowloon Building, then. The higher floors are more dangerous, so watch yourself. Don't overdo it.",
    "list": false,
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F924",
    "jp": "あたたたた・・・{eom}",
-   "en": "",
+   "en": "Ow, ow, ow...",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F92F",
    "jp": "おお　気がついたか{br}表に倒れてたときは　ビックリしたよ{br}たいしたことは　ないみたいだな{end}あっ　それからバイト代なんだけど{br}医者呼んで診察料払ったから{br}今日の分は半分にしといたよ{end}はい　{c06}円だ{eom}",
-   "en": "",
+   "en": "Oh, you're awake. Gave me a fright, finding you collapsed out front. Doesn't look serious, though.{p}Oh, and about your pay... I called a doctor and paid the bill, so I cut today's pay in half.{p}Here: {c06} yen.",
    "list": false,
    "max": 117,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F9A4",
    "jp": "あーあ{br}バイト代　へっちゃったなあ・・・{eom}",
-   "en": "",
+   "en": "Aww... My pay got cut...",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F9BC",
    "jp": "いててててて・・・{eom}",
-   "en": "",
+   "en": "Ow, ow, ow, ow...",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04F9C8",
    "jp": "おお　気がついたか{br}ほかのメンバーは　大丈夫だよ{br}みんな　心配してたぞ{end}あっ　それからバイト代なんだけど{br}医者呼んで診察料払ったから{br}その分は　引いといたよ{end}はい　{c06}円だ{eom}",
-   "en": "",
+   "en": "Oh, you're awake. The others are fine. Everyone was worried about you.{p}Oh, and about your pay... I called a doctor and paid the bill, so I took that out.{p}Here: {c06} yen.",
    "list": false,
    "max": 107,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FA33",
    "jp": "まあ　しょうがないな{eom}",
-   "en": "",
+   "en": "Oh well, can't be helped.",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FA40",
    "jp": "あっ　こりゃ大変だ！{br}おおい　誰か医者呼んでくれ！{end}どういうことだよ　{c05}ちゃん{br}ダメじゃないか　あんなに無理させちゃあ{br}ほかのメンバーの体も　気づかってやれよ{end}今日はバイト代　へらしとくよ{br}医者代もかかるし・・・{br}{c06}円だ{eom}",
-   "en": "",
+   "en": "Whoa, this is bad! Hey! Somebody call a doctor!{p}What happened, {c05}? You can't push them that hard! Look out for your teammates, too!{p}I'm docking your pay today. There's the doctor's bill and all... {c06} yen.",
    "list": false,
    "max": 132,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FAC4",
    "jp": "以後　気をつけます{eom}",
-   "en": "",
+   "en": "I'll be more careful from now on.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FAD3",
    "jp": "やあ　お疲れさま{br}はいよ　今日のバイト代{br}{c06}円だよ{eom}",
-   "en": "",
+   "en": "Hey, nice work. Here's today's pay: {c06} yen.",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FAF4",
    "jp": "サンキュー{eom}",
-   "en": "",
+   "en": "Thanks!",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FAFC",
    "jp": "何だこりゃ{br}ちょっと行ってみるか{eom}",
-   "en": "",
+   "en": "What's this? Maybe I'll go take a look.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FB11",
    "jp": "魔のダンジョンに行くか{eom}",
-   "en": "",
+   "en": "Should I go to the Demon Dungeon?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FB21",
    "jp": "やっぱ　やめとこ{eom}",
-   "en": "",
+   "en": "Nah, forget it.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FB2C",
    "jp": "うわー{br}なんだここは{br}おっかねえ・・・{eom}",
-   "en": "",
+   "en": "Whoa... What is this place? Creepy...",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FB42",
    "jp": "もしかしてここは・・・{eom}",
-   "en": "",
+   "en": "Could this be...",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FB50",
    "jp": "中に入ろっかな・・・{eom}",
-   "en": "",
+   "en": "Maybe I'll go in...",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FB5F",
    "jp": "でも　１人はこえーなあ・・・{eom}",
-   "en": "",
+   "en": "But going in alone is scary...",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FB71",
    "jp": "そうだ！{br}こんなときこそ　あいつらを携帯電話で{br}呼べばいいんだ{eom}",
-   "en": "",
+   "en": "I know! Times like this, I can call those guys on my cell phone!",
    "list": false,
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FB98",
    "jp": "まてよ　その前にセーブしといた方がいいな{br}どうしよう・・・{eom}",
-   "en": "",
+   "en": "Wait, I'd better save before that. What should I do...",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FBBA",
    "jp": "セーブはいいかな{br}入るぞ{eom}",
-   "en": "",
+   "en": "Nah, no need to save. Here I go.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FBCA",
    "jp": "やっぱり　おっかねえな{br}入るのよそう{eom}",
-   "en": "",
+   "en": "It's too creepy. I won't go in after all.",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FBE0",
    "jp": "えーっと{br}携帯電話を使ってっと・・・{eom}",
-   "en": "",
+   "en": "Uh, let's see... Use the cell phone...",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04FBFA",
    "jp": "{c05}は携帯電話を使って{br}仲間をよんだ・・・{eom}",
-   "en": "",
+   "en": "{c05} used the cell phone to call his companions...",
    "list": false,
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

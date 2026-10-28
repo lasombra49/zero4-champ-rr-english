@@ -5,740 +5,740 @@
   {
    "id": "0514FF",
    "jp": "片品のねーちゃん美人だったなあ{br}会いに行こっかな{eom}",
-   "en": "",
+   "en": "Katashina's sister sure was a looker... Maybe I'll go see her.",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051520",
    "jp": "よし　行っちゃお{eom}",
-   "en": "",
+   "en": "All right, let's go!",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "05152C",
    "jp": "あら　{c05}君{br}今日はどうしたの？{eom}",
-   "en": "",
+   "en": "Oh, {c05}. What brings you here today?",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051541",
    "jp": "い　いや　ちょっと{br}弟さんに用があって・・・{eom}",
-   "en": "",
+   "en": "W-well, uh... I needed to see your brother about something...",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "05155C",
    "jp": "あら　残念ね{br}ちょうど今いないのよ{eom}",
-   "en": "",
+   "en": "Oh, too bad. He's not here right now.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051573",
    "jp": "そうですか{eom}",
-   "en": "",
+   "en": "I see.",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "05157B",
    "jp": "（別に　あんな奴　いなくていいけど・・）{eom}",
-   "en": "",
+   "en": "(Not that I care if that jerk's around...)",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051594",
    "jp": "それがね{br}最近　急にはぶりが良くなって{br}私にダイヤ入りの時計なんて買ってくれたの{end}こんな高いものどうしたのって聞いたら{br}お金になるバイトを見つけたんだっていって{br}それ以外は教えてくれないの{end}何か悪いことでもしてるんじゃないかって{br}心配してるのよ{eom}",
-   "en": "",
+   "en": "You know... Lately he's suddenly got money to burn. He even bought me a watch with diamonds in it.{p}When I asked how he could afford it, he said he'd found a job that pays well. That's all he'd say.{p}I'm worried he might be doing something bad.",
    "list": false,
    "max": 147,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051627",
    "jp": "へえ・・・{eom}",
-   "en": "",
+   "en": "Huh...",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "05162F",
    "jp": "わかりました　オレその辺のこと{br}聞いてみますよ{eom}",
-   "en": "",
+   "en": "Got it. I'll ask around about that.",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "05164B",
    "jp": "本当！{br}助かるわ　よろしくね{eom}",
-   "en": "",
+   "en": "Really? That's a big help. Thank you!",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "05165F",
    "jp": "まかしといてください！{eom}",
-   "en": "",
+   "en": "Leave it to me!",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "05166D",
    "jp": "片品のねーちゃんに会いてーなあ・・・{br}行っちゃおうかな{eom}",
-   "en": "",
+   "en": "I really wanna see Katashina's sister... Maybe I'll go.",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "05168F",
    "jp": "よし　行っちゃお{eom}",
-   "en": "",
+   "en": "All right, let's go!",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "05169B",
    "jp": "おお　{c05}じゃないか{br}ちょうどいいとこに来た{br}ちょっと車で送ってくれよ{eom}",
-   "en": "",
+   "en": "Hey, if it isn't {c05}! Perfect timing. Give me a lift, will ya?",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0516C3",
    "jp": "あの・・・{br}お姉さんは？{eom}",
-   "en": "",
+   "en": "Um... Where's your sister?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0516D3",
    "jp": "今日はいねえよ{br}こないだも来たんだってな{br}何か用か？{eom}",
-   "en": "",
+   "en": "She's out today. I hear you came by the other day, too. What do you want?",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0516F5",
    "jp": "いや　用ってほどのもんじゃ・・・{eom}",
-   "en": "",
+   "en": "N-nothing, really...",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051709",
    "jp": "まあいいや{br}ちょっと中華街まで乗せてってくれ{br}１万円やるからよ{eom}",
-   "en": "",
+   "en": "Whatever. Drive me over to Chinatown. I'll give you 10,000 yen.",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051731",
    "jp": "おまえ　どうしてそんな金・・・{eom}",
-   "en": "",
+   "en": "Hey, where'd you get that kind of money...",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051744",
    "jp": "まあまあ{br}かたいこと言うなって{eom}",
-   "en": "",
+   "en": "Now, now. Don't be so uptight.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051757",
    "jp": "サンキュー{br}助かったぜ{br}ほら　約束の１万円{eom}",
-   "en": "",
+   "en": "Thanks, that helps. Here, the 10,000 yen like I promised.",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051774",
    "jp": "そんなもん　いらねえよ{br}それよりお前　どうしてそんな金・・・{eom}",
-   "en": "",
+   "en": "I don't want that. More importantly, where'd you get that kind of money...",
    "list": false,
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051797",
    "jp": "いらねえんだな{br}じゃあ　やらねえぞ{eom}",
-   "en": "",
+   "en": "Don't want it? Then I'm not giving it to ya.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0517AB",
    "jp": "あら　{c05}じゃない{br}何やってんのよ{eom}",
-   "en": "",
+   "en": "Well, if it isn't {c05}. What are you up to?",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0517BF",
    "jp": "おお　亜紀か{br}ちょっとな　お前は？{eom}",
-   "en": "",
+   "en": "Oh, Aki. Just some stuff. And you?",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0517D6",
    "jp": "買い物よ{eom}",
-   "en": "",
+   "en": "Shopping.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0517DF",
    "jp": "そうか　気いつけてけよ{eom}",
-   "en": "",
+   "en": "I see. Be careful.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0517EE",
    "jp": "じゃあね{eom}",
-   "en": "",
+   "en": "See ya.",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0517F5",
    "jp": "お　おい{br}お前　あの娘知ってんのか！？{eom}",
-   "en": "",
+   "en": "H-hey! You know that girl?!",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "05180E",
    "jp": "ああ　知ってるよ{eom}",
-   "en": "",
+   "en": "Yeah, I know her.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "05181A",
    "jp": "キ　キサマ{br}あの娘と　つき合ってんのか{br}そうなのか？{eom}",
-   "en": "",
+   "en": "Y-you... Are you going out with her? Is that it?",
    "list": false,
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051839",
    "jp": "な　なんだよ{eom}",
-   "en": "",
+   "en": "Wh-what's with you?",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051842",
    "jp": "（ははーん　こいつ亜紀のこと・・・）{eom}",
-   "en": "",
+   "en": "(Ahaaa... So he's got a thing for Aki...)",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051859",
    "jp": "お前　亜紀のこと好きなんだろ{eom}",
-   "en": "",
+   "en": "You like Aki, don't you?",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "05186E",
    "jp": "なれなれしく呼びすてにするな！{br}あの娘はな　うちの大学のマドンナなんだぞ{br}キサマこそ　どういう関係だよ{eom}",
-   "en": "",
+   "en": "Don't call her by her first name! She's the belle of our university! What are you to her, huh?!",
    "list": false,
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0518AA",
    "jp": "高校のとき同級生だったんだよ{eom}",
-   "en": "",
+   "en": "We were classmates in high school.",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0518C0",
    "jp": "つき合ってないのか？{eom}",
-   "en": "",
+   "en": "You're not going out?",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0518CE",
    "jp": "つき合ってねえよ{eom}",
-   "en": "",
+   "en": "Nope, we're not.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0518DA",
    "jp": "ホントだな{eom}",
-   "en": "",
+   "en": "You swear?",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0518E2",
    "jp": "本当だよ{br}なんだったら　紹介してやろうか？{eom}",
-   "en": "",
+   "en": "I swear. Heck, want me to introduce you?",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0518FE",
    "jp": "えっ！　ホ　ホントか？{eom}",
-   "en": "",
+   "en": "Wha--! R-really?",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "05190C",
    "jp": "ただし　条件がある{br}お前最近やけにはぶりがいいそうじゃないか{br}それを教えたら紹介してやってもいいぜ{eom}",
-   "en": "",
+   "en": "But there's a condition. I hear you've been rolling in dough lately. Tell me how, and maybe I'll introduce you.",
    "list": false,
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051948",
    "jp": "・・・・・・・・・・{eom}",
-   "en": "",
+   "en": "..........",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051955",
    "jp": "だれにも言うなよ{eom}",
-   "en": "",
+   "en": "Don't tell anyone.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051961",
    "jp": "言わねえよ{eom}",
-   "en": "",
+   "en": "I won't.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "05196A",
    "jp": "このマッチの店に行ってみろ{br}そこでバイトしてるんだ{eom}",
-   "en": "",
+   "en": "Go to the place on this matchbook. That's where I work.",
    "list": false,
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051988",
    "jp": "本当にバイトなのか？{eom}",
-   "en": "",
+   "en": "It's really just a job?",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051997",
    "jp": "ああ　じゃオレはもう行くから・・・{eom}",
-   "en": "",
+   "en": "Yeah. Well, I gotta get going...",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0519AC",
    "jp": "片品の奴　オレには兄弟かどうかぐらい{br}すぐにわかるだろとか言っといて{br}てめえもわかんねえじゃねえかよ{eom}",
-   "en": "",
+   "en": "That Katashina told me anybody could tell siblings apart, and he couldn't even tell himself!",
    "list": false,
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0519E7",
    "jp": "片品のねーちゃんに会いてーなあ・・・{br}行っちゃおうかな{eom}",
-   "en": "",
+   "en": "I really wanna see Katashina's sister... Maybe I'll go.",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051A09",
    "jp": "よし　行っちゃお{eom}",
-   "en": "",
+   "en": "All right, let's go!",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051A15",
    "jp": "やっぱ　やめとこ{eom}",
-   "en": "",
+   "en": "Nah, forget it.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051A20",
    "jp": "あら　いらっしゃい{br}戦車対戦やりに来たんでしょ{eom}",
-   "en": "",
+   "en": "Oh, welcome! You came to play Tank Battle, didn't you?",
    "list": false,
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051A3F",
    "jp": "そうこなくっちゃ{eom}",
-   "en": "",
+   "en": "That's the spirit!",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051A4A",
    "jp": "そう　残念ね{br}今日　光ちゃんいないのよ{eom}",
-   "en": "",
+   "en": "Oh, too bad. Koichi isn't here today.",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051A65",
    "jp": "いや　あの　その{eom}",
-   "en": "",
+   "en": "Well, uh, um...",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051A70",
    "jp": "どうしたの　やめちゃうの？{eom}",
-   "en": "",
+   "en": "What's wrong? Are you quitting?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051A80",
    "jp": "そうね　これくらいに{br}しときましょうか{eom}",
-   "en": "",
+   "en": "Hmm, let's call it a day here.",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051A96",
    "jp": "じゃあ　また遊びに来てね{br}さよなら{eom}",
-   "en": "",
+   "en": "Well, come visit again. Bye!",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051AAC",
    "jp": "あら　いらっしゃい{br}今日　光ちゃんいないのよ{eom}",
-   "en": "",
+   "en": "Oh, welcome. Koichi isn't here today.",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051AC8",
    "jp": "そうですか{eom}",
-   "en": "",
+   "en": "I see.",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051AD0",
    "jp": "（別に　あいつに会いに来たんじゃ{br}　ないけど・・・）{eom}",
-   "en": "",
+   "en": "(Not that I came to see him or anything...)",
    "list": false,
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051AF0",
    "jp": "そうだ{br}あなたゲーム好き？{eom}",
-   "en": "",
+   "en": "Oh, I know! Do you like games?",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051B01",
    "jp": "ええ　まあ・・・{eom}",
-   "en": "",
+   "en": "Yeah, sort of...",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051B0C",
    "jp": "おもしろいゲームがあるんだけど{br}やっていかない？{eom}",
-   "en": "",
+   "en": "I've got a fun game. Want to play?",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051B27",
    "jp": "はい　いいですよ{eom}",
-   "en": "",
+   "en": "Yeah, sure!",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051B32",
    "jp": "（やった　ラッキー！！）{eom}",
-   "en": "",
+   "en": "(All right! Lucky!!)",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051B41",
    "jp": "あのね　戦車対戦っていうゲームなんだけど{br}とにかく戦車で撃ち合って{br}相手をやっつければ勝ちなの{eom}",
-   "en": "",
+   "en": "It's a game called Tank Battle. You just shoot at each other with tanks, and whoever wipes out the other one wins.",
    "list": false,
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051B7E",
    "jp": "へえ　単純なゲームだなあ{eom}",
-   "en": "",
+   "en": "Huh, sounds simple.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051B8F",
    "jp": "でもね　いろんなパワーアップアイテムが{br}あって　それをとりながら戦うのよ{br}だから　けっこうむずかしいの{end}くわしい説明はゲームのタイトルの後に{br}出るから　それを読んでね{end}じゃあ　始めるわよ{br}あなたは左側{br}いいわね{eom}",
-   "en": "",
+   "en": "But there are all kinds of power-up items you grab while you fight. So it's actually pretty tough.{p}The detailed rules come up after the title screen, so read those.{p}Okay, let's start! You're on the left side. Ready?",
    "list": false,
    "max": 119,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051C06",
    "jp": "強くなったわね{br}私が相手じゃ　つまんないでしょ{eom}",
-   "en": "",
+   "en": "You've gotten good. Playing against me must be boring for you.",
    "list": false,
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051C24",
    "jp": "いえ　そんなことないですよ{eom}",
-   "en": "",
+   "en": "No, not at all!",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051C34",
    "jp": "そう？{br}君って　ほんとにやさしいのね{end}じゃあ　このソフトあげるわ{br}友達とでも　遊びなさい{eom}",
-   "en": "",
+   "en": "Really? You're so sweet.{p}Then I'll give you this game. Play it with your friends.",
    "list": false,
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051C68",
    "jp": "い　いや　オレ{br}お姉さんと・・・{eom}",
-   "en": "",
+   "en": "B-but I want to play with you...",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051C7C",
    "jp": "フフフ　何言ってんの{br}私とやりたいときは　それを持って{br}ここに来ればいいでしょ{eom}",
-   "en": "",
+   "en": "Hee hee, what are you saying? When you want to play with me, just bring it here.",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051CAB",
    "jp": "あっ　そうか{eom}",
-   "en": "",
+   "en": "Oh, right.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051CB4",
    "jp": "今日の君の戦績は{c06}勝{c06}敗よ{br}私なんかに負けてるようじゃダメね{eom}",
-   "en": "",
+   "en": "Your record today: {c06} wins, {c06} losses. You can't keep losing to someone like me!",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051CDE",
    "jp": "くそう　この次は絶対勝ちますよ{eom}",
-   "en": "",
+   "en": "Dammit, I'll win for sure next time!",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051CF4",
    "jp": "ウフフ　楽しみにしてるわ{eom}",
-   "en": "",
+   "en": "Hee hee, I'll be looking forward to it.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051D04",
    "jp": "今日の君の戦績は{c06}勝{c06}敗よ{br}この次は負けないから{eom}",
-   "en": "",
+   "en": "Your record today: {c06} wins, {c06} losses. I won't lose next time!",
    "list": false,
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "051D28",
    "jp": "オレだって　負けませんよ{eom}",
-   "en": "",
+   "en": "I won't lose either!",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
