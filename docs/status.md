@@ -13,11 +13,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Name entry in English (`docs/re/name-entry.md`): routes `tools/routes/name_ken.txt` (types "Ken"),
     `name_del.txt` (DEL + END). Opening checked in-game with the name spliced.
   - HUD labels in English (D9): tile codec `tools/z4gfx.py`, `tools/hudfont.py` (`docs/re/graphics.md`).
+  - HUD revised (D10, user): "APR 10 | 18 YRS | RANK/NO. 319 | 2500000 YEN" (tools/hudfont.py, MonthDraw).
+  - Debug tool: scene warp (docs/re/debug.md, `tools/debug/warp.py`); tour of all 26 scenes in work/qa/tour/.
+  - Graphics survey started (docs/re/graphics.md table); static sweep tools/re/blocks.py.
 - **Next:**
-  1. Debug tool (phase 2): warp to scenes without playing (find the scene/story-flag RAM; a Lua warp script in
-     `tools/debug/`). Needed to reach shops, races, results, RPG floors, ending and credits for QA.
-  2. Graphics survey: tour every screen with the debug tool + static sweep (decompress every block found via
-     `$00:89C1`, render sheets). List in `docs/re/graphics.md`; then redraw (credits, race/result screens, menus).
+  1. RPG interface (block 0E7011): list every word with its tile footprint (render work/re/rpg/ui.png, BG3 map
+     dumps per RPG screen), design English to fit, redraw in the game's style, recompress/relocate, check each
+     RPG screen (status, items, equip, battle, shop) with warps.
+  2. Shop price ¥ (digit entry $0B), circled 優, tank battle screen, unreached screens (battle, results,
+     ending/credits, VS mode) per the graphics.md table.
   3. In-game width check of menu tables marked in `tools/windows.json`.
   4. Re-check $7F:FFF0-FFF5 (VWF RAM) is untouched during races.
   5. Release script (bps + README + qa_gate).

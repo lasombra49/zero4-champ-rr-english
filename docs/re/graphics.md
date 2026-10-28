@@ -33,4 +33,12 @@ Decompressor `$00:89C1` (block pointer `$39-$3B`), per-tile loop `$00:89E9`, mod
 | name entry | 削 終 keys | BG3 text | font glyphs 034F/0287 | English (DEL/END) |
 | title | logo "ZERO4 R CHAMP", STORY / VS | ? | ? | already English in JP |
 | file select | (text) | BG3 text | message 009258 | translated |
-| (to do) | menus, shop screens, race screens, results, credits, RPG screens | | | survey with debug tool |
+| security-job RPG | status labels (LV HP MP 力 体力 早さ 攻撃 防御), party names (あかざわ あかね しょうこ マリアン 無道 銀玉おやじ), buttons 道具 使う 捨てる 説明, tabs 戦闘アイテム 通常アイテム, 何を?, circled equip markers 主 あ マ し 無 銀, more | BG3 2bpp, chr $8000-$97FF | block 0E7011 (408 tiles, all of BG3 on that screen; tour work/qa/tour/security_job, dump work/re/rpg) | TO DO: inventory each word's tile footprint, redraw English, recompress (relocate if bigger) |
+| shops (car/parts prices) | small 円 after "…00" | BG3 | HUD block digit entry $0B ($00:ABB3 sets it) | TO DO: ¥ |
+| ? | circled 優 | BG3 | HUD block tiles $1A0-$1A1/$1AD-$1AE | find where shown |
+| race HUD | km / SEC / gear | | | already English |
+| driving school, mahjong select, parking job | | | | no tile Japanese seen (parking HUD "¥00"? check) |
+| tank battle (katashina) | | | | black in the tour run: re-check |
+| (not reached yet) | RPG battle screen, shop item screens, results/rankings screen, ending and credits, VS mode screens | | | add warps/routes |
+
+Static sweep: `tools/re/blocks.py` -> 563 blocks in work/re/blocks/ (match with `vramfind.py DUMP work/re/blocks`).
