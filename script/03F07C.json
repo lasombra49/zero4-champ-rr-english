@@ -1,0 +1,465 @@
+{
+ "table": "03F07C",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "03F0E2",
+   "jp": "　{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F0E5",
+   "jp": "　{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F0E8",
+   "jp": "　{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F0EB",
+   "jp": "炎の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F0F2",
+   "jp": "破壊の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F0FB",
+   "jp": "風の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F102",
+   "jp": "竜巻の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F10B",
+   "jp": "氷の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F112",
+   "jp": "氷牙の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F11B",
+   "jp": "雷の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F122",
+   "jp": "雷球の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F12B",
+   "jp": "催眠術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F133",
+   "jp": "混乱の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F13C",
+   "jp": "脱力の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F145",
+   "jp": "増強の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F14E",
+   "jp": "防御の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F157",
+   "jp": "幻惑の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F160",
+   "jp": "回復術(小){c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F16A",
+   "jp": "回復術(中){c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F174",
+   "jp": "回復術(大){c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F17E",
+   "jp": "治癒術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F186",
+   "jp": "復活術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F18E",
+   "jp": "黄泉の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F197",
+   "jp": "妖魔の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F1A0",
+   "jp": "悪魔の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F1A9",
+   "jp": "天魔の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F1B2",
+   "jp": "降魔の術{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F1BB",
+   "jp": "祈り{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F1C0",
+   "jp": "死にまね{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F1C7",
+   "jp": "雌黄の剣{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F1D0",
+   "jp": "東雲の剣{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F1D9",
+   "jp": "空五倍子の剣{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F1E6",
+   "jp": "珊瑚の剣{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F1EF",
+   "jp": "滅紫の剣{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F1F8",
+   "jp": "睡魔の杖{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F201",
+   "jp": "風神の杖{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F20A",
+   "jp": "雷神の杖{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F213",
+   "jp": "天命の杖{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F21C",
+   "jp": "ブラッディアクス{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F226",
+   "jp": "ブーメラン{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F22D",
+   "jp": "アイスダガー{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F235",
+   "jp": "フレイムナックル{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F23F",
+   "jp": "天命の杖{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F248",
+   "jp": "パワーシールド{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F251",
+   "jp": "栄養ドリンク{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F25B",
+   "jp": "きず薬{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F261",
+   "jp": "魔法の薬{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F26A",
+   "jp": "ソニアのつゆ{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F272",
+   "jp": "ソニアの葉{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F27A",
+   "jp": "ソニアのたね{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F282",
+   "jp": "センナの実{c05}{br}ど×ぱ×ア×キ×ス×テ×フ×ム×リ×ィ×ュ×ゴ×ダ×ビ×ペ×７×Ｇ×Ｓ×Ｙ×ｅ×ｌ×ｒ×ｘ×￥×＄×欠う／け／て／ひ／ゆ／ろ／ぅ／ょ／ぞ／ば／ぺ／オ／シ／ツ／ネ／ホ／ヨ／レ／ォ／ギ／ズ／バ／ペ／５／Ａ／Ｋ／Ｏ／Ｘ／ｇ／ｎ／ｓ／ｙ／・／－／「／；／両あ＝こ＝て＝ふ＝め＝わ＝ゅ＝ぜ＝ば＝ぽ＝カ＝タ＝ノ＝マ＝ラ＝ァ＝ョ＝ジ＝バ＝ポ＝９＝Ｈ＝Ｑ＝Ｙ＝ｈ＝ｐ＝ｙ＝！＝＝＝）＝{br}「あ「さ「な「ほ「",
+   "en": "",
+   "list": true,
+   "max": 204,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

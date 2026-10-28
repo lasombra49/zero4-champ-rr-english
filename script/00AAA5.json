@@ -1,0 +1,312 @@
+{
+ "table": "00AAA5",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "00AAF5",
+   "jp": "ん？　なになに{br}スポーティーカーを一同に集めたイベント？{br}サーキットにて開催中・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AB29",
+   "jp": "・・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AB33",
+   "jp": "車買うんだったら{sp2}実車を見とかないとな{br}よし　行ってみよう！{eom}",
+   "en": "",
+   "list": false,
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AB5A",
+   "jp": "へーえ　ここがサーキットか・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AB6D",
+   "jp": "う～ん{br}どれもかっこいいけど　やっぱり高いなあ{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AB88",
+   "jp": "お顛いします　どうかボクに{br}チャンプのすばらしいギアチェンジを{br}コーチしてください{eom}",
+   "en": "",
+   "list": false,
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00ABB5",
+   "jp": "コーチったってなあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00ABC4",
+   "jp": "お顛いします{br}お礼は何なりといたします{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00ABDD",
+   "jp": "そうか？{br}俺のコーチ料は　たけえぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00ABF3",
+   "jp": "なんだありゃー　みっともねえ{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AC04",
+   "jp": "おい　おまえ！{br}今　みっともないと言ったな！{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AC1F",
+   "jp": "ん？　聞こえた？{br}気にすんな　忘れていいぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AC3A",
+   "jp": "なんだ貴様　偉そうに！{br}おまえみたいな　うす汚い奴に{br}みっともないなんて　言われる筋合いはない{eom}",
+   "en": "",
+   "list": false,
+   "max": 58,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AC74",
+   "jp": "うす汚いとは言ってくれるじゃねーか！{br}てめえこそ　コメツキバッタみてえに{br}ペコペコしやがって　みっともねえんだよ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 62,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00ACB2",
+   "jp": "うるさい！{br}オレはゼロヨンのギアチェンジ{br}教わろうとしてたんだ　小僧はだまってろ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00ACE1",
+   "jp": "なに？　ゼロヨンだあ？{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00ACEF",
+   "jp": "おまえ　ゼロヨンも知らないのか{br}だったら　偉そうな口をきくな！{eom}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AD14",
+   "jp": "ゼロヨンぐらい知ってるぜ{br}４００ｍまっすぐ走るヤツだろ{br}あんなの簡単じゃねえか{eom}",
+   "en": "",
+   "list": false,
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AD42",
+   "jp": "ほう　おもしろい{br}じゃあ　この俺と勝負しようじゃないか{br}負けた方が土下座するってのはどうだ？{eom}",
+   "en": "",
+   "list": false,
+   "max": 57,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AD7B",
+   "jp": "オレ　車持ってねえんだよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AD8C",
+   "jp": "ここにある車の中から　好きなのを選べよ{br}俺はこのスターレットでいい{eom}",
+   "en": "",
+   "list": false,
+   "max": 41,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00ADB5",
+   "jp": "好きなのをったって{br}そんなこと勝手にできねえだろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00ADD3",
+   "jp": "いいんだよ{br}ここに車を出展してるのは{br}俺のオヤジの会社だ　好きなのを選べ{eom}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AE02",
+   "jp": "本当にどれでもいいんだな{br}おまえの車１３００ｃｃだろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AE22",
+   "jp": "キサマなんかには　これで十分だ{br}いいから　一番速そうな奴を選べ{eom}",
+   "en": "",
+   "list": false,
+   "max": 41,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AE4B",
+   "jp": "くそう　バカにしやがって{br}とんでもねえ車　選んでやる{eom}",
+   "en": "",
+   "list": false,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AE6A",
+   "jp": "よし　スープラＲＺ　こいつにするぜ{br}６速２８０馬力のモンスターマシンだ{br}オレに負けても車のせいにすんなよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 60,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AEA6",
+   "jp": "オ　オレ・・・・{br}負けたのか・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AEBC",
+   "jp": "ハッハッハ{br}みたことか　それがおまえの実力だ{br}ゼロヨンのむずかしさがわかったか{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AEE8",
+   "jp": "信じられねえ・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AEF6",
+   "jp": "約束通り　土下座してもらおうか{br}それとも　なんくせつけて　ごまかすか？{br}まあ俺は　どっちでもいいんだけどな{eom}",
+   "en": "",
+   "list": false,
+   "max": 63,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AF35",
+   "jp": "くそー　男同士の約束だ　仕方ねえ{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AF4F",
+   "jp": "まあ　これにこりたら{br}あんまり偉そうなことは　言わないことだな{eom}",
+   "en": "",
+   "list": false,
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00AF73",
+   "jp": "ぐぐぐぐ・・・・{br}こんなくやしい思いをしたのは{br}生まれて初めてだ{end}あいつだけは　ゆるせねえ・・・・{br}このかりは絶対かえしてやる{end}ゼロヨン・・・・{br}ゼロヨンで　あいつを叩きのめしてやるぜ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 104,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

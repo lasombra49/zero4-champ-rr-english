@@ -1,0 +1,591 @@
+{
+ "table": "004F55",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "004FD7",
+   "jp": "レース中　ＬＲボタンを同時に押すと{br}ジェットエンジンで走り出す{end}",
+   "en": "",
+   "list": false,
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "004FFE",
+   "jp": "タイヤのグリップが良くなります{end}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005010",
+   "jp": "警備のとき　敵の出現率が低くなります{end}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00502B",
+   "jp": "警備のとき　敵の出現率が高くなります{end}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005046",
+   "jp": "銀玉おやじがフィーバー攻撃をする確率が{br}アップします{end}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005068",
+   "jp": "レース中の音楽が変わります{end}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00507B",
+   "jp": "レース中の音楽が変わります{end}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00508E",
+   "jp": "レース中の音楽が変わります{end}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0050A1",
+   "jp": "レース中の音楽が変わります{end}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0050B4",
+   "jp": "駐車場で車を動かす速度が{br}少し速くなります{end}",
+   "en": "",
+   "list": false,
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0050D4",
+   "jp": "駐車場で車を動かす速度が{br}かなり速くなります{end}",
+   "en": "",
+   "list": false,
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0050F4",
+   "jp": "これはプレゼントにもってこいよ{br}値段も手頃だし　何よりこの花柄が{br}乙女心をくすぐるの{end}",
+   "en": "",
+   "list": false,
+   "max": 54,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00512A",
+   "jp": "今これ売れてるのよ{br}カジュアルでかっこいいから{br}ボーイッシュな感じの娘に人気があるわ{end}",
+   "en": "",
+   "list": false,
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00515C",
+   "jp": "ベーシックなデザインだから{br}何にでも合わせやすいでしょ{br}ＯＬさんがよく買って行くわよ{end}",
+   "en": "",
+   "list": false,
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00518C",
+   "jp": "ゴージャスでしょ！{br}派手好きの娘にプレゼントしたらイチコロよ{end}",
+   "en": "",
+   "list": false,
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0051B0",
+   "jp": "ドラがのりやすくなります{end}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0051BE",
+   "jp": "配牌で一色系の手が来やすくなります{end}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0051D8",
+   "jp": "配牌で刻子系の手が来やすくなります{end}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0051F2",
+   "jp": "配牌でタンヤオ牌が来やすくなります{end}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005209",
+   "jp": "仲間を呼び出すことができます{end}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00521D",
+   "jp": "戦車対戦のゲームソフトです{end}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005230",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005233",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005236",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005239",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00523C",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00523F",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005242",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005245",
+   "jp": "ヒミツです{end}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00524C",
+   "jp": "ヒミツです{end}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005253",
+   "jp": "ヒミツです{end}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00525A",
+   "jp": "ヒミツです{end}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005261",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005264",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005267",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00526A",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00526D",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005270",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005273",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005276",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005279",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00527C",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00527F",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005282",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005285",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005288",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00528B",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00528E",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005291",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005294",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "005297",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00529A",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00529D",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0052A0",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0052A3",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0052A6",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0052A9",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0052AC",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0052AF",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0052B2",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0052B5",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0052B8",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0052BB",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0052BE",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0052C1",
+   "jp": "　{end}ゼゼゼ{br}ね{br}ゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼ{end}く{br}的{br}{c06}{end}く{br}ゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼゼ{eom}",
+   "en": "",
+   "list": false,
+   "max": 69,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

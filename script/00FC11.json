@@ -1,0 +1,33 @@
+{
+ "table": "00FC11",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "00FC17",
+   "jp": "警備員{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00FC1E",
+   "jp": "駐車場{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00FC25",
+   "jp": "いかない{br}れ；っ；ざ；ど；",
+   "en": "",
+   "list": true,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

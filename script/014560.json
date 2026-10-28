@@ -1,0 +1,375 @@
+{
+ "table": "014560",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "0145BA",
+   "jp": "{c05}ちょっと{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0145C2",
+   "jp": "へ？{eom}",
+   "en": "",
+   "list": false,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0145C7",
+   "jp": "お父さんが話しがあるって{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0145D8",
+   "jp": "おまえ　大学はどうしたんだ{br}そろそろ受験の時期だろう{br}勉強はしてたんだろうな{eom}",
+   "en": "",
+   "list": false,
+   "max": 49,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014609",
+   "jp": "うっ　そ　それは・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014617",
+   "jp": "なんだおまえ　やっていないのか！{br}いったい　どういうつもりだ{br}他にやりたいことでもあるのか{eom}",
+   "en": "",
+   "list": false,
+   "max": 49,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014648",
+   "jp": "ゼ　ゼロヨン・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014654",
+   "jp": "なんだって？！{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01465E",
+   "jp": "い　いや　あのオレ車好きだから・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014675",
+   "jp": "なんだ　車の整備士にでもなりたいのか{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01468E",
+   "jp": "そ　そうなんだ{br}だから今その勉強をしてるんだよ{end}何の目的もなく大学に行くより{br}本当に自分の好きなことをみつけた方が{br}いいと思うんだ　そうだろオヤジ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 94,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0146EC",
+   "jp": "うーん{br}まあ　お前がそう思うんなら{br}好きにやってみろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01470C",
+   "jp": "（ふー　やべえ　やべえ・・・）{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01471E",
+   "jp": "{c05}！{br}ちょうどよかったわ　ちょっと私の車見て{br}なんか調子悪いみたい{eom}",
+   "en": "",
+   "list": false,
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014748",
+   "jp": "何言ってんだよ{br}てめーで　修理に出せよな{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014764",
+   "jp": "あんた　整備士目指してるんでしょ{br}これくらい　できなくてどうすんのよ{end}それとも　お父さんに言ったことは{br}口から出まかせだったの？{br}お父さんに　言いつけるからね{eom}",
+   "en": "",
+   "list": false,
+   "max": 94,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0147C2",
+   "jp": "わかったよ{br}見てきてやるからちょっと待ってろ{br}ったく　性格ブスめ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0147EC",
+   "jp": "直ったぜ{br}エアクリーナーが目づまりおこしてたぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014808",
+   "jp": "サンキュー　なかなかやるじゃないの{br}整備士になるってのも{br}まんざらウソじゃなさそうね{eom}",
+   "en": "",
+   "list": false,
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014838",
+   "jp": "たりめーよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014840",
+   "jp": "おい　{c05}{br}ちょっと　こっちへ来い！{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014855",
+   "jp": "なんだよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01485C",
+   "jp": "お前　将来のことどうするつもりだ{br}整備士になりたいっていうから{br}好きにさせてきたが{end}高校を卒業してから{br}もうすぐ丸３年になるんだぞ{br}いつまでもフラフラしてるんじゃない！{eom}",
+   "en": "",
+   "list": false,
+   "max": 101,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0148C1",
+   "jp": "オヤジ　もう少しまってくれ{br}もう少しでケリがつくんだ{br}整備士の勉強だってしてるよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0148F3",
+   "jp": "お前　ケリがつくっていったい何のことだ{br}だいたい・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014913",
+   "jp": "お父さん　{c05}を信用してあげて{br}この間も私の車をあっという間に{br}直してくれたんだから{end}お父さん　いつも言ってるじゃないの{br}男は夢を持ってなくちゃだめだって{br}{c05}は　たしかにお父さんの息子よ{eom}",
+   "en": "",
+   "list": false,
+   "max": 112,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014983",
+   "jp": "よし　わかった{br}あと１年好きにさせてやる{br}それでダメだったら　就職するんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0149AF",
+   "jp": "約束するよ{br}亜紀　恩にきるぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0149C5",
+   "jp": "おい　{c05}{eom}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0149CC",
+   "jp": "なんだい？{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0149D4",
+   "jp": "お前　１年前の約束をおぼえてるか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0149ED",
+   "jp": "あっ　そういえば・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0149FB",
+   "jp": "あれから１年たったぞ{br}もうケリはついたんだろうな{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014A17",
+   "jp": "そ　それは・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014A22",
+   "jp": "まさか男同士の約束をやぶろうってんじゃ{br}ないだろうな！{br}あと１年だけって　約束したはずだぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 56,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014A5A",
+   "jp": "・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014A63",
+   "jp": "お前まさか　もうちょっとだけ待ってくれ{br}なんて　みっともないことを{br}言うつもりじゃないだろうな{eom}",
+   "en": "",
+   "list": false,
+   "max": 53,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014A98",
+   "jp": "わかったよ　オレも男だ　約束は守る{br}期限内に成しとげられなかった{br}オレに力がなかったのさ{end}約束通り　就職するよ{br}オレだって　今まで遊んでたわけじゃない{br}すぐにでも整備士で通用する腕前はあるぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 122,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014B12",
+   "jp": "そうか　お前・・・{br}それでいいんだな{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014B28",
+   "jp": "ああ　もういいんだ{br}オレなりに　精いっぱいやったから{br}悔いはない・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "014B50",
+   "jp": "今度は　整備士で日本一になってやるぜ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "table": "0307E2",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "0307E6",
+   "jp": "どの車を見よう？{end}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0307F2",
+   "jp": "どの車で出場しようかな？{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "table": "00936F",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "00938D",
+   "jp": "実行{br}",
+   "en": "",
+   "list": true,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009392",
+   "jp": "削除{br}",
+   "en": "",
+   "list": true,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009397",
+   "jp": "セーブ{br}",
+   "en": "",
+   "list": true,
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00939B",
+   "jp": "ロード{br}",
+   "en": "",
+   "list": true,
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00939F",
+   "jp": "ファイル１{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0093A6",
+   "jp": "ファイル２{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0093AD",
+   "jp": "ファイル３{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0093B4",
+   "jp": "　　　　　{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0093BB",
+   "jp": "日目{br}",
+   "en": "",
+   "list": true,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0093C0",
+   "jp": "データ　無し{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0093C8",
+   "jp": "　最初から　{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0093D1",
+   "jp": "消去{br}",
+   "en": "",
+   "list": true,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0093D6",
+   "jp": "書き込み{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0093DD",
+   "jp": "読み込み{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0093E4",
+   "jp": "複写{br}ャすたヂ、そはごロ{br}はＭゲ爽イレ{br}ブ　ポ験{br}　ポレは{c07}ャ{br}ブくポ盆{br}　ポ度{c07}ャ{br}ポ示ヲそポびャンそポ{br}ャァそヂィそヂゥそヂェそヂォそヂッそヂャそヂュそヂョそヂおたヂかたヂきたヂくたヂけたヂこたヂさたヂ{br}たヂ柳ヂ古ヂ喰ヂ勇はのゾ爽たワ{br}２すたＦガ{br}むねーせＦガ{br}むくーき３おたｃこ３、そあリャ、そリ　３、そむラャ、そはヒジ爽をゼ爽Ｅゼ爽のゾ爽Ｑル{br}はメン{br}３古つｃＧはゆワ{br}はイレ{br}シやはｇル{br}エＱル{br}はｏｈ{br}ポ{br}ャ{c07}のポ{br}ャ　のポぅャあのポ{br}ャいのポ{br}ャうのポ",
+   "en": "",
+   "list": true,
+   "max": 250,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

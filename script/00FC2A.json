@@ -1,0 +1,42 @@
+{
+ "table": "00FC2A",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "00FC32",
+   "jp": "ミニゲーム選択{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00FC3C",
+   "jp": "ゴキブリパニック{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00FC45",
+   "jp": "戦車対戦{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00FC4E",
+   "jp": "麻雀{eom}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

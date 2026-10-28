@@ -1,0 +1,42 @@
+{
+ "table": "01FF5C",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "01FF64",
+   "jp": "左右に動かすと{br}駐車場を選べるぞ{end}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01FF7D",
+   "jp": "駐車場　Ｎｏ．{c06}{br}一台　{c06}円{end}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01FF93",
+   "jp": "この駐車場でいいかい？{end}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01FFA3",
+   "jp": "ＮＯ．{c06}の車を{br}出してくれ{end}ぽ～{br}りびｓぽ～{end}Ｍ～{end}ＸＧい{br}くＴＸい～～{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

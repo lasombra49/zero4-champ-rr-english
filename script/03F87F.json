@@ -1,0 +1,537 @@
+{
+ "table": "03F87F",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "03F8F5",
+   "jp": "装備できません{end}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F900",
+   "jp": "装備をはずします{end}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F90C",
+   "jp": "{c05}から{br}はずして装備します{end}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F91D",
+   "jp": "{c05}を　{c05}に使った{end}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F928",
+   "jp": "{c05}が現れた！{end}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F931",
+   "jp": "戦いに敗れた・・・{end}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F93E",
+   "jp": "戦いに勝った！{end}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F949",
+   "jp": "{c06}の経験値を得た{end}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F957",
+   "jp": "{c05}のレベルが上がった{end}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F964",
+   "jp": "ＨＰが　{c06}ポイント増えた{end}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F973",
+   "jp": "ＭＰが　{c06}ポイント増えた{end}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F982",
+   "jp": "力が　{c06}上がった{end}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F98E",
+   "jp": "体力が　{c06}上がった{end}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F99C",
+   "jp": "素早さが　{c06}上がった{end}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F9AB",
+   "jp": "ボーナス　{c06}円がもらえる{end}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F9BA",
+   "jp": "やったぜ！{end}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F9C1",
+   "jp": "こいつがこのビルのボスだったんだな{end}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F9D4",
+   "jp": "おそろしい奴だったぜ・・・{end}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F9E4",
+   "jp": "ところで　この携帯電話　どうしよう{end}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F9FB",
+   "jp": "とりあえず　仲間全員の電話番号聞いとこ{end}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FA19",
+   "jp": "こいつがこのビルのボスだったんじゃのう{end}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FA2E",
+   "jp": "こいつがこのビルのボスだったのね{end}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FA40",
+   "jp": "携帯電話なんて手に入れちゃったけど・・・{end}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FA5C",
+   "jp": "わしら全員の電話番号を教えとこう{end}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FA75",
+   "jp": "何かあったら呼んでくれ{end}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FA84",
+   "jp": "私達全員の電話番号を教えとくわ{end}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FA9E",
+   "jp": "何かあったら私達を呼んで{end}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FAB0",
+   "jp": "何かあったらって？{end}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FABC",
+   "jp": "じつはな　この九龍ビルよりも{end}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FACE",
+   "jp": "おそろしいダンジョンがあるって話なんじゃ{end}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FAE5",
+   "jp": "じつはね　この九龍ビルよりも{end}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FAF7",
+   "jp": "おそろしいダンジョンがあるって話なのよ{end}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FB0D",
+   "jp": "そんなバカな・・・{end}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FB18",
+   "jp": "もしもあったらおまえ１人じゃ無理じゃ{end}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FB2F",
+   "jp": "その時は　携帯電話でわしらを呼ぶといい{end}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FB4A",
+   "jp": "もしもあったらあなた１人じゃ無理でしょ{end}",
+   "en": "",
+   "list": false,
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FB62",
+   "jp": "そんなときには携帯電話で私達を呼んで{end}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FB7D",
+   "jp": "ああ　そんときはよろしく{end}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FB8B",
+   "jp": "　　　　　　　港ビル　{c06}階{end}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FB9C",
+   "jp": "　　　　　　九龍ビル　{c06}階{end}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FBAE",
+   "jp": "　　　　魔のダンジョン　地下{c06}階{end}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FBC4",
+   "jp": "{c05}を　手に入れた{end}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FBD0",
+   "jp": "{c05}を　見つけたが{br}これ以上　アイテムは　もてない{end}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FBED",
+   "jp": "どれかを　捨ててください{end}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FBFC",
+   "jp": "すでに　開けてある{end}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FC08",
+   "jp": "{c05}を　捨てて{br}{c05}を　手に入れた{end}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FC1C",
+   "jp": "その階はエレベーターが封印されているので{br}いけません。階段でいってください。{end}",
+   "en": "",
+   "list": false,
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FC49",
+   "jp": "{c05}を　捨てた{end}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FC52",
+   "jp": "{c05}を　{c05}にかけた{end}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FC5C",
+   "jp": "あんたも　ひまだねー{br}よくやるよ　まったく　まいった　まいった{end}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FC7D",
+   "jp": "{c05}　ひとりでいいですか？{end}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FC8B",
+   "jp": "{c05}{sp2}{c05}の{br}２人パーティーで　いいですか？{end}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FCA2",
+   "jp": "{c05}{sp2}{c05}{sp2}{c05}の{br}３人パーティーで　いいですか？{end}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FCBB",
+   "jp": "トータルボーナス　{c06}円{end}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FCC9",
+   "jp": "{c06}円を　手に入れた{end}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FCD7",
+   "jp": "{c05}は　{c05}を連れて{br}病院に行った{end}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FCEC",
+   "jp": "{c05}は　{c05}達を連れて{br}病院に行った{end}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FD03",
+   "jp": "　　　　全員　無事だった{end}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03FD15",
+   "jp": "　　　　ＧＡＭＥ　ＯＶＥＲ{end}ぐ：ネ：デ：Ｊ：ｏ：い’ぃ’ぺ’ホ’ロ’ペ’８’Ｒ’ｋ’チ～締：艦：　ば：評：　肩め{end}～{c06}ツ{br}く～ほめ{end}",
+   "en": "",
+   "list": false,
+   "max": 73,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

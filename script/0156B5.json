@@ -1,0 +1,1167 @@
+{
+ "table": "0156B5",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "0157DD",
+   "jp": "レースの出場申し込みをするか{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0157F2",
+   "jp": "もっとチューンしてからにしよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015803",
+   "jp": "{c05}さん　そろそろ{br}スタートラインについてください{br}対戦相手はランキング　{c06}位です{eom}",
+   "en": "",
+   "list": false,
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015833",
+   "jp": "ま　負けた{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01583C",
+   "jp": "やったー　この調子だ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01584C",
+   "jp": "くそー賞金もなしか{br}とっとと帰ろう{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015863",
+   "jp": "{c05}さん{br}賞金の　{c06}円です{br}よかったですね{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01587D",
+   "jp": "へへっ　ゼロヨン認定証か・・・{br}オレもようやく正式なレースに出場できるぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0158AB",
+   "jp": "たしかレースに出場するには　直接電話で{br}申し込むんだっけな　電話するか{eom}",
+   "en": "",
+   "list": false,
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0158DB",
+   "jp": "よし　さっそく電話だ{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0158EA",
+   "jp": "ハイ　ゼロヨン事務局です{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0158FC",
+   "jp": "レースの申し込みをしたいんだけど{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015911",
+   "jp": "ランキングと名前をおっしゃってください{eom}",
+   "en": "",
+   "list": false,
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015929",
+   "jp": "{c06}位の　赤沢{c05}　です{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015939",
+   "jp": "かしこまりました{br}{c05}さんは　{c05}クラスですので{br}対戦相手は{c06}位から{c06}位までです{end}では　当日サーキットでお待ちしています{br}直接ピットの方へ　いらっしゃってください{eom}",
+   "en": "",
+   "list": false,
+   "max": 95,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015998",
+   "jp": "これでよしと{br}さやかちゃんにも電話しとかなきゃ{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0159B4",
+   "jp": "もしもし　{c05}ですけど{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0159C1",
+   "jp": "あら　{c05}君{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0159CA",
+   "jp": "レースの日が決まったんだ{br}見に来てくれるかな{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0159E7",
+   "jp": "もちろんよ　応援しに行くわ{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0159FA",
+   "jp": "やった！{br}オレ　がんばるよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015A0A",
+   "jp": "じゃあ場所と時間をＦＡＸで送ってくれる？{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015A26",
+   "jp": "うん　わかった{br}すぐに送るよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015A38",
+   "jp": "それじゃあね　さようなら{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015A47",
+   "jp": "今度のレースは負けられねえ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015A5D",
+   "jp": "本日のレースは６４台のトーナメント方式で{br}行われます　ベスト８には賞金が出ますので{br}がんばってください{eom}",
+   "en": "",
+   "list": false,
+   "max": 63,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015A9C",
+   "jp": "よーし　優勝してやるぜ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015AAD",
+   "jp": "{c05}君{eom}",
+   "en": "",
+   "list": false,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015AB3",
+   "jp": "あっ　さやかちゃん{br}オレ　今日はやるぜ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015ACC",
+   "jp": "うん　がんばってね{br}観客席で応援してるわ{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015AE8",
+   "jp": "さやかちゃんに　いいとこ見せなきゃな{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015AFE",
+   "jp": "ずいぶん調子良さそうじゃないか{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015B13",
+   "jp": "きさま・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015B1C",
+   "jp": "いい気になっていられるのもそこまでだ{br}決勝は　この藤原大輔様が相手だからな{eom}",
+   "en": "",
+   "list": false,
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015B4E",
+   "jp": "そうか　そいつは良かった{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015B5E",
+   "jp": "なに？{eom}",
+   "en": "",
+   "list": false,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015B64",
+   "jp": "こんなにも早くキサマをブチ抜ける日が{br}来るとはな{eom}",
+   "en": "",
+   "list": false,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015B83",
+   "jp": "大した自信だな{br}そんなに　オレと走りたいんなら{br}その望みをかなえてやろう{end}お前が出場するレースは　この先もずっと{br}決勝で必ず　このオレとあたるように{br}セッティングしてやるぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 102,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015BE9",
+   "jp": "プロモーターのパパに　お顛いしてか{br}てめーは　１人の力じゃ何もできねえ{br}くだらねえ男だな{eom}",
+   "en": "",
+   "list": false,
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015C1D",
+   "jp": "なんだと！{br}このオレが１人じゃ何もできないかどうか{br}決勝で思い知らせてやるぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015C4C",
+   "jp": "藤原大輔・・・{br}絶対に負けられねえ{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015C67",
+   "jp": "{c05}さん　そろそろ{br}スタートラインについてください{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015C82",
+   "jp": "決勝の相手は　オレだぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015C94",
+   "jp": "キサマ　藤原大輔！{br}今度こそ　てめえをブチ抜いてやるぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015CB9",
+   "jp": "あいかわらず　口だけはたっしゃだな{br}まあ　せいぜいがんばってくれよ{br}オレを退屈させないようにな{eom}",
+   "en": "",
+   "list": false,
+   "max": 53,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015CEE",
+   "jp": "あいかわらず　ムカつく奴だぜ{br}でも　今日は負けねえ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015D11",
+   "jp": "{c05}さん　そろそろ{br}スタートラインについてください{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015D2C",
+   "jp": "今日は　はりきってるじゃないか{br}決勝の相手は　この藤原大輔だぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015D58",
+   "jp": "今日は　てめーには負けねえぜ{br}なんたって勝利の女神がついてるからな{eom}",
+   "en": "",
+   "list": false,
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015D83",
+   "jp": "なんだそりゃ{br}まあ　せいぜい女神の前で{br}恥かかないことだな{eom}",
+   "en": "",
+   "list": false,
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015DA7",
+   "jp": "優勝も　さやかちゃんのハートも{br}オレのものだぜ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015DC4",
+   "jp": "{c05}さん　そろそろ{br}スタートラインについてください{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015DDF",
+   "jp": "ま　負けた・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015DEB",
+   "jp": "はっはっは{br}やっぱり　口だけだったな{br}もうゼロヨンは　やめたらどうだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015E11",
+   "jp": "くそっ！{br}この次こそ　てめえをブチ抜いてやるぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015E2D",
+   "jp": "楽しみに待ってるぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015E3B",
+   "jp": "やった――！！　勝ったぞ――！！！{br}どうだ大輔！　オレの速さがわかったか{eom}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015E6A",
+   "jp": "ああ　みとめるよ{br}お前は速い{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015E7D",
+   "jp": "な　なんだよ　ずいぶん素直じゃねえーか{end}あっ　お前　ＶＨＴ使ってないのか{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015EA9",
+   "jp": "ああ　今まではチャンプの店から{br}ゆずってもらってたんだが{br}急に売ってくれなくなってな{end}なんでも　チャンプの店のヤスって男が{br}首にされた腹いせに{br}店の金を持って逃げたらしいんだ{end}それで店がつぶれちまって{br}ＶＨＴを仕入れられなくなったそうだ{br}でも　自分の分はいっぱい持ってるらしいぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 163,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015F4C",
+   "jp": "そうだったのか・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015F59",
+   "jp": "それに　お前が使ってないのに{br}オレが使うわけにはいかないだろ{br}それじゃ　フェアじゃないもんな{eom}",
+   "en": "",
+   "list": false,
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015F8D",
+   "jp": "ま　負けちまった・・・{br}さやかちゃんにみっともないとこ{br}見せちゃったなあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015FB9",
+   "jp": "さやかちゃん見ててくれたかな{br}オレ　やったよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015FD3",
+   "jp": "{c05}さん{br}賞金の　{c06}円です{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "015FE5",
+   "jp": "ベスト８にも　入れなかったのか{br}オレって情けねえ{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016002",
+   "jp": "{c05}君　おつかれさま{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01600F",
+   "jp": "さやかちゃん{br}オレ　今日ちょっと調子悪くって・・・{br}優勝をプレゼントしようと思ったんだけど{eom}",
+   "en": "",
+   "list": false,
+   "max": 56,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016047",
+   "jp": "あのさ　今日優勝した人{br}藤原大輔っていうんでしょ{br}かっこいいね{eom}",
+   "en": "",
+   "list": false,
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016072",
+   "jp": "えっ　あんな野郎が？{br}オレ　よく知ってるけど　いやな野郎だぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016098",
+   "jp": "えっ！　あなた　彼と知り合いなの？{br}だったら　私に紹介してよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0160BF",
+   "jp": "な　なんだって――！？{br}オレというものがありながら{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0160DD",
+   "jp": "だって　どうせなら速い人の方がいいもの{end}あっ　大輔さんだ！{br}キャ――　大輔さ――ん！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 58,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016117",
+   "jp": "そ　そんなあ・・・{br}さやかちゃん・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01612D",
+   "jp": "・・・・・・・・・・・・・・・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016144",
+   "jp": "くそう　藤原大輔{br}絶対に許さねえ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016161",
+   "jp": "うわ――　チャンプだ！{br}チャンプが帰ってきたぞ―――！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016186",
+   "jp": "なんだ　なんだ！？{br}おい　なんなんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01619B",
+   "jp": "チャンプが帰って来たんだ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0161AF",
+   "jp": "チャンプって・・・{br}あっ　この間の・・・{end}おい　本当なのか{br}あの人が本物のチャンプだってのは・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 59,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0161EA",
+   "jp": "今のチャンプの前　あの人が{br}日本チャンプだったんだ{end}１年以上も圧倒的な強さで勝ち続けていた{end}そして　人は彼のことを{br}いつしかチャンプと呼ぶようになった・・・{end}彼が本物のゼロヨンチャンプだったことに{br}まちがいはない{end}それがある日　急に消息をたったんだ{end}うわさだと　アメリカ人に負けて{br}逃げだしたって話だけど{end}あの人を知る限り{br}そんなこと　あるはずないんだが・・・{end}・・・そのチャンプが帰って来た{eom}",
+   "en": "",
+   "list": false,
+   "max": 239,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0162D9",
+   "jp": "チャンプ！　チャンプ！　チャンプ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0162ED",
+   "jp": "みんな　やめろ――！！{br}今は　オレがチャンプだ{br}こいつはチャンプじゃない！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016319",
+   "jp": "こいつはな　アメリカ人に負けて{br}逃げ出したんだ{br}おくびょう者のいくじ無しだ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016348",
+   "jp": "（なんで　こいつ{br}こんなにムキになってんだ？）{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016362",
+   "jp": "おくびょう者のいくじ無し{br}だっていうのなら{br}ほっときゃいいじゃねえか・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01638C",
+   "jp": "違うわ！{br}彼はアメリカ人に負けて逃げたんじゃないわ{br}追いかけて行ったのよ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0163BB",
+   "jp": "あの娘は　この間の・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0163CC",
+   "jp": "彼はアメリカまで行って{br}全米のチャンプになって帰って来たのよ{br}本物のゼロヨンチャンプよ！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 56,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016404",
+   "jp": "チャンプ！チャンプ！チャンプ！チャンプ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01641B",
+   "jp": "やめろ――{br}オレがチャンプだ―――！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016436",
+   "jp": "おい　お前{br}今すぐにオレと勝負しろ！{br}勝った方が本物のチャンプだ！　いいな！！{end}ちょっと事務局に　かけあってくるから{br}まってろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 78,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016484",
+   "jp": "　{eom}",
+   "en": "",
+   "list": false,
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016488",
+   "jp": "すっげえ！{br}ブッチギリだ！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016499",
+   "jp": "あ　あのオレ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0164A5",
+   "jp": "やあ　君は港タワーで会った・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0164BB",
+   "jp": "オレ・・・　感動しました{br}あんたの走りに・・・{end}だから絶対あんたに勝ちます！{eom}",
+   "en": "",
+   "list": false,
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0164EB",
+   "jp": "君・・・{br}ゼロヨンを？{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0164FA",
+   "jp": "はい{br}今　ランキング２位です{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01650D",
+   "jp": "そうか{br}じゃあ　一つだけ忠告しとくよ{br}いいチューナーを探すんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016533",
+   "jp": "チューナー？{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01653C",
+   "jp": "そうだ{br}いいチューナーがいなければ{br}いい走りはできない{end}じゃあな　がんばれよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016567",
+   "jp": "チューナーか・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016573",
+   "jp": "よお　お前ゼロヨンやってたのか{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016586",
+   "jp": "あんた　たしか・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016593",
+   "jp": "そう　このオレがゼロヨンのランキング１位{br}つまり日本チャンプだ{br}これからはオレのことを　チャンプと呼べ{eom}",
+   "en": "",
+   "list": false,
+   "max": 58,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0165CD",
+   "jp": "バカじゃねえの　だれがてめえなんかを{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0165E2",
+   "jp": "何だと　キサマ{br}２００位以内にも入れないくせしやがって{br}偉そうな口をきくのは１００年早いんだよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 59,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01661D",
+   "jp": "うるせえよ{br}てめえもそのうちブチ抜いてやっから{br}首洗って待ってろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016644",
+   "jp": "ハッハッハ　お前がこのオレを{br}そいつはいいや　楽しみに待ってるぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01666A",
+   "jp": "くそう　ムカつく奴だぜ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01667C",
+   "jp": "どうした大将{br}今日も負けたみたいだな{br}早くオレをブチ抜いてくれよ{end}それとも　ギアチェンジのやり方が{br}わかんねえのか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 70,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0166C2",
+   "jp": "てめえ　いいかげんにしねえと{br}ハリ倒されんぞ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0166DD",
+   "jp": "あー　おっかねえ　おっかねえ{br}ゼロヨンは　からっきしでも{br}口だけは　いっちょ前だな{eom}",
+   "en": "",
+   "list": false,
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01670B",
+   "jp": "ぐぐぐ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016714",
+   "jp": "まあ　ギアチェンジが教えてほしかったら{br}１００万ほど持ってオレのところに来い{br}サルにでもわかるように教えてやるよ{end}ハッハッハッハッ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 77,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016761",
+   "jp": "くそう　あんにゃろ　今に見てろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016775",
+   "jp": "あなた　ＶＨＴ使ってる？{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016785",
+   "jp": "ＶＨＴ？　なんだそりゃ{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016793",
+   "jp": "やっぱりね{br}あなたの今までのレースを見てて{br}おかしいと思ったのよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0167B9",
+   "jp": "どういうこと？{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0167C3",
+   "jp": "あのね　Ａクラスともなると{br}車のパワーがとんでもなく大きくなるでしょ{br}だから普通のタイヤじゃグリップしないのよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 62,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016801",
+   "jp": "それで？{eom}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016808",
+   "jp": "だから　Ｂクラス以上に出場している人の{br}ほとんどが　スリックタイヤの上に{br}ＶＨＴっていうのを塗っているのよ{end}それを使うと　タイヤのグリップ力が{br}かなり上がるの{eom}",
+   "en": "",
+   "list": false,
+   "max": 93,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016865",
+   "jp": "そんなのオレのショップじゃ売ってないぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01687C",
+   "jp": "あたり前よ{br}どこにでも売ってる物じゃないわ{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "016897",
+   "jp": "どこに売ってんの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0168A4",
+   "jp": "たしか　ゲルニカって店で{br}売ってたと思うけど{br}あそこに行くときは気をつけて{eom}",
+   "en": "",
+   "list": false,
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0168D1",
+   "jp": "サンキュー{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

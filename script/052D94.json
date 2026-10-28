@@ -1,0 +1,168 @@
+{
+ "table": "052D94",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "052DB8",
+   "jp": "クラッチを切って１速に入れてください{end}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052DCF",
+   "jp": "発進してみましょう{end}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052DDC",
+   "jp": "ニュートラルにしましょう{end}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052DEA",
+   "jp": "ギアは１速にしてください{end}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052DF9",
+   "jp": "ブレーキを踏んで止まってください{end}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052E0D",
+   "jp": "２速に入れてみましょう{end}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052E1C",
+   "jp": "２速にシフトアップしましょう{end}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052E2D",
+   "jp": "アクセルを戻してエンジンブレーキをかけて{br}みてください{end}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052E4B",
+   "jp": "ギアをニュートラルにしてください{end}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052E5D",
+   "jp": "４０ｋｍまでスピードを上げてください{end}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052E72",
+   "jp": "１速にシフトダウンしてみましょう{end}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052E85",
+   "jp": "２速にシフトダウンしてみましょう{end}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052E98",
+   "jp": "３速にシフトダウンしてください{end}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052EAA",
+   "jp": "３速に入れてみましょう{end}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052EB9",
+   "jp": "３速にシフトアップしましょう{end}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052ECA",
+   "jp": "４０ｋｍくらいまで減速しましょう{end}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052EDE",
+   "jp": "４速にシフトアップしましょう{end}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052EEF",
+   "jp": "　　　　　　～１カ月後～{br}{c05}は　一生懸命教習所に通い{br}ついに　念顛の免許を取ることができた{end}チ５ガ５Ｌ５ｊ５{br}６へ６で６フ６ァ６Ｂ６ｓ６{c05}７も７び７ユ７ペ７ｌ７{c06}８む８ぱ８ヤ８１８ｋ８）８の９ば９ト９ョ９Ｊ９ー９初心者マークは　免許交付日から{br}６カ月ではずすことができる{end}",
+   "en": "",
+   "list": false,
+   "max": 162,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

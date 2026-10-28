@@ -1,0 +1,33 @@
+{
+ "table": "053A0B",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "053A13",
+   "jp": "本番にそなえて車の整備をしとこう{eom}",
+   "en": "",
+   "list": false,
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "053A2B",
+   "jp": "これでよしと{br}明日は　がんばるぞ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "053A41",
+   "jp": "さてと　そろそろ行くか！{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "table": "056CED",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "056D05",
+   "jp": "どの車にしますか？{end}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "056D11",
+   "jp": "この車でいいですか？{end}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "056D1E",
+   "jp": "チューンを選んでください{end}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "056D2D",
+   "jp": "すでに取り付けてあります{end}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "056D3D",
+   "jp": "持っていません{end}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "056D47",
+   "jp": "ポイントがたりません{end}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "056D53",
+   "jp": "過吸機は３つまでしかつけられません{end}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "056D69",
+   "jp": "　　　　　　{c06}回戦{br}　{br}対戦相手は　{c05}です{end}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "056D86",
+   "jp": "　　　　　　最終戦{br}　{br}対戦相手は　{c05}です{end}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "056DA4",
+   "jp": "ＧＡＭＥ　ＯＶＥＲ{end}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "056DAF",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "056DB2",
+   "jp": "もう一度やりますか？{end}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

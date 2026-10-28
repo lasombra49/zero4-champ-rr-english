@@ -1,0 +1,447 @@
+{
+ "table": "00A2D5",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "00A33F",
+   "jp": "やっと帰ってきたなあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A350",
+   "jp": "そうね{eom}",
+   "en": "",
+   "list": false,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A356",
+   "jp": "ドンッ！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A35E",
+   "jp": "いててて・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A368",
+   "jp": "ごめん　大丈夫かい？{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A378",
+   "jp": "ケガはありませんか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A385",
+   "jp": "（うわー　キレイな人だなあ・・・{br}　こんな人が彼女だったらなあ・・・）{eom}",
+   "en": "",
+   "list": false,
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A3AF",
+   "jp": "やべっ！こうしている場合じゃない{end}さいならっ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A3CC",
+   "jp": "鉄砲玉みたいな奴だなあ{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A3DE",
+   "jp": "クスッ　誰かさんにそっくり{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A3EF",
+   "jp": "なんだよそれ{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A3F8",
+   "jp": "えりちゃん！{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A401",
+   "jp": "アラ　{c05}君　どうしたの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A411",
+   "jp": "どうしたのって　急に留学するなんて・・・{br}何でもっと早く言ってくれなかったんだよ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A443",
+   "jp": "ごめんなさい{br}でもたった２年で帰ってくるのよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A45E",
+   "jp": "えっ？　２年も・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A46C",
+   "jp": "オ{sp2}オレ　待ってるから・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A47E",
+   "jp": "待ってるって　何を？{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A48D",
+   "jp": "何をって　その{br}オレたちつき合ってたわけだし・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A4AB",
+   "jp": "ちょっと待ってよ！{br}あなたとは１回　映画に行っただけでしょ！{br}勘違いしないで！{end}私{sp2}ボーイフレンドならたくさんいるのよ{br}それもみんなお金持ちでカッコイイ車{br}持ってるんだから{end}あんたなんかチャリンコだけじゃない{eom}",
+   "en": "",
+   "list": false,
+   "max": 121,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A524",
+   "jp": "そ{sp2}それは　オレ３月生まれだから{br}今まで免許取れなかったんだ{br}でも今教習所に通って・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 58,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A55E",
+   "jp": "そんなことはどうでもいいの{br}とにかく迷惑なのよ{br}待たれたりしちゃ！{end}じゃあ　私行くわ{br}バイバイ{eom}",
+   "en": "",
+   "list": false,
+   "max": 56,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A596",
+   "jp": "そ{sp2}そんなあ・・・{br}えりちゃ～ん{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A5A9",
+   "jp": "えりちゃん・・・{br}ブツブツ{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A5B9",
+   "jp": "ドンッ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A5C0",
+   "jp": "われ！　どこ見て歩いてけつかんねん！{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A5D7",
+   "jp": "かんにんしてやー{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A5E2",
+   "jp": "けっ{br}弱っちい奴だぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A5F1",
+   "jp": "赤沢{c05}　３月８日生まれ　１８才{br}今年高校を卒業するが{sp2}大学には不合格{br}春からは{sp2}浪人生活を送る{end}彼女いない歴１８年　現在彼女募集中{br}理想のタイプ　優しくてかわいくて素直で{br}スタイルがよくて自分だけを愛してくれる人{eom}",
+   "en": "",
+   "list": false,
+   "max": 153,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A68A",
+   "jp": "まったくムカつくぜ{br}とっとと帰ろう{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A69F",
+   "jp": "ただいまー{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A6A7",
+   "jp": "おかえり{eom}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A6AE",
+   "jp": "姉　赤沢亜紀　　４月５日生まれ　１９才{br}{c05}より１才年上だが４月生まれと{br}３月生まれのため{sp2}学年は同じ{end}{c05}と同じ高校の同級生だったが{br}今年大学に合格し{sp2}大学生となる{br}結構もてるが{sp2}彼氏はいない{eom}",
+   "en": "",
+   "list": false,
+   "max": 137,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A737",
+   "jp": "亜紀　オレに電話なかったか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A74C",
+   "jp": "なかったわよ{end}あんたね{sp2}呼び捨てにするのやめてよね{br}お姉ちゃんって呼びなさいよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A77B",
+   "jp": "同級生なんだからいいだろ{br}ケチケチすんなよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A796",
+   "jp": "あんたと同級生だったのは高校までのこと{br}今年から私は大学生{sp2}あんたは浪人生{br}一緒にしないでよね{eom}",
+   "en": "",
+   "list": false,
+   "max": 66,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A7D8",
+   "jp": "てめー　人が落ち込んでいる時に{br}ズケズケと・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A7F7",
+   "jp": "キャー　怒った　怒った{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A807",
+   "jp": "くそー　亜紀の奴・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A818",
+   "jp": "{c05}　帰ったのか{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A823",
+   "jp": "父　赤沢正明　　　４７才{br}職業　小説家{br}趣味　日本刀収集{eom}",
+   "en": "",
+   "list": false,
+   "max": 49,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A854",
+   "jp": "おまえ予備校には行かないそうだな{br}母さんから聞いたぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A877",
+   "jp": "ああ　行かないよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A883",
+   "jp": "だったらよっぽどがんばって勉強しないと{br}来年も受からんぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A8A7",
+   "jp": "まあまあ　お父さん{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A8B4",
+   "jp": "母　赤沢ひろみ　　４０才{br}職業　専業主婦{br}性格　脳天気{eom}",
+   "en": "",
+   "list": false,
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A8E1",
+   "jp": "そううるさいこと言わないで{br}{c05}は　やるときは{sp2}やる子ですよ{end}ねえ　{c05}{eom}",
+   "en": "",
+   "list": false,
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00A909",
+   "jp": "あったりめーよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

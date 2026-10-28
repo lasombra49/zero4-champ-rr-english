@@ -1,0 +1,276 @@
+{
+ "table": "052F2D",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "052F69",
+   "jp": "初心者マークは　免許交付日から{br}６カ月ではずすことができる{end}",
+   "en": "",
+   "list": false,
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052F91",
+   "jp": "車線をまたいで走ることを名古屋{br}走りといい名古屋では行っても良い{end}",
+   "en": "",
+   "list": false,
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052FBF",
+   "jp": "暑いときは{br}下着で運転しても良い{end}",
+   "en": "",
+   "list": false,
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "052FD7",
+   "jp": "警察官の手信号と信号機では{br}信号機の方を優先する{end}",
+   "en": "",
+   "list": false,
+   "max": 41,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "053000",
+   "jp": "自転車には制限速度がないので{br}何ｋｍで走っても良い{end}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "053025",
+   "jp": "カゼをひいている時は{sp2}なるべく{br}カゼ薬を飲んで運転した方が良い{end}",
+   "en": "",
+   "list": false,
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05304D",
+   "jp": "大型特殊免許を受けていれば{br}自動二輪も運転できる{end}",
+   "en": "",
+   "list": false,
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "053074",
+   "jp": "バイクには{sp2}駐車違反はない{end}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "053087",
+   "jp": "高速道路では絶対に５０ｋｍ以下の{br}速度で車を運転してはいけない{end}",
+   "en": "",
+   "list": false,
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0530B5",
+   "jp": "高速で走っていると視野が狭くなり{br}特に近くの物が見えにくくなる{end}",
+   "en": "",
+   "list": false,
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0530E0",
+   "jp": "信号機が黄色のときは{sp2}車は{br}急いで進まなくてはならない{end}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "053105",
+   "jp": "光化学スモッグが発生したときは{br}車の運転をしてはならない{end}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05312B",
+   "jp": "女性はハイヒールで運転しても{br}良いが男性はしてはいけない{end}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "053150",
+   "jp": "運転中は前方に注意しバックミラー{br}などで時々回りの状況もつかむ{end}",
+   "en": "",
+   "list": false,
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05317D",
+   "jp": "運転免許を持っている者はどんな{br}時も常に携帯しなくてはならない{end}",
+   "en": "",
+   "list": false,
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0531A8",
+   "jp": "制限のない道路の場合{sp2}普通自動車{br}の最高速度は６０ｋｍ／ｈである{end}",
+   "en": "",
+   "list": false,
+   "max": 49,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0531D9",
+   "jp": "暗い夜道を走行するときはフォグラ{br}ンプ等をなるべく使用した方が良い{end}",
+   "en": "",
+   "list": false,
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "053206",
+   "jp": "オープンカーを運転するときは{br}ヘルメットをかぶる必要がある{end}",
+   "en": "",
+   "list": false,
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "053229",
+   "jp": "高速道路は制限速度以内であれば{br}何キロで走ってもかまわない{end}",
+   "en": "",
+   "list": false,
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "053254",
+   "jp": "タイヤの空気圧は高速道路を{br}走行するときはやや高めにする{end}",
+   "en": "",
+   "list": false,
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05327C",
+   "jp": "信号機が黄色の点滅の時は{sp2}他の{br}交通に注意して進むことができる{end}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0532AB",
+   "jp": "踏切では必ず一時停止し目と鼻で{br}安全確認をしなくてはならない{end}",
+   "en": "",
+   "list": false,
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0532D8",
+   "jp": "運転姿勢は{sp2}なるべく楽な姿勢で{br}行った方が良い{end}",
+   "en": "",
+   "list": false,
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0532FB",
+   "jp": "信号機が青色の時は{sp2}進めではなく{br}進むことができるである{end}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "053321",
+   "jp": "少量の酒を飲んでも酔わない人は{br}短時間なら車の運転をしても良い{end}",
+   "en": "",
+   "list": false,
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05334F",
+   "jp": "５０ｃｃバイクの最高速度は{br}５０ｋｍ／ｈである{end}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05336C",
+   "jp": "踏切を通過するときは{br}低速ギアで一気に通過する{end}",
+   "en": "",
+   "list": false,
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05338F",
+   "jp": "坂道で駐車する時{sp2}上り坂では１速{br}下り坂ではバックに入れると良い{end}",
+   "en": "",
+   "list": false,
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0533BD",
+   "jp": "高速道路では緊急自動車が近づいて{br}きた時に一時停止する必要はない{end}",
+   "en": "",
+   "list": false,
+   "max": 51,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0533F0",
+   "jp": "乾燥したコンクリート道路より{br}ジャリ道の方がグリップ力が大きい{end}ポゅヲっポＥヲゃポいヲゅピもＪ鉛い０ＬぉＡいヲ{br}ＬっＡいヲ力{end}",
+   "en": "",
+   "list": false,
+   "max": 75,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

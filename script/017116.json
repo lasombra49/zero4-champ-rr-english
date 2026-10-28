@@ -1,0 +1,186 @@
+{
+ "table": "017116",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "017144",
+   "jp": "あら　レースに来たのね{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "017153",
+   "jp": "参加料は　{c06}円よ{br}相手の車を探してあげる{eom}",
+   "en": "",
+   "list": false,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "017172",
+   "jp": "やべえ　金がたりない・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "017183",
+   "jp": "相手の車は　{c05}よ{br}勝負する？{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "017199",
+   "jp": "じゃあ　他の車を紹介するわ{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0171AD",
+   "jp": "がんばってね{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0171B6",
+   "jp": "やるじゃないの{br}賞金の　{c06}円よ{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0171CB",
+   "jp": "残念だったわね{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0171D7",
+   "jp": "もう１回やるでしょ{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0171E4",
+   "jp": "夜が明けてきたわ{br}今日は　もうおしまいよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0171FF",
+   "jp": "また　いらっしゃい{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01720B",
+   "jp": "アラ　見ない顔ね{br}ゼロヨンしに来たの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "017224",
+   "jp": "ああ　まあな{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01722D",
+   "jp": "ここのルールを知ってる？{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01723D",
+   "jp": "いや　知らねえ{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "017248",
+   "jp": "ここではね{br}ゼロヨンをやる度に　参加料を払うの{br}当然勝てば　賞金がもらえるわ{end}だいたい　同じ速さの車同士を戦わせるの{br}あんまり　差があると　つまんないでしょ{end}どう　これでもやる？{eom}",
+   "en": "",
+   "list": false,
+   "max": 111,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0172B7",
+   "jp": "おもしれえ　のぞむところだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0172C7",
+   "jp": "そうこなくっちゃ{end}フライングは２回で負けになるわ{br}ドローはやり直しね{eom}",
+   "en": "",
+   "list": false,
+   "max": 41,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0172F0",
+   "jp": "草レースにでも行くかな{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "017300",
+   "jp": "やっぱ　やめとこ{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

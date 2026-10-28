@@ -1,0 +1,744 @@
+{
+ "table": "05144B",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "0514FF",
+   "jp": "片品のねーちゃん美人だったなあ{br}会いに行こっかな{eom}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051520",
+   "jp": "よし　行っちゃお{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05152C",
+   "jp": "あら　{c05}君{br}今日はどうしたの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051541",
+   "jp": "い　いや　ちょっと{br}弟さんに用があって・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05155C",
+   "jp": "あら　残念ね{br}ちょうど今いないのよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051573",
+   "jp": "そうですか{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05157B",
+   "jp": "（別に　あんな奴　いなくていいけど・・）{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051594",
+   "jp": "それがね{br}最近　急にはぶりが良くなって{br}私にダイヤ入りの時計なんて買ってくれたの{end}こんな高いものどうしたのって聞いたら{br}お金になるバイトを見つけたんだっていって{br}それ以外は教えてくれないの{end}何か悪いことでもしてるんじゃないかって{br}心配してるのよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 147,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051627",
+   "jp": "へえ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05162F",
+   "jp": "わかりました　オレその辺のこと{br}聞いてみますよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05164B",
+   "jp": "本当！{br}助かるわ　よろしくね{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05165F",
+   "jp": "まかしといてください！{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05166D",
+   "jp": "片品のねーちゃんに会いてーなあ・・・{br}行っちゃおうかな{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05168F",
+   "jp": "よし　行っちゃお{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05169B",
+   "jp": "おお　{c05}じゃないか{br}ちょうどいいとこに来た{br}ちょっと車で送ってくれよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0516C3",
+   "jp": "あの・・・{br}お姉さんは？{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0516D3",
+   "jp": "今日はいねえよ{br}こないだも来たんだってな{br}何か用か？{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0516F5",
+   "jp": "いや　用ってほどのもんじゃ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051709",
+   "jp": "まあいいや{br}ちょっと中華街まで乗せてってくれ{br}１万円やるからよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051731",
+   "jp": "おまえ　どうしてそんな金・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051744",
+   "jp": "まあまあ{br}かたいこと言うなって{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051757",
+   "jp": "サンキュー{br}助かったぜ{br}ほら　約束の１万円{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051774",
+   "jp": "そんなもん　いらねえよ{br}それよりお前　どうしてそんな金・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051797",
+   "jp": "いらねえんだな{br}じゃあ　やらねえぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0517AB",
+   "jp": "あら　{c05}じゃない{br}何やってんのよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0517BF",
+   "jp": "おお　亜紀か{br}ちょっとな　お前は？{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0517D6",
+   "jp": "買い物よ{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0517DF",
+   "jp": "そうか　気いつけてけよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0517EE",
+   "jp": "じゃあね{eom}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0517F5",
+   "jp": "お　おい{br}お前　あの娘知ってんのか！？{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05180E",
+   "jp": "ああ　知ってるよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05181A",
+   "jp": "キ　キサマ{br}あの娘と　つき合ってんのか{br}そうなのか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051839",
+   "jp": "な　なんだよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051842",
+   "jp": "（ははーん　こいつ亜紀のこと・・・）{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051859",
+   "jp": "お前　亜紀のこと好きなんだろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05186E",
+   "jp": "なれなれしく呼びすてにするな！{br}あの娘はな　うちの大学のマドンナなんだぞ{br}キサマこそ　どういう関係だよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 60,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0518AA",
+   "jp": "高校のとき同級生だったんだよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0518C0",
+   "jp": "つき合ってないのか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0518CE",
+   "jp": "つき合ってねえよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0518DA",
+   "jp": "ホントだな{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0518E2",
+   "jp": "本当だよ{br}なんだったら　紹介してやろうか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0518FE",
+   "jp": "えっ！　ホ　ホントか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05190C",
+   "jp": "ただし　条件がある{br}お前最近やけにはぶりがいいそうじゃないか{br}それを教えたら紹介してやってもいいぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 60,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051948",
+   "jp": "・・・・・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051955",
+   "jp": "だれにも言うなよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051961",
+   "jp": "言わねえよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "05196A",
+   "jp": "このマッチの店に行ってみろ{br}そこでバイトしてるんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051988",
+   "jp": "本当にバイトなのか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051997",
+   "jp": "ああ　じゃオレはもう行くから・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0519AC",
+   "jp": "片品の奴　オレには兄弟かどうかぐらい{br}すぐにわかるだろとか言っといて{br}てめえもわかんねえじゃねえかよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 59,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0519E7",
+   "jp": "片品のねーちゃんに会いてーなあ・・・{br}行っちゃおうかな{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051A09",
+   "jp": "よし　行っちゃお{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051A15",
+   "jp": "やっぱ　やめとこ{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051A20",
+   "jp": "あら　いらっしゃい{br}戦車対戦やりに来たんでしょ{eom}",
+   "en": "",
+   "list": false,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051A3F",
+   "jp": "そうこなくっちゃ{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051A4A",
+   "jp": "そう　残念ね{br}今日　光ちゃんいないのよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051A65",
+   "jp": "いや　あの　その{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051A70",
+   "jp": "どうしたの　やめちゃうの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051A80",
+   "jp": "そうね　これくらいに{br}しときましょうか{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051A96",
+   "jp": "じゃあ　また遊びに来てね{br}さよなら{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051AAC",
+   "jp": "あら　いらっしゃい{br}今日　光ちゃんいないのよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051AC8",
+   "jp": "そうですか{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051AD0",
+   "jp": "（別に　あいつに会いに来たんじゃ{br}　ないけど・・・）{eom}",
+   "en": "",
+   "list": false,
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051AF0",
+   "jp": "そうだ{br}あなたゲーム好き？{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051B01",
+   "jp": "ええ　まあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051B0C",
+   "jp": "おもしろいゲームがあるんだけど{br}やっていかない？{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051B27",
+   "jp": "はい　いいですよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051B32",
+   "jp": "（やった　ラッキー！！）{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051B41",
+   "jp": "あのね　戦車対戦っていうゲームなんだけど{br}とにかく戦車で撃ち合って{br}相手をやっつければ勝ちなの{eom}",
+   "en": "",
+   "list": false,
+   "max": 61,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051B7E",
+   "jp": "へえ　単純なゲームだなあ{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051B8F",
+   "jp": "でもね　いろんなパワーアップアイテムが{br}あって　それをとりながら戦うのよ{br}だから　けっこうむずかしいの{end}くわしい説明はゲームのタイトルの後に{br}出るから　それを読んでね{end}じゃあ　始めるわよ{br}あなたは左側{br}いいわね{eom}",
+   "en": "",
+   "list": false,
+   "max": 119,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051C06",
+   "jp": "強くなったわね{br}私が相手じゃ　つまんないでしょ{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051C24",
+   "jp": "いえ　そんなことないですよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051C34",
+   "jp": "そう？{br}君って　ほんとにやさしいのね{end}じゃあ　このソフトあげるわ{br}友達とでも　遊びなさい{eom}",
+   "en": "",
+   "list": false,
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051C68",
+   "jp": "い　いや　オレ{br}お姉さんと・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051C7C",
+   "jp": "フフフ　何言ってんの{br}私とやりたいときは　それを持って{br}ここに来ればいいでしょ{eom}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051CAB",
+   "jp": "あっ　そうか{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051CB4",
+   "jp": "今日の君の戦績は{c06}勝{c06}敗よ{br}私なんかに負けてるようじゃダメね{eom}",
+   "en": "",
+   "list": false,
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051CDE",
+   "jp": "くそう　この次は絶対勝ちますよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051CF4",
+   "jp": "ウフフ　楽しみにしてるわ{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051D04",
+   "jp": "今日の君の戦績は{c06}勝{c06}敗よ{br}この次は負けないから{eom}",
+   "en": "",
+   "list": false,
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051D28",
+   "jp": "オレだって　負けませんよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

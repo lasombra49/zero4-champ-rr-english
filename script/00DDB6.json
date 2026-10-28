@@ -1,0 +1,42 @@
+{
+ "table": "00DDB6",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "00DDBE",
+   "jp": "刃先一帯の白く見える部分が　ぐの目という{br}美しい波形をしておるのじゃ{c05}{end}",
+   "en": "",
+   "list": false,
+   "max": 49,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DDEF",
+   "jp": "つか全体が金色をしていて{br}美しい　しまもようになっておる{c05}{end}",
+   "en": "",
+   "list": false,
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DE13",
+   "jp": "つばは　小ぶりで肉厚{br}そしてなんと　純金でできておるのじゃ{c05}{end}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DE38",
+   "jp": "さやは黒光りしていて　その両端に{br}筒金と呼ばれる美しい金具がついておる{c05}{end}",
+   "en": "",
+   "list": false,
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "table": "029122",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "029158",
+   "jp": "　マッキー{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "02915E",
+   "jp": "　セオリー通りの{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "029168",
+   "jp": "　多彩な役作り{br}",
+   "en": "",
+   "list": true,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "029174",
+   "jp": "　みつ子{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "02917A",
+   "jp": "　ドラがよくのる{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "029183",
+   "jp": "　待ちが読めない{br}",
+   "en": "",
+   "list": true,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "02918E",
+   "jp": "　すがわら{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "029194",
+   "jp": "　時たま役満をあがる{br}",
+   "en": "",
+   "list": true,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0291A2",
+   "jp": "　ことがある{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0291A9",
+   "jp": "　かめ{br}",
+   "en": "",
+   "list": true,
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0291AD",
+   "jp": "　一色系の手が{br}",
+   "en": "",
+   "list": true,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0291B9",
+   "jp": "　多い{br}",
+   "en": "",
+   "list": true,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0291BE",
+   "jp": "　良一{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0291C4",
+   "jp": "　対子系の手が多い{br}",
+   "en": "",
+   "list": true,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0291D3",
+   "jp": "　待ちが読めない{br}",
+   "en": "",
+   "list": true,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0291DE",
+   "jp": "　いせき{br}",
+   "en": "",
+   "list": true,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0291E3",
+   "jp": "　タンヤオ系の手が{br}",
+   "en": "",
+   "list": true,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0291EF",
+   "jp": "　多い{br}",
+   "en": "",
+   "list": true,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0291F4",
+   "jp": "　ひとみ{br}",
+   "en": "",
+   "list": true,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0291F9",
+   "jp": "　とにかく速い{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "029202",
+   "jp": "　あがりは安手が多い{br}",
+   "en": "",
+   "list": true,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "029210",
+   "jp": "　ももこ{br}",
+   "en": "",
+   "list": true,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "029215",
+   "jp": "　麻雀の初心者{br}",
+   "en": "",
+   "list": true,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "029222",
+   "jp": "　ナキまくる{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "029229",
+   "jp": "千点３００{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "029231",
+   "jp": "千点５００{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "029239",
+   "jp": "千点１０００{br}３７そい０Ｌぷギ{c05}ヲ{br}Ｌぺギ{c05}ヲ力{end}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

@@ -1,0 +1,1095 @@
+{
+ "table": "010788",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "01088C",
+   "jp": "あっ　女の子が倒れてる{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01089D",
+   "jp": "大丈夫？{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0108A7",
+   "jp": "はい　ちょっと転んだだけですから{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0108BB",
+   "jp": "ひざから血が出てるよ{br}はい　ハンカチ{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0108D2",
+   "jp": "どうもすいません{br}いいんですか　こんなかわいいハンカチ{br}花柄・・・？{eom}",
+   "en": "",
+   "list": false,
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0108F9",
+   "jp": "あっそれね　えーっと　その　あっそうだ{br}アネキにプレゼントしようと思って{br}買ったやつなんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01092B",
+   "jp": "えっ　お姉さんに？{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010938",
+   "jp": "いいの　いいの　安物だから{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01094A",
+   "jp": "でも・・・{br}これ洗って返します{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01095E",
+   "jp": "いいよ気にしないで{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01096B",
+   "jp": "いえ　そうさせてください{br}そうしないと私の気がすみませんから{br}連絡先を教えていただけますか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 55,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0109A2",
+   "jp": "いいけど・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0109AC",
+   "jp": "どうもありがとうございました{br}ハンカチは必ずお返しします{eom}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0109CD",
+   "jp": "いやー　かわいい娘だったなあ・・・{br}でも１０００円のハンカチで　どうこう{br}なるってもんじゃないか・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 56,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010A05",
+   "jp": "はい　赤沢です{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010A11",
+   "jp": "あの　{c05}さんいらっしゃいますか{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010A23",
+   "jp": "オレだけど{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010A2B",
+   "jp": "あの私　元町でハンカチをお借りした{eom}",
+   "en": "",
+   "list": false,
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010A43",
+   "jp": "ああ　あのときの{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010A4E",
+   "jp": "水上なえ　といいます{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010A5D",
+   "jp": "なえちゃんか　いい名前だね{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010A6F",
+   "jp": "あのー　ハンカチお返ししたいんですが{br}今日　時間あります？{eom}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010A94",
+   "jp": "あるある　ヒマもてあましてたんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010AA7",
+   "jp": "じゃあ　１２時に港公園でいいですか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010AC0",
+   "jp": "うん　せっかくだから{br}昼メシいっしょに食わない？{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010ADD",
+   "jp": "いいですよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010AE5",
+   "jp": "じゃ決まりだ{br}１２時に港公園で{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010AFC",
+   "jp": "はい　それじゃ{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010B06",
+   "jp": "うひょ―――{br}やった―――！{end}こうしちゃいられない{br}今　１０時か{br}床屋行ってからでも間に合うな{eom}",
+   "en": "",
+   "list": false,
+   "max": 64,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010B46",
+   "jp": "いらっしゃいませ{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010B51",
+   "jp": "今日デートだから　カッコよくして{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010B66",
+   "jp": "じゃあ　こちらへどうぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010B74",
+   "jp": "あー　ねむて――{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010B81",
+   "jp": "ん　ここは？{br}やべー　寝ちまった{br}もう１２時だ{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010B9D",
+   "jp": "金ここに置いとくよ――{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010BAF",
+   "jp": "あっ　お客さーん{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010BBB",
+   "jp": "ゴメン　ゴメン{br}ちょっと車がこんでてさあ{br}１０分の遅刻だね{eom}",
+   "en": "",
+   "list": false,
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010BDF",
+   "jp": "あなた　だれですか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010BEC",
+   "jp": "えっ　何言ってんの{br}さては怒ってるんだ{br}１０分遅れたくらい許してよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010C16",
+   "jp": "私あなたみたいな人　知りませんから{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010C2D",
+   "jp": "オレだよ　{c05}だよ{br}ハンカチ返すって約束したじゃないか{eom}",
+   "en": "",
+   "list": false,
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010C4D",
+   "jp": "{c05}さんから頼まれたんですね{br}ひどい・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010C65",
+   "jp": "オレが　{c05}だよ{br}変なこと言うなよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010C7A",
+   "jp": "じゃ　ハンカチ返します{br}{c05}さんに渡しといてください{br}さよなら{eom}",
+   "en": "",
+   "list": false,
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010C9D",
+   "jp": "あっ・・・{br}なんなんだよ　いったい{br}１０分遅れただけじゃねえかよ！{end}くそ――　ムカつくぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010CD1",
+   "jp": "ただいまー{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010CD9",
+   "jp": "キャ―――！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010CE6",
+   "jp": "何がキャーだよ{br}いつも　下着姿でウロウロしてるくせに{eom}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010D07",
+   "jp": "どなたですかな{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010D11",
+   "jp": "何いってんだよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010D1C",
+   "jp": "そいつチカンよ！{br}私がおフロ入ってるとこ　のぞいたんだから{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010D3E",
+   "jp": "それは　本当か！{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010D4B",
+   "jp": "わっ！　バカ！{br}何言ってんだよ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010D60",
+   "jp": "貴様！　そこになおれっ！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010D72",
+   "jp": "オレだよ　オレ！{br}{c05}だよっ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010D83",
+   "jp": "ふざけるな！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010D8D",
+   "jp": "ヒエ―――――――ッ！！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010DA4",
+   "jp": "どうしたってんだよ{br}自分の子供がわかんねえなんて・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010DC6",
+   "jp": "おい　ちょっと金貸してくんねえか{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010DDB",
+   "jp": "なんだこの野郎　オレにたかってんのか{br}いい根性してるじゃねえか{br}今日のオレはきげんが悪いぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 55,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010E12",
+   "jp": "何言ってんだよ{br}貸してくれって言ってるだけだろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010E30",
+   "jp": "うりゃ――あああ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010E40",
+   "jp": "ひええええええ{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010E4A",
+   "jp": "まったく　ついてねえぜ{end}あー　ションベンしてえ{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010E65",
+   "jp": "あー　すっきりした{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010E71",
+   "jp": "ん！？{end}こ　この顔は！{br}だれだ！？{br}オレの顔じゃねえ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010E94",
+   "jp": "・・・・・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010EA1",
+   "jp": "いったいどうなってんだ？{br}オレが別人になってる・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010EC0",
+   "jp": "おい！{br}何やってんだ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010ECF",
+   "jp": "へ？{eom}",
+   "en": "",
+   "list": false,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010ED4",
+   "jp": "こんなところで何やってるのか聞いてるんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010EED",
+   "jp": "い　いや　その{br}オレが　オレじゃなくなってて・・・{br}あんた　だれ？{eom}",
+   "en": "",
+   "list": false,
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010F11",
+   "jp": "私がわからないのか{br}君の上官のメンフィスだよ{br}マーシー！　記憶がないのか！？{eom}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010F40",
+   "jp": "上官？　マーシー？{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010F4E",
+   "jp": "ああ　なんてことだ{br}いいか？　お前の名前はマーシー{br}我々と地球の調査に来た　マルク星人だ{eom}",
+   "en": "",
+   "list": false,
+   "max": 59,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010F89",
+   "jp": "？？？？{eom}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010F90",
+   "jp": "我々は自由に　その姿を変えられる{br}だから地球人に変装して{br}おのおの調査してたんじゃないか！{eom}",
+   "en": "",
+   "list": false,
+   "max": 61,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010FCD",
+   "jp": "オ　オレが宇宙人！？{br}このオレが・・・{br}そんなバカな！？{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "010FEF",
+   "jp": "なーんちゃって　ドッキリＴＶでーす{br}まんまと引っかかりましたね{br}マルク星人なんて　いるわけないでしょう{eom}",
+   "en": "",
+   "list": false,
+   "max": 57,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011028",
+   "jp": "まぎらわしいこと　すんじゃねえー！！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01103E",
+   "jp": "ゴメンなさ――い！{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01104C",
+   "jp": "ったくどうなってんだよ　いったい・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011062",
+   "jp": "アラ　光一じゃないの{br}こんなところで何してんの{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01107F",
+   "jp": "また来たか　今度は何だ？{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011092",
+   "jp": "（でも　美人だなあ・・・）{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0110A4",
+   "jp": "何ブツブツ言ってんの{br}ちょうど良かったわ　ヒマなんでしょ{br}買い物につき合ってもらうわよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0110D8",
+   "jp": "ちょ　ちょっと・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0110E5",
+   "jp": "さあ　買い物も終わったし{br}ご飯食べに行きましょう{eom}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011106",
+   "jp": "あ　あのオレ　ごちそうするよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011117",
+   "jp": "何言ってんのよ{br}光一が出したことなんか　ないくせに{eom}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011138",
+   "jp": "・・・・・・・・・・{br}（うーん　推理すると　この女の人は{br}オレのことを　だれかと間違えてるんだな）{end}（そのだれかの顔に今オレはなっている・・{br}それにしても　こんなキレイなひとに{br}いつもおごらせてるなんて　ひでえ奴だな）{eom}",
+   "en": "",
+   "list": false,
+   "max": 122,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0111B2",
+   "jp": "そろそろ帰りましょうか{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0111C1",
+   "jp": "えっ？　帰るってどこに？{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0111D1",
+   "jp": "私達の家に決まってるじゃない{br}どうしたの光ちゃん　今日変よ{eom}",
+   "en": "",
+   "list": false,
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0111F9",
+   "jp": "（ニャロウ！　こんなキレイな人と{br}いっしょに住んでいやがんのか{br}なんてうらやま・・　いやムカつく奴だ）{eom}",
+   "en": "",
+   "list": false,
+   "max": 57,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011232",
+   "jp": "行きましょう{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01123C",
+   "jp": "い　いや　ちょっと待った　オレ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011252",
+   "jp": "（表札には「片品」ってかいてあったけど{br}彼女の名前なのかなあ・・・）{eom}",
+   "en": "",
+   "list": false,
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01127F",
+   "jp": "ただいま――{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01128A",
+   "jp": "キャッ　光ちゃんが２人！{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01129B",
+   "jp": "てめー　人に化けて何やってんだ！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0112B2",
+   "jp": "いや　違う{br}オレ何が何だか　さっぱり・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0112CD",
+   "jp": "なんだお前　気づいてないのか{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0112E0",
+   "jp": "どういうこと？{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0112EA",
+   "jp": "さっき　床屋のとみえから電話があって{br}客をオレの顔にしたっていうんだよ{end}あいつ　特殊メイクにこっててさ{br}だれかにやりたくって{br}しょうがなかったらしいんだ{end}そしたら　つごうよくマヌケな客が{br}気持ちよさそうに寝てたから{br}つい　やっちまったんだと{end}オレの写真が手元にあったから{br}オレの顔にしたらしいんだ{end}もちろん　客が起きて気づいたら{br}タネあかしを　するつもりだったそうだけど{end}その客　起きたかと思ったら　カガミも見ずに{br}走ってどっか行っちまったんだと{br}まさかそいつが　うちに来てるとはねえ・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 279,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011401",
+   "jp": "そうだったのか・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01140E",
+   "jp": "あっ　なえちゃん{end}おいどうしてくれるんだ　てめーのせいで{br}なえちゃんにフラれちゃったぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01143D",
+   "jp": "知らねーよ　オレには関係ないだろ{br}やったのは　とみえだ{end}それにお前　今日オレのダチ殴っただろう{br}オレに金借りようとしたら{br}いきなり殴られたって言ってたぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 91,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011498",
+   "jp": "ああ　あれか{br}あれは　あいつが悪い{br}いきなり　金貸せなんて言うから{eom}",
+   "en": "",
+   "list": false,
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0114C0",
+   "jp": "まあ　お互い様ってとこだな{br}洗面所貸してやるからメイク落としたら{br}とっとと出てけ{eom}",
+   "en": "",
+   "list": false,
+   "max": 51,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0114F3",
+   "jp": "言われなくたって出ていかあ{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011505",
+   "jp": "フー　さっぱりした{br}やっと自分の顔にもどったぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011522",
+   "jp": "ねーちゃん　そいつにタオル貸してやれ{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011538",
+   "jp": "ねーちゃん！？{br}おい　この人お前のねーちゃんなのか！{eom}",
+   "en": "",
+   "list": false,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011557",
+   "jp": "ああ　そうだ{br}ははあ　てめえ勘違いして{br}変なことしようと思ってたな{eom}",
+   "en": "",
+   "list": false,
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01157F",
+   "jp": "そんなこと思ってねえけど・・・{br}そうか　兄弟だったのか{br}うんうん　そうだろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0115AA",
+   "jp": "お前さあ　バカじゃないの？{br}兄弟かそうじゃないかぐらい{br}会話でわかんだろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0115D6",
+   "jp": "へえ　あなたってそんな顔だったの{br}ステキよ{br}名前は何ていうの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0115FC",
+   "jp": "{c05}です{eom}",
+   "en": "",
+   "list": false,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011602",
+   "jp": "そう　また遊びに来てね{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "011612",
+   "jp": "はい　また来ます{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

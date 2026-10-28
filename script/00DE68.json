@@ -1,0 +1,24 @@
+{
+ "table": "00DE68",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "00DE6C",
+   "jp": "買いに来た{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DE74",
+   "jp": "売りに来た{br}ポメヲケポｓヲコポ特サポズヲカポｑヲキポ特クエなャ{br}かほ型うふえよ　すと力{br}仕ミと年リ",
+   "en": "",
+   "list": true,
+   "max": 57,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

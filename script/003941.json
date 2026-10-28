@@ -1,0 +1,69 @@
+{
+ "table": "003941",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "00394F",
+   "jp": "Ａ{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003952",
+   "jp": "Ｂ{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003955",
+   "jp": "Ｃ{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003958",
+   "jp": "Ｄ{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00395B",
+   "jp": "Ｅ{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00395E",
+   "jp": "Ｆ{c05}{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003961",
+   "jp": "Ｘ{c05}{br}ｙＦおＧぬＧぇＧぴＧマＧェＧヅＧ６ＧＰＧｖＧ極かＨとＨめＨぅＨずＨケＨモＨギＨピＨＦＨＩＨＬＨＯＨＲＨＵＨＸＨａＨｈＨｏＨｖＨ、Ｈ！ＨーＨ×Ｈ「Ｈ＄Ｈ；Ｈ～Ｈ顔{c05}Ｉ　ＩうＩかＩけＩしＩそＩつＩなＩねＩひＩほＩむＩやＩらＩれＩをＩぃＩぉＩゅＩぎＩごＩずＩだＩ",
+   "en": "",
+   "list": true,
+   "max": 133,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

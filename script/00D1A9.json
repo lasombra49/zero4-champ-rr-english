@@ -1,0 +1,825 @@
+{
+ "table": "00D1A9",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "00D277",
+   "jp": "また　来とくれ{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D282",
+   "jp": "何を売りたいのじゃ？{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D291",
+   "jp": "何を買う？{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D29B",
+   "jp": "それなら　{c06}円でひきとるぞ{br}それでいいのか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D2B5",
+   "jp": "買うのか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D2BE",
+   "jp": "そうか残念じゃの{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D2CB",
+   "jp": "毎度ありい{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D2D5",
+   "jp": "おぬし　金がたりないぞい{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D2E5",
+   "jp": "他に何か売ってくれるか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D2F7",
+   "jp": "ほかに買うものはあるのか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D308",
+   "jp": "どうする？{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D310",
+   "jp": "あっ　売る物がないや{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D31F",
+   "jp": "もう　持てんようじゃが{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D32E",
+   "jp": "おばばの店に行くか{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D33C",
+   "jp": "やっぱ　やめとこ{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D347",
+   "jp": "ヘイ　彼女！{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D352",
+   "jp": "わしに　何か用かの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D361",
+   "jp": "ゲッ　ババアだ{br}やなもんに声かけちゃったなあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D37E",
+   "jp": "こりゃまた　かわいい男の子じゃのう{br}わしとお茶がのみたいのか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D3A3",
+   "jp": "んなわきゃ　ねーだろ{br}まちがえたんだよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D3B9",
+   "jp": "そうかそうか　ひとめぼれか{br}男に声をかけられたのは７０年ぶりじゃ{br}うれしいのお{eom}",
+   "en": "",
+   "list": false,
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D3E6",
+   "jp": "ババア　年いくつだよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D3F4",
+   "jp": "さてと　どこに行こうかの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D405",
+   "jp": "どこにも行かねえよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D412",
+   "jp": "茶店でしぶーいお茶でものむか{br}それとも　デスコでヒーバーするか・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D43A",
+   "jp": "行かねえって言ってんだろ！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D44D",
+   "jp": "そうじゃ　ウチに来るか？{br}今日はだれもおらんのじゃ{end}でも　ヘンなことしちゃ　イヤよ　ウフ{eom}",
+   "en": "",
+   "list": false,
+   "max": 51,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D480",
+   "jp": "ゲエエエ―――――――ッ！！！{br}するわきゃ　ねーだろっ！！！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 41,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D4A9",
+   "jp": "よし　じゃあ行くかの{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D4B7",
+   "jp": "あっ　ババア！　やめろ！！　さわるな！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D4CE",
+   "jp": "そんなに　よろこばんでいいぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D4DF",
+   "jp": "ババア！　てめえ　耳とおいだろ{br}ちったあ　人の言うこときけ！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D504",
+   "jp": "ほんに　かわいい子じゃ{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D513",
+   "jp": "うわああああぁぁぁぁ{br}はなせえええええぇぇぇぇぇ{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D52E",
+   "jp": "てめえ　妖怪人食いだな！{br}たいじしてくれるっ！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D54D",
+   "jp": "あれ　ここは？{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D557",
+   "jp": "わしの店じゃ{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D561",
+   "jp": "なんか変な店だなあ{br}このババアには　ピッタリだけど・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D582",
+   "jp": "何か　買っていかんか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D592",
+   "jp": "あっ　ババア　てめえ！{br}最初っから　それが目的か{eom}",
+   "en": "",
+   "list": false,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D5B1",
+   "jp": "最近は客が減ってのお{br}客引きでもせんと　やっていけんでな{br}わしのお色気で　客を連れて来とるんじゃ{eom}",
+   "en": "",
+   "list": false,
+   "max": 62,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D5EF",
+   "jp": "お色気じゃなくて　もののけだろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D603",
+   "jp": "客引きでもなけりゃ{br}だれがお前なんかのナンパに引っかかるか{br}わしゃ理想が高いんじゃ{eom}",
+   "en": "",
+   "list": false,
+   "max": 51,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D636",
+   "jp": "ガ―――――――――――――――――ン！{end}ババアにまで　フラれた・・・{end}こんな　ババアにまで・・・・・・{end}ガックシ・・・・・・・・・{br}オレ・・・　もうだめだ・・・・・・・{br}きっと　一生彼女できないんだ・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 133,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D6BB",
+   "jp": "おい　何か買っていかんか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D6CD",
+   "jp": "こんなババアに・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D6DA",
+   "jp": "え―――い！{br}ババア　ババアって　うるさいの！{br}そんな性格じゃから　彼女ができんのじゃ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 54,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D710",
+   "jp": "う　うるせ――――っ！！{br}ババアにオレの気持ちがわかるかよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D736",
+   "jp": "もういい　オレはもう女はいらねえ・・・{br}金だ・・・{br}金に生きてやる！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D760",
+   "jp": "ケケケケケッ{br}世界一の金持ちになって{br}女たちを　見返してやる――――っ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 51,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D793",
+   "jp": "さわがしい男じゃの{br}はよ何か買って帰れ{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D7AD",
+   "jp": "よし　ババア　買ってやるよ{br}こうなったらヤケだ{br}バイトしまくって金持ちになってやる！{eom}",
+   "en": "",
+   "list": false,
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D7DD",
+   "jp": "この店には　何が売ってるの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D7F1",
+   "jp": "何でも　あるぞい{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D7FD",
+   "jp": "じゃあ　警備のときに使える{br}強力な武器なんてのは？{eom}",
+   "en": "",
+   "list": false,
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D820",
+   "jp": "今はないのう{br}もちろん　取りよせることは可能じゃが・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D842",
+   "jp": "取りよせるとしたら{br}何日ぐらいかかんの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D85C",
+   "jp": "まあ品物にもよるが{br}だいたい　ひと月もあれば・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D87B",
+   "jp": "え――！{br}そんなにかかんの{br}もっと早くなんない？{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D899",
+   "jp": "何か本物があって　そのニセモノを作るなら{br}すぐにできるが・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D8BF",
+   "jp": "本物ねえ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D8CB",
+   "jp": "あっ　そうだ！{br}おやじのコレクションがあるぞ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D8E5",
+   "jp": "日本刀もいっぱい持ってるからな{end}命よりも大事だとか言ってるけど{br}少し借りるだけならバレやしないだろう{br}たしか名刀「月光」ってのを持ってたよな{eom}",
+   "en": "",
+   "list": false,
+   "max": 89,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D93E",
+   "jp": "な　なんと　月光とな{br}月光と言えば　名刀中の名刀{br}あの正宗にもおとらぬと言われる刀じゃ{eom}",
+   "en": "",
+   "list": false,
+   "max": 60,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D97A",
+   "jp": "へえ{br}そんなにすごいの{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D988",
+   "jp": "すごいなんてもんじゃない{br}ぜひ持ってきてくれ{br}１度お目にかかりたいと思っておったんじゃ{end}持ってきてくれたら{br}ただで月光のレプリカを作ってやろう{eom}",
+   "en": "",
+   "list": false,
+   "max": 83,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D9DB",
+   "jp": "えっ　ただでいいの？{br}すぐに持ってくるよ{br}ちょっと待ってて{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00D9FD",
+   "jp": "変な店だな{end}すいませーん{end}だれもいないのか・・・{br}不用心な店だな{eom}",
+   "en": "",
+   "list": false,
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DA28",
+   "jp": "おお　よく来たな{br}今日は何の用じゃ{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DA41",
+   "jp": "しめしめ　だれもいないな・・・{end}たしか　屋根裏部屋だったよな{eom}",
+   "en": "",
+   "list": false,
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DA68",
+   "jp": "すげーいっぱいあんなあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DA79",
+   "jp": "おやじの奴　こんな物買わねーで{br}車でも買やあいいのにな・・・{end}名刀「月光」か・・・{br}どれも似たよーなもんだけどなあ{br}てきとうに　持っていくか{eom}",
+   "en": "",
+   "list": false,
+   "max": 85,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DACE",
+   "jp": "こいつにするか・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DADB",
+   "jp": "よし　きっとこれだな{br}さっそく　持っていこう{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DAF5",
+   "jp": "ばあさん{br}持ってきたぜ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DB05",
+   "jp": "どれどれ{eom}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DB0C",
+   "jp": "ばかもん！{br}「月光」がこんな　なまくらな訳がなかろう{end}本物の「月光」はな{br}{c05}{end}もう一度　さがして来い！{eom}",
+   "en": "",
+   "list": false,
+   "max": 66,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DB4E",
+   "jp": "なんだよ　えらそうに・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DB5E",
+   "jp": "しかし　日本刀ってのは　どいつもこいつも{br}似たような形してやがんなあ・・・{br}こんなのの　どこがいいんだろ{end}今度こそは　間違えないようにしないとな{br}どれを　持っていこう{eom}",
+   "en": "",
+   "list": false,
+   "max": 97,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DBBF",
+   "jp": "おお！{br}これぞまさしく「月光」！！{end}この輝きといい　つやといい　さすが名刀{br}すばらしいわい{eom}",
+   "en": "",
+   "list": false,
+   "max": 54,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DBF5",
+   "jp": "そんなもんかねえ・・・{br}それよりも　約束忘れてねえだろうな{br}そいつのレプリカただで作ってくれるんだろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 57,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DC2E",
+   "jp": "わかったわかった　あわてるでない{br}今作ってやるから　ちょっと待っておれ{eom}",
+   "en": "",
+   "list": false,
+   "max": 41,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DC57",
+   "jp": "ったく　おせえなあ・・・{br}何やってんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DC6E",
+   "jp": "ババア　出来たか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DC7C",
+   "jp": "ああ　われながらいい出来じゃ{br}ほれ　受け取れ{br}本物も返すぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DCA3",
+   "jp": "・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DCAC",
+   "jp": "おい　ババア！{br}これ　木でできてんじゃねーか{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DCC6",
+   "jp": "あたりまえじゃ{br}おまえのようなひよっ子に{br}本物の刀をやれるわけなかろう{eom}",
+   "en": "",
+   "list": false,
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DCF0",
+   "jp": "ひでー　これじゃイカサマだ！{br}オレは警備のときに使える{br}強力な武器っていったはずだぜ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 53,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DD25",
+   "jp": "わかっておる{br}この「月光」はな　竹光とはいえ{br}そのへんの　なまくら刀にひけをとらん{end}わしを信用して　そいつを使ってみろ{br}きっと　お前の助けになるはずじゃ{br}なんなら返してもらっても　いいんじゃぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 111,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00DD94",
+   "jp": "わかったよ{br}だまされたと思って　使ってやるよ{br}また来るぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

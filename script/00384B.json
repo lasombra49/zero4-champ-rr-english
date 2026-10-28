@@ -1,0 +1,60 @@
+{
+ "table": "00384B",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "003857",
+   "jp": "はい{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00385A",
+   "jp": "いいえ{br}",
+   "en": "",
+   "list": true,
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00385E",
+   "jp": "買う{br}",
+   "en": "",
+   "list": true,
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003862",
+   "jp": "買わない{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003868",
+   "jp": "入る{br}",
+   "en": "",
+   "list": true,
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00386C",
+   "jp": "入らない{br}ヂＥボＥ３Ｅ８ＥＤＥＪＥＰＥＶＥｇＥｕＥ．Ｅ－Ｅ）Ｅ{br}Ｆ{c06}ＦかＦしＦてＦふＦよＦっＦ",
+   "en": "",
+   "list": true,
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

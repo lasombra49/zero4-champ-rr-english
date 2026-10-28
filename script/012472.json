@@ -1,0 +1,924 @@
+{
+ "table": "012472",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "01254E",
+   "jp": "はい{eom}",
+   "en": "",
+   "list": false,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012553",
+   "jp": "私　ヒロコ{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01255C",
+   "jp": "ああ　ヒロコか{br}どうした？{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01256C",
+   "jp": "あのね　この間紹介したリツコがね{br}{c05}君に会いたいっていうの{eom}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012591",
+   "jp": "えっ　リツコちゃんが？{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01259F",
+   "jp": "そうなのよ　あの後あなたのことを{br}とんでもない男だって言ってたのに{br}いったい　どういう風の吹きまわしかしら{eom}",
+   "en": "",
+   "list": false,
+   "max": 61,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0125DC",
+   "jp": "やっとオレの良さに気づいたんじゃないかな{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0125F5",
+   "jp": "それは　ないだろうけど{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012603",
+   "jp": "どういう意味だよ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012611",
+   "jp": "そんなことより　今日ヒマでしょ{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012625",
+   "jp": "なんで　ヒマだって決めつけるんだよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01263A",
+   "jp": "だって　彼女もいない浪人生が{br}ヒマじゃないわけ　ないじゃない{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012660",
+   "jp": "・・・・・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01266D",
+   "jp": "ヒマな自分が情けない・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012680",
+   "jp": "じゃ　１２時に港公園ね{br}さよなら{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012697",
+   "jp": "オレも　なめられたもんだよなあ・・・{end}でも　リツコちゃん何の用だろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0126BE",
+   "jp": "もしかして・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0126C9",
+   "jp": "「私　一目見て　{c05}君のこと{br}　好きになっちゃった」{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0126EB",
+   "jp": "実はボクもなんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0126F7",
+   "jp": "「あんな心にもないこと言って{br}　ごめんなさいね」{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012714",
+   "jp": "いいんだよ　よくあることさ{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012724",
+   "jp": "「あなたって　やさしいのね{br}　もう私　がまんできない{br}　どうにでもしてっ！」{eom}",
+   "en": "",
+   "list": false,
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01274E",
+   "jp": "なんちって　なんちって！{br}うひ―――――っ{br}たまんねえ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012772",
+   "jp": "あっ　こんなことやってる場合じゃねえ{br}港公園に行かなきゃ{eom}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012797",
+   "jp": "リツコちゃん！{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0127A1",
+   "jp": "こんちは{eom}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0127A8",
+   "jp": "あれ　君は？{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0127B2",
+   "jp": "紹介するわ　私の友達でまゆみっていうの{br}アメリカに　いっしょに行ってた娘よ{end}今日は彼女が　ぜひあなたに会いたいって{br}言うから　しょうがなく来たの{eom}",
+   "en": "",
+   "list": false,
+   "max": 90,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01280C",
+   "jp": "またそんな　心にもないことを・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012821",
+   "jp": "まゆみちゃんっていうのかあ{br}この間　港タワーで会ったよね{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012843",
+   "jp": "あのときは　どうも{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01284F",
+   "jp": "あなた達　知り合いだったの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012863",
+   "jp": "知り合いってほどの　もんじゃないけど{br}２度ほど会ったことあるわ{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012889",
+   "jp": "あっそう　だったら私は必要ないわね{br}さよなら{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0128A5",
+   "jp": "あっ　リツコちゃん！{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0128B2",
+   "jp": "まあ　まゆみちゃんがいるからいいか{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0128C6",
+   "jp": "そんな　どっちつかずだから{br}彼女ができないのよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0128E2",
+   "jp": "ゲッ　こりゃまた手きびしい{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0128F3",
+   "jp": "君さ　サーキットでチャンプのこと{br}かばってたよね{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01290F",
+   "jp": "別に　かばってたわけじゃないわ{br}本当のことよ{end}現に　彼の速さは圧倒的だったでしょ{br}彼に勝てる人は　日本にはいないわ{br}世界中探しても　いないかも{eom}",
+   "en": "",
+   "list": false,
+   "max": 93,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01296C",
+   "jp": "ここに　いるだろ{br}もうすぐオレが　チャンプをやぶって{br}Ｎｏ．１になるぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012992",
+   "jp": "まずムリね{br}レベルが違いすぎるわ{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0129A6",
+   "jp": "そんなことねえよ{br}オレとチャンプの差は１秒くらいのもんだぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0129C8",
+   "jp": "あなた　本当にゼロヨンやってるの？{br}１秒の差が　どれほどのものか{br}ぜんぜんわかってないじゃない{end}いいこと？{br}この場合の１秒の差っていうのはね{end}あなたが　４００ｍを走りきる頃には{br}チャンプは　５００ｍ地点を走ってるって{br}ことなのよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 132,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012A4C",
+   "jp": "そ　そんな{br}１００ｍも　差が出るってのか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012A66",
+   "jp": "そうよ{br}あなたに　１００ｍも先にいる{br}チャンプを　追い抜くことができるかしら{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012A92",
+   "jp": "・・・・・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012A9F",
+   "jp": "そこでね{br}相談があるの{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012AAF",
+   "jp": "何だよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012AB6",
+   "jp": "私を　チューナーとして使ってくれない？{eom}",
+   "en": "",
+   "list": false,
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012ACE",
+   "jp": "えっ！　君を{br}そんなの無理だよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012AE3",
+   "jp": "どうして{eom}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012AEA",
+   "jp": "君　いくつだよ{br}チューンっていうのはね{br}長年のカンが必要なんだよ{end}君のような若い娘に{br}できるような仕事じゃない{eom}",
+   "en": "",
+   "list": false,
+   "max": 69,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012B2F",
+   "jp": "やってみなくちゃ　わからないでしょ{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012B43",
+   "jp": "わかるよ　君には無理だ{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012B54",
+   "jp": "じゃ　賭ける？{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012B5F",
+   "jp": "賭けるって？{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012B69",
+   "jp": "あなた　今日車で来てるんでしょ{br}その車を　今私に１時間だけいじらせて{end}それでパワーが上がったら　私の勝ち{br}上がらなかったら　あなたの勝ち{br}これでどう？{eom}",
+   "en": "",
+   "list": false,
+   "max": 93,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012BC6",
+   "jp": "いいけど　何を賭ける？{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012BD6",
+   "jp": "私が勝ったら　あなたがチャンプと戦う車を{br}私にチューンさせる{br}あなたが勝ったら・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 51,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012C09",
+   "jp": "勝ったら？{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012C12",
+   "jp": "あなたの言うことを　何でもきくわ{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012C27",
+   "jp": "何でも？{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012C2F",
+   "jp": "ええ{eom}",
+   "en": "",
+   "list": false,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012C34",
+   "jp": "（何でもっていったら{br}あんなことも　こんなことも・・・{br}グヘヘ）{eom}",
+   "en": "",
+   "list": false,
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012C58",
+   "jp": "何やってるの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012C63",
+   "jp": "い　いや　何でもない{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012C71",
+   "jp": "どう？　賭ける？{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012C7D",
+   "jp": "（そうか　わかったぞ{br}この娘　ただ単にオレの彼女に{br}なりたいんだ）{end}（だから　できもしないチューンを{br}やるなんていって・・・）{end}（そうならそうって　言えばいいのに{br}まあ　それが女心ってやつか・・・）{eom}",
+   "en": "",
+   "list": false,
+   "max": 111,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012CEC",
+   "jp": "どうなの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012CF4",
+   "jp": "よし　わかった{br}君がそこまで言うのなら　試してみよう{end}オレは１時間その辺で時間をつぶしてるから{br}これ車のキーね{end}じゃあ　１時間後に・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 85,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012D49",
+   "jp": "そろそろ　１時間たつな・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012D5C",
+   "jp": "・・・・・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012D69",
+   "jp": "まさか　もう帰って来なかったりして・・・{end}そんなはずないよな{br}あんなかわいい娘が・・・{end}でも　人は見かけによらないっていうし・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 74,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012DB3",
+   "jp": "いかんいかん{br}どうも人間不信におちいってる{br}こんなことだから　女の子にもてないんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012DE5",
+   "jp": "お待たせ{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012DED",
+   "jp": "まゆみちゃん！{br}帰って来てくれたんだね{br}オレ　信じてたよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012E0F",
+   "jp": "何言ってんのよ{br}とにかく見てみてよ{br}私のチューンした　あなたの車{end}緑色のグラフが私がチューンする前のパワー{br}赤いグラフが　チューンした後よ{br}くらべてみて{eom}",
+   "en": "",
+   "list": false,
+   "max": 91,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012E6A",
+   "jp": "すげえ　段違いにパワーアップしてる{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012E80",
+   "jp": "どう？　私のチューンは{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012E8F",
+   "jp": "すごいよ　これならチャンプに勝てるかも{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012EA6",
+   "jp": "フフ　やっとゼロヨンのドライバーらしい{br}顔になってきたわね{eom}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012EC7",
+   "jp": "お顛いだ　オレのチューナーになってくれ{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012EDE",
+   "jp": "いいわよ{br}最初から　そのつもりだったんだから{br}ただし　私のチューンは長持ちしないわよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012F10",
+   "jp": "えっ　どういうこと{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012F1C",
+   "jp": "私のチューンはね　車の持っている性能を{br}限界まで引き出すの{end}だから　３回も走ったらエンジンを{br}オーバーホールしないと　いけないわ{eom}",
+   "en": "",
+   "list": false,
+   "max": 79,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012F6B",
+   "jp": "ということは　普段はそのチューンじゃ{br}走れないってわけだ{br}それじゃ　どうすんだよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012F99",
+   "jp": "あなたの出場するレースに私もついていくわ{br}そしてサーキットピットでチューンするの{br}それだったら　問題ないでしょ{eom}",
+   "en": "",
+   "list": false,
+   "max": 63,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012FD8",
+   "jp": "うーん　まあね{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "012FE2",
+   "jp": "これで決まりね{br}私の電話番号　教えとくわ{br}レースの前に連絡して{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01300E",
+   "jp": "うん　わかった{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013018",
+   "jp": "あっ　それから　これあげるわ{br}トリートメント{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013031",
+   "jp": "トリートメントって{br}髪に栄養の？{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013047",
+   "jp": "くだらないギャグはやめて{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013056",
+   "jp": "いや　別にギャグって訳じゃあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01306C",
+   "jp": "えっ？{br}あなた　トリートメント知らないの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013085",
+   "jp": "ま　まあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01308F",
+   "jp": "あきれた{br}トリートメントっていうのはねえ{br}タイヤのグリップ力をあげるのよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0130B7",
+   "jp": "じゃあ　ＶＨＴみたいなもんか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0130C9",
+   "jp": "効果は同じだけど耐久性がぜんぜん上なの{br}アメリカじゃ　これがないと{br}ゼロヨンができないって言われてるくらいよ{end}もちろん　チャンプも使ってるわ{br}だから私もアメリカに行ったとき{br}手に入れておいたの{eom}",
+   "en": "",
+   "list": false,
+   "max": 113,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01313A",
+   "jp": "そうか{br}トリートメントか・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01314C",
+   "jp": "じゃあね　私は帰るわ・・・{br}さよなら{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

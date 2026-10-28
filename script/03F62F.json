@@ -1,0 +1,834 @@
+{
+ "table": "03F62F",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "03F6E7",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F6E9",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F6EB",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F6ED",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F6EF",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F6F1",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F6F3",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F6F5",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F6F7",
+   "jp": "シンナースプレー{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F700",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F702",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F704",
+   "jp": "ラブ・ガン{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F70A",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F70C",
+   "jp": "スタンガン{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F712",
+   "jp": "ネットマシンガン{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F71B",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F71D",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F71F",
+   "jp": "ドーピング{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F725",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F727",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F729",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F72B",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F72D",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F72F",
+   "jp": "金縛りの牙{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F738",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F73A",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F73C",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F73E",
+   "jp": "魔性の香{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F746",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F748",
+   "jp": "狂気の香{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F750",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F752",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F754",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F756",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F758",
+   "jp": "ポルターガイスト{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F761",
+   "jp": "ナイトフォース{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F769",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F76B",
+   "jp": "腐った肉臭{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F774",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F776",
+   "jp": "吹き矢{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F77C",
+   "jp": "魔物の槍{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F784",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F786",
+   "jp": "締め付け包帯{br}",
+   "en": "",
+   "list": true,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F791",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F793",
+   "jp": "見えない悪魔{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F79D",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F79F",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7A1",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7A3",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7A5",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7A7",
+   "jp": "眠りのカマ{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7AE",
+   "jp": "怪力必勝{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7B7",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7B9",
+   "jp": "天下武者{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7C2",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7C4",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7C6",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7C8",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7CA",
+   "jp": "アイスダスト{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7D1",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7D3",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7D5",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7D7",
+   "jp": "スモークブレス{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7DF",
+   "jp": "スリープガス{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7E6",
+   "jp": "目つぶしガス{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7EE",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7F0",
+   "jp": "夢魔の術{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F7F8",
+   "jp": "盲目の炎{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F800",
+   "jp": "氷魔のささやき{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F80A",
+   "jp": "サムソン{br}",
+   "en": "",
+   "list": true,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F80F",
+   "jp": "地獄のまどわし{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F819",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F81B",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F81D",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F81F",
+   "jp": "しびれ投げキッス{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F829",
+   "jp": "ハイな踊り{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F830",
+   "jp": "魔性のウインク{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F83A",
+   "jp": "女王様とおよび！{br}",
+   "en": "",
+   "list": true,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F846",
+   "jp": "みなぎるロウソク{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F84F",
+   "jp": "縛りロープ{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F856",
+   "jp": "縛りのサンバ{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F85E",
+   "jp": "踊り狂い{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F865",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F867",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F869",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F86B",
+   "jp": "眠りのダンス{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F873",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F875",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F877",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F879",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F87B",
+   "jp": "Ｘ{br}",
+   "en": "",
+   "list": true,
+   "max": 2,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "03F87D",
+   "jp": "Ｘ{br}＝％{br}＄え＄な＄み＄る＄ゅ＄ぞ＄ぺ＄シ＄ヒ＄レ＄ュ＄ヂ＄１＄Ｇ＄Ｎ＄ｇ＄ｗ＄）＄ち（よ（が（エ（ヘ（ワ（デ（６（Ｉ（ａ（ｘ（」（お）た）ら）だ）コ）ユ）ォ）ヂ）４）Ｑ）ｃ）！）；）　；と；ぞ；べ；エ；ユ；ォ；ブ；Ｈ；Ｖ；ｊ；・；坊す：",
+   "en": "",
+   "list": true,
+   "max": 120,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

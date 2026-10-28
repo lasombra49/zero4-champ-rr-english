@@ -1,0 +1,240 @@
+{
+ "table": "01BCB1",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "01BCE5",
+   "jp": "スターレット　ＧＴ{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BCEF",
+   "jp": "カローラ　レビン　ＧＴ－Ｚ{br}",
+   "en": "",
+   "list": true,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BCFD",
+   "jp": "セリカ　ＧＴ－ＦＯＵＲ{br}",
+   "en": "",
+   "list": true,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BD09",
+   "jp": "ＭＲ２　ＧＴ{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BD10",
+   "jp": "スープラ　ＲＺ{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BD18",
+   "jp": "パルサー　ＧＴＩ〈ーF〉〈R〉{br}",
+   "en": "",
+   "list": true,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BD25",
+   "jp": "シルビア　Ｋ’ｓ　タイプＳ{br}",
+   "en": "",
+   "list": true,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BD33",
+   "jp": "スカイラインＧＴＳ２５ｔタイプＭ{br}",
+   "en": "",
+   "list": true,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BD44",
+   "jp": "スカイラインＧＴ〈ーF〉〈R〉ＶスペックⅡ{br}",
+   "en": "",
+   "list": true,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BD58",
+   "jp": "フェアレディＺ　３００ＺＸ{br}",
+   "en": "",
+   "list": true,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BD66",
+   "jp": "ミラージュ　サイボーグ　Ｒ{br}",
+   "en": "",
+   "list": true,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BD74",
+   "jp": "ランサーＧＳＲエボリューションⅡ{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BD86",
+   "jp": "ＧＴＯ　ツインターボ{br}",
+   "en": "",
+   "list": true,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BD91",
+   "jp": "アンフィニＲＸ－７　Ｔｙｐｅ　Ｒ{br}",
+   "en": "",
+   "list": true,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BDA2",
+   "jp": "ユーノスロードスター{br}",
+   "en": "",
+   "list": true,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BDAD",
+   "jp": "シビック　ＳｉＲ{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BDB6",
+   "jp": "インテグラ　Ｓｉ　ＶＴＥＣ{br}",
+   "en": "",
+   "list": true,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BDC4",
+   "jp": "ＮＳＸ〈ーF〉〈R〉{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BDCC",
+   "jp": "白{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BDCF",
+   "jp": "黒{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BDD2",
+   "jp": "緑{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BDD5",
+   "jp": "赤{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BDD8",
+   "jp": "黄{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BDDB",
+   "jp": "グレー{br}",
+   "en": "",
+   "list": true,
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BDDF",
+   "jp": "青{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01BDE2",
+   "jp": "シルバー{br}筋句うＫこＫちＫふＫらＫぃＫゅＫごＫづＫぱＫウＫ",
+   "en": "",
+   "list": true,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

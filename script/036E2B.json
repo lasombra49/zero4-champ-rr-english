@@ -1,0 +1,303 @@
+{
+ "table": "036E2B",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "036E6D",
+   "jp": "プレイヤー人数{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036E77",
+   "jp": "１ＰＬＡＹＥＲ{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036E7F",
+   "jp": "２ＰＬＡＹＥＲＳ{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036E88",
+   "jp": "３ＰＬＡＹＥＲＳ{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036E91",
+   "jp": "４ＰＬＡＹＥＲＳ{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036E9A",
+   "jp": "ゲーム選択{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036EA2",
+   "jp": "ゼロヨン／ゼロセン{br}",
+   "en": "",
+   "list": true,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036EAC",
+   "jp": "最高速{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036EB3",
+   "jp": "メドレー{br}",
+   "en": "",
+   "list": true,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036EB8",
+   "jp": "時間指定{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036EC1",
+   "jp": "コース選択{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036EC9",
+   "jp": "ノーマルコース{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036ED1",
+   "jp": "ウェットコース{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036ED9",
+   "jp": "アイスコース{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036EE0",
+   "jp": "　４００ｍ{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036EE6",
+   "jp": "１０００ｍ{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036EEC",
+   "jp": "対戦回数{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036EF5",
+   "jp": "１回戦{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036EFB",
+   "jp": "３回戦{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036F01",
+   "jp": "５回戦{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036F07",
+   "jp": "ＲＡＮＫＩＮＧ{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036F0F",
+   "jp": "画面選択{br}",
+   "en": "",
+   "list": true,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036F18",
+   "jp": "上ふかん{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036F1E",
+   "jp": "後ふかん{br}",
+   "en": "",
+   "list": true,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036F24",
+   "jp": "ＶＳ・ＣＯＭ{br}",
+   "en": "",
+   "list": true,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036F2B",
+   "jp": "ＴＩＭＥ　ＡＴＴＡＣＫ{br}",
+   "en": "",
+   "list": true,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036F37",
+   "jp": "ゲーム・コース選択{br}",
+   "en": "",
+   "list": true,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036F43",
+   "jp": "ゼロヨンラップ{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036F4B",
+   "jp": "ゼロヨン最高速{br}",
+   "en": "",
+   "list": true,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036F56",
+   "jp": "ゼロセンラップ{br}",
+   "en": "",
+   "list": true,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036F5E",
+   "jp": "ゼロセン最高速{br}",
+   "en": "",
+   "list": true,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036F69",
+   "jp": "はい{br}",
+   "en": "",
+   "list": true,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "036F6C",
+   "jp": "いいえ{br}ポウヲっポ×ヲゃポ{c06}ヲゅポせヲろポ１ヲわポれヲをヂｓそヂｔそはｌ￥{c06}シやはｇル{br}はごロ{br}はＱル{br}はメー{c06}はボー{c06}はＱル{br}ポ度ｇｑ{br}ポ特タはたワ{br}はボー{c06}はＱル{br}３ｓそー×はゆワ{br}はイレ{br}シやはｇル{br}エＱル{br}ポサャⅡポあャ{c05}のポ体{c07}のポあャ　のポ{br}ャあのポ{br}ャいのポけャうのポ{br}ャえのポさャ９そヲさポ{br}ャＢそヲ{br}ポ{br}ャＡそヲ{br}ポ{br}ャＣそヲ{br}ポりャＧそャりのポ{br}ャＨそャるのポｓャＩそャれのポ{br}ャＤそャひのポ{br}ャＥそャふのポ{br}ャＦそャへのポ{br}ャろのヂ{c06}のヂえぐはＱル{br}ポ{br}はｔァ{br}ブ{br}デが診ｓねヴ％ポ{br}ャ{br}誰リャ竹エＱル{br}ポネヲノポ{br}ヲハポヴヲマポ～ヲミはイレ{br}ブ{br}ポ験{br}　ブ　ポ盆{br}　ブくポ球{br}　テシもシやはＦー{c06}パもたチ　ヲもｃ×エｇル{br}ピもＪ{br}　いたユ{br}　０Ｌｌー{c06}ヲ{br}Ｌｍー{c06}ヲ合ｎー{c06}ヲ海{end}ｘー{c06}ｙー{c06}{sp2}ポれト０れテピもＪ鉛い０Ｌ；ー{c06}ヲ{br}Ｌ：ー{c06}ヲ力{end}",
+   "en": "",
+   "list": false,
+   "max": 400,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

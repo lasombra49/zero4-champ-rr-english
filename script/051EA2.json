@@ -1,0 +1,60 @@
+{
+ "table": "051EA2",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "051EB0",
+   "jp": "ナンパでもしに行くか{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051EBE",
+   "jp": "かわいい娘いるといいなあ{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051ECE",
+   "jp": "やっぱ　やめとこ{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051ED9",
+   "jp": "どの娘に声かけよう{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051EE7",
+   "jp": "帰ろっかな{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "051EF0",
+   "jp": "あの娘にしようかな？{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

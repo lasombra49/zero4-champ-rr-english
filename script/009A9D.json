@@ -1,0 +1,177 @@
+{
+ "table": "009A9D",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "009AC3",
+   "jp": "あいうえお　わ　を　ん　ＡＢＣＤＥ{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009AD5",
+   "jp": "かきくけこ　がぎぐげご　ＦＧＨＩＪ{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009AE7",
+   "jp": "さしすせそ　ざじずぜぞ　ＫＬＭＮＯ{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009AF9",
+   "jp": "たちつてと　だぢづでど　ＰＱＲＳＴ{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009B0B",
+   "jp": "なにぬねの　ばびぶべぼ　ＵＶＷＸＹ{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009B1D",
+   "jp": "はひふへほ　ぱぴぷぺぽ　Ｚ　　　　{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009B2F",
+   "jp": "まみむめも　ぁぃぅぇぉ　０１２３４{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009B41",
+   "jp": "や　ゆ　よ　っ　ゃゅょ　５６７８９{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009B53",
+   "jp": "らりるれろ　{sp2}。ー．、　◀▶削　終{br}",
+   "en": "",
+   "list": true,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009B69",
+   "jp": "アイウエオ　ワ　ヲ　ン　ａｂｃｄｅ{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009B7B",
+   "jp": "カキクケコ　ガギグゲゴ　ｆｇｈｉｊ{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009B8D",
+   "jp": "サシスセソ　ザジズゼゾ　ｋｌｍｎｏ{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009B9F",
+   "jp": "タチツテト　ダヂヅデド　ｐｑｒｓｔ{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009BB1",
+   "jp": "ナニヌネノ　バビブベボ　ｕｖｗｘｙ{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009BC3",
+   "jp": "ハヒフヘホ　パピプペポ　ｚ　　　　{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009BD5",
+   "jp": "マミムメモ　ァィゥェォ　０１２３４{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009BE7",
+   "jp": "ヤ　ユ　ヨ　ッヴャュョ　５６７８９{br}",
+   "en": "",
+   "list": true,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009BF9",
+   "jp": "ラリルレロ　{sp2}。ー．、　◀▶削　終{br}",
+   "en": "",
+   "list": true,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "009C0F",
+   "jp": "　・・・・・・{br}さヅたヅなヅひヅみヅよヅわヅぇヅゅヅぎヅじヅだヅどヅべヅぺヅエヅケヅセヅテヅヌヅフヅメヅヨヅレヅンヅッヅガヅゴヅゾヅバヅパヅ０ヅ４ヅＡヅＧヅＪヅＯヅＴヅＷヅｃヅｇヅｍヅｒヅｖヅ{sp2}ヅ？ヅ＋ヅ「ヅ＄ヅ’ヅ",
+   "en": "",
+   "list": true,
+   "max": 108,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

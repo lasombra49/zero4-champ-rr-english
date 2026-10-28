@@ -1,0 +1,591 @@
+{
+ "table": "01331F",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "0133A9",
+   "jp": "はい{eom}",
+   "en": "",
+   "list": false,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0133AE",
+   "jp": "あの　元町のブティックのヒロコですけど{eom}",
+   "en": "",
+   "list": false,
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0133C6",
+   "jp": "ああ　ヒロコちゃんどうしたの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0133D8",
+   "jp": "今日ヒマ？{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0133E2",
+   "jp": "うん　ヒマだけど{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0133ED",
+   "jp": "リツコを紹介してあげようと思って{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013403",
+   "jp": "えっ　ほんと！？{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01340E",
+   "jp": "１２時に　港公園に来てくれる？{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013425",
+   "jp": "行く行く　絶対行くよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013437",
+   "jp": "じゃあね　さよなら{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013443",
+   "jp": "今度は　遅刻しないようにしよう{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013459",
+   "jp": "まだ来てないみたいだな{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013468",
+   "jp": "おまたせ　早く来てたのね{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013479",
+   "jp": "オレ　時間は守るんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013489",
+   "jp": "紹介するわ　私の友達のリツコ{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01349F",
+   "jp": "こんにちわ{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0134A7",
+   "jp": "{c05}です　よろしく{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0134B2",
+   "jp": "じゃあ　あとは２人で楽しくやって{br}私　約束があるから{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0134D4",
+   "jp": "えー　行っちゃうの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0134E2",
+   "jp": "年寄りは消えますよ　じゃあね{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0134F6",
+   "jp": "まいったなあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013502",
+   "jp": "まあいいじゃないの{br}ヒロコだって　恋人のいないオレたちに{br}気をつかってくれたんだよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013531",
+   "jp": "ちょっと　カン違いしないでほしいわね{br}私ここに来るまで男の人を紹介されるなんて{br}知らなかったんだから{eom}",
+   "en": "",
+   "list": false,
+   "max": 61,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01356E",
+   "jp": "えっ　そうなの？{br}も　もしかして　彼氏いるとか・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01358D",
+   "jp": "いないけど・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013598",
+   "jp": "そう　良かった{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0135A3",
+   "jp": "でもね{br}彼氏が欲しくてしょうがないわけじゃないの{br}自分の彼氏くらい　自分で見つけるわ{end}それにね　あなたみたいな人は大嫌いよ{br}見ず知らずの女の子を紹介してもらうなんて{br}女なら誰でもいいってことでしょ{end}あなたも男だったらね{br}自分の彼女くらい　自分で探しなさいよ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 163,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013646",
+   "jp": "（ま　まずい{br}　このままじゃ　情けない男ってことに{br}　なっちまう）{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01366C",
+   "jp": "リツコちゃんっていったっけ{br}君は少し　カン違いしてるようだね{eom}",
+   "en": "",
+   "list": false,
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013690",
+   "jp": "カン違い？{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013699",
+   "jp": "別にオレは　女の子なら誰でもいいなんて{br}思ってないぜ{end}紹介してくれるって言い出したのは{br}ヒロコの方だし{br}オレは　ただヒロコが好きだったんだ{end}でも　あいつには彼氏がいて{br}それを聞いて落ち込んでいたオレに{br}君を紹介してくれたってわけだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 139,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013724",
+   "jp": "そうだったの・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013730",
+   "jp": "だから　誰でもいいってわけじゃないし{br}君と　つき合うつもりも無かった・・・{end}それと・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013764",
+   "jp": "それと？{eom}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01376B",
+   "jp": "君は　自分の彼女くらい{br}自分で探せっていったよね{eom}",
+   "en": "",
+   "list": false,
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01378E",
+   "jp": "言ったわ{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013796",
+   "jp": "でも　それって{br}ちょっとおかしいんじゃないかな？{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0137B1",
+   "jp": "どういうこと？{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0137BB",
+   "jp": "だれかに紹介してもらうのは　いけなくて{br}自分でナンパすれば　いいってこと？{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0137E7",
+   "jp": "そうじゃなくて　見ず知らずの娘と{br}いきなり　つき合えるっていうのは{br}おかしいって　言ってるのよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 55,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01381E",
+   "jp": "それは違うよ{br}だれでも初めて会ったときは{br}お互いに何も知らないだろ{end}会う回数を重ねていったり{br}同じ時間を共有することによって{br}お互いを理解していくんじゃないかな{eom}",
+   "en": "",
+   "list": false,
+   "max": 102,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013884",
+   "jp": "それはそうだけど{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01388F",
+   "jp": "その最初の　きっかけがナンパだろうと{br}紹介だろうと　それはどうでも{br}いいことだと思うんだ{end}紹介してもらうのが悪いことなら{br}お見合して　結婚する人は{br}全部いけないことになる{eom}",
+   "en": "",
+   "list": false,
+   "max": 104,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0138F7",
+   "jp": "そうは　言ってないわ{br}でも・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01390B",
+   "jp": "まあ　とにかく{br}オレは君が思ってるような男じゃないよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01392B",
+   "jp": "そうみたいね{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013934",
+   "jp": "どうせだから{br}少し話しでもしないか？{end}まだヒロコが　その辺にいるかもしれないし{br}せっかく紹介してもらったんだから{br}うまくいってるように見せてやらないとね{eom}",
+   "en": "",
+   "list": false,
+   "max": 86,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "01398A",
+   "jp": "あなたって　やさしいのね{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013999",
+   "jp": "そんなことないよ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0139A7",
+   "jp": "（しめしめ　うまくいったぞ）{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0139B8",
+   "jp": "アメリカに行ってたんだって{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0139C9",
+   "jp": "うん{eom}",
+   "en": "",
+   "list": false,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0139CE",
+   "jp": "１人で？{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0139D6",
+   "jp": "ううん　友達といっしょ{br}私は英語の勉強に{br}友達は車のレースを見に{eom}",
+   "en": "",
+   "list": false,
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013A04",
+   "jp": "へえ　車のレース{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013A10",
+   "jp": "そうなの　ゼロヨンとかいうの{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013A21",
+   "jp": "えっ　ゼロヨン！？{br}オレ　ゼロヨンやってるんだよ{br}自慢じゃないけど日本ランキング２位なんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 53,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013A56",
+   "jp": "うそ――！！{br}そうだったの！{br}２位なんて　すごいじゃない{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013A78",
+   "jp": "まあね{br}なんだったら　サインしてあげてもいいよ{end}日本ランキング２位ともなると{br}追っかけの女の子なんかもいてね{br}その友達にも　自慢できるんじゃないかな{end}まあいずれ日本チャンプになるつもりだけど{br}そしたら　君には手の届かない存在になるよ{end}オレに　つき合ってほしいのなら{br}今がチャンスだぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 166,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013B1E",
+   "jp": "・・・・・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013B2B",
+   "jp": "あんたって　最低ね！{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013B3A",
+   "jp": "えっ？{eom}",
+   "en": "",
+   "list": false,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013B40",
+   "jp": "バ――カ！　死んじゃえ{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013B51",
+   "jp": "・・・・・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "013B5E",
+   "jp": "心が寒い・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

@@ -1,0 +1,429 @@
+{
+ "table": "04F448",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "04F4C2",
+   "jp": "警備のバイトにでも行くかな{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F4D5",
+   "jp": "ちわっ{eom}",
+   "en": "",
+   "list": false,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F4DB",
+   "jp": "よお　{c05}ちゃん{br}今日も頼むよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F4EF",
+   "jp": "やっぱ　やめとこ{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F4FA",
+   "jp": "ところで　{c05}ちゃん{br}九龍（クーロン）ビルって知ってるかい？{eom}",
+   "en": "",
+   "list": false,
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F51D",
+   "jp": "ならず者たちが大ぜいたむろしてるっていう{br}おっかないビルですか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F542",
+   "jp": "いや実は・・・{br}あそこのビルに警備に{br}行ってもらおうかと思うんだが・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F56E",
+   "jp": "え――！{br}いやですよ　あんなおそろしいとこ{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F588",
+   "jp": "なにも１人で行けって{br}言ってるわけじゃないんだ{br}たのもしい仲間がいるんだよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F5B5",
+   "jp": "仲間？{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F5BD",
+   "jp": "そうなんだ{br}すばらしい力を持った仲間がいるんだ{br}その中から２人を選んで連れていっていいよ{end}さあみんな　こっちへ来て{br}１人ずつ　自己紹介をしておくれ{eom}",
+   "en": "",
+   "list": false,
+   "max": 91,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F618",
+   "jp": "うちの名は　あかねどす{br}なんでも先祖が忍者らしいて{br}小さいときから　妙な術が使えるんどすわ{end}危ないから　よう使わんのですけど{br}悪い奴には　ついやってしもうて・・・{br}よろしゅう　お顛いします{eom}",
+   "en": "",
+   "list": false,
+   "max": 112,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F688",
+   "jp": "私　マリアンっていいます{br}看護婦の卵だから　ケガしたときには{br}まかせてください{end}よろしくお顛いします{eom}",
+   "en": "",
+   "list": false,
+   "max": 60,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F6C4",
+   "jp": "私　しょうこ{br}別に特技はないけど{br}このお仕事　お給料がいいからやってるの{end}趣味は海外旅行とスキューバダイビングよ{br}よろしくね{eom}",
+   "en": "",
+   "list": false,
+   "max": 80,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F714",
+   "jp": "せっしゃの名は　無道{br}僧侶ゆえ　妖術を使うことにたけておる{br}修行のため　この仕事をしておるのじゃ{end}まがったことが　大きらいでな{br}よろしくたのむぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 89,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F76D",
+   "jp": "みんなからは　銀玉おやじと言われてます{br}特技はパチンコ{br}よろしくたのむわ{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F799",
+   "jp": "どうだい　みんな頼もしいだろ{br}彼らと３人でパーティーが組めるんだよ{br}鬼に金棒じゃないか{eom}",
+   "en": "",
+   "list": false,
+   "max": 53,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F7CE",
+   "jp": "そうかなあ・・・{br}まあ　頼もしいのもいたけど・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F7EB",
+   "jp": "とうぜん九龍ビルは　バイト代も高くて{br}今までとは　大ちがいだよ{end}やってくれるよな！{eom}",
+   "en": "",
+   "list": false,
+   "max": 51,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F81E",
+   "jp": "もちろん　九龍ビルに行ってくれるんだろ{br}みんな　待ってたよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F842",
+   "jp": "そうか{br}まあ仕方ないな{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F852",
+   "jp": "そうか　やってくれるか{br}じゃあ　彼らの中から{br}いっしょに行く仲間を２人選んでくれ{end}今のうちに装備もしといた方がいいぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 73,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F89B",
+   "jp": "じゃあ　港ビルに行ってくれ{br}上の階ほど危険だから注意してな{end}全部を見回った階が多いほど{br}バイト代も高くなるぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 74,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F8E5",
+   "jp": "じゃあ　さっそく九龍ビルに行ってくれ{br}上の階ほど危険だから　気をつけてな{br}くれぐれも　無理はするなよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 63,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F924",
+   "jp": "あたたたた・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F92F",
+   "jp": "おお　気がついたか{br}表に倒れてたときは　ビックリしたよ{br}たいしたことは　ないみたいだな{end}あっ　それからバイト代なんだけど{br}医者呼んで診察料払ったから{br}今日の分は半分にしといたよ{end}はい　{c06}円だ{eom}",
+   "en": "",
+   "list": false,
+   "max": 117,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F9A4",
+   "jp": "あーあ{br}バイト代　へっちゃったなあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F9BC",
+   "jp": "いててててて・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04F9C8",
+   "jp": "おお　気がついたか{br}ほかのメンバーは　大丈夫だよ{br}みんな　心配してたぞ{end}あっ　それからバイト代なんだけど{br}医者呼んで診察料払ったから{br}その分は　引いといたよ{end}はい　{c06}円だ{eom}",
+   "en": "",
+   "list": false,
+   "max": 107,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FA33",
+   "jp": "まあ　しょうがないな{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FA40",
+   "jp": "あっ　こりゃ大変だ！{br}おおい　誰か医者呼んでくれ！{end}どういうことだよ　{c05}ちゃん{br}ダメじゃないか　あんなに無理させちゃあ{br}ほかのメンバーの体も　気づかってやれよ{end}今日はバイト代　へらしとくよ{br}医者代もかかるし・・・{br}{c06}円だ{eom}",
+   "en": "",
+   "list": false,
+   "max": 132,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FAC4",
+   "jp": "以後　気をつけます{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FAD3",
+   "jp": "やあ　お疲れさま{br}はいよ　今日のバイト代{br}{c06}円だよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FAF4",
+   "jp": "サンキュー{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FAFC",
+   "jp": "何だこりゃ{br}ちょっと行ってみるか{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FB11",
+   "jp": "魔のダンジョンに行くか{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FB21",
+   "jp": "やっぱ　やめとこ{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FB2C",
+   "jp": "うわー{br}なんだここは{br}おっかねえ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FB42",
+   "jp": "もしかしてここは・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FB50",
+   "jp": "中に入ろっかな・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FB5F",
+   "jp": "でも　１人はこえーなあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FB71",
+   "jp": "そうだ！{br}こんなときこそ　あいつらを携帯電話で{br}呼べばいいんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FB98",
+   "jp": "まてよ　その前にセーブしといた方がいいな{br}どうしよう・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FBBA",
+   "jp": "セーブはいいかな{br}入るぞ{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FBCA",
+   "jp": "やっぱり　おっかねえな{br}入るのよそう{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FBE0",
+   "jp": "えーっと{br}携帯電話を使ってっと・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "04FBFA",
+   "jp": "{c05}は携帯電話を使って{br}仲間をよんだ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

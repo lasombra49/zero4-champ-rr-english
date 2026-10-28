@@ -1,0 +1,24 @@
+{
+ "table": "053AAC",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "053AB2",
+   "jp": "車を見てこようかな{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "053AC0",
+   "jp": "やっぱ　やめとこ{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

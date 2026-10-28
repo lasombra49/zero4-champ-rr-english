@@ -1,0 +1,591 @@
+{
+ "table": "003964",
+ "kind": "direct",
+ "segments": [
+  {
+   "id": "0039E6",
+   "jp": "レース中　ＬＲボタンを同時に押すと{br}ジェットエンジンで走り出す{end}",
+   "en": "",
+   "list": false,
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003A0D",
+   "jp": "タイヤのグリップが良くなります{end}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003A1F",
+   "jp": "警備のとき　敵の出現率が低くなります{end}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003A3A",
+   "jp": "警備のとき　敵の出現率が高くなります{end}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003A55",
+   "jp": "銀玉おやじがフィーバー攻撃をする確率が{br}アップします{end}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003A77",
+   "jp": "レース中の音楽が変わります{end}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003A8A",
+   "jp": "レース中の音楽が変わります{end}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003A9D",
+   "jp": "レース中の音楽が変わります{end}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003AB0",
+   "jp": "レース中の音楽が変わります{end}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003AC3",
+   "jp": "駐車場で車を動かす速度が{br}少し速くなります{end}",
+   "en": "",
+   "list": false,
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003AE3",
+   "jp": "駐車場で車を動かす速度が{br}かなり速くなります{end}",
+   "en": "",
+   "list": false,
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003B03",
+   "jp": "ただのハンカチです{end}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003B0E",
+   "jp": "銀でできたバングルです{end}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003B1C",
+   "jp": "１８金のネックレスです{end}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003B2A",
+   "jp": "ダイヤのついた指輪です{end}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003B39",
+   "jp": "ドラがのりやすくなります{end}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003B47",
+   "jp": "配牌で一色系の手が来やすくなります{end}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003B61",
+   "jp": "配牌で刻子系の手が来やすくなります{end}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003B7B",
+   "jp": "配牌でタンヤオ牌が来やすくなります{end}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003B92",
+   "jp": "仲間を呼び出すことができます{end}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BA6",
+   "jp": "戦車対戦のゲームソフトです{end}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BB9",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BBC",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BBF",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BC2",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BC5",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BC8",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BCB",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BCE",
+   "jp": "ヒミツです{end}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BD5",
+   "jp": "ヒミツです{end}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BDC",
+   "jp": "ヒミツです{end}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BE3",
+   "jp": "ヒミツです{end}",
+   "en": "",
+   "list": false,
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BEA",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BED",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BF0",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BF3",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BF6",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BF9",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BFC",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003BFF",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C02",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C05",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C08",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C0B",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C0E",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C11",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C14",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C17",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C1A",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C1D",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C20",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C23",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C26",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C29",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C2C",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C2F",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C32",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C35",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C38",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C3B",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C3E",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C41",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C44",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C47",
+   "jp": "　{end}",
+   "en": "",
+   "list": false,
+   "max": 3,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "003C4A",
+   "jp": "　{end}をＪクＪォＪＣＪｖＪけＫがＫヌＫヂＫＵＫ×ＫのＬどＬユＬポＬｆＬ{br}ＭよＭイＭゥＭＢＭｕＭけＮっＮテＮゾＮＶＮ：ＮめＯアＯャＯＩＯ、ＯたＰじＰフＰドＰＷＰ＝ＰぬＱぞＱヒＱボＱｈＱ走やＲぺＲレＲ３ＲｋＲｎＲｑＲｔＲｗＲｚＲつＳぞＳメＳポＳｏＳかＴゃＴテＴゼＴＵＴ」ＴへＵぽＵウＵカＵャＵＩＵ．ＵてＶびＶルＶ７ＶｕＶしＷじＷミＷ０ＷｐＷしＸげＸノＸドＸａＸ；ＸもＹクＹガＹゲＹジＹゾＹＹＹ好ろＺタＺヂＺＺＺ；Ｚわａぁａぇａどａコａミａッａバａａａ（ａ：ａ{br}ｂ振ゆｂ武器　攻撃力＋５　　　特殊効果ナシ{br}装備可能キャラ　主{end}",
+   "en": "",
+   "list": false,
+   "max": 278,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

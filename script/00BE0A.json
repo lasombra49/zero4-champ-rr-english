@@ -1,0 +1,411 @@
+{
+ "table": "00BE0A",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "00BE70",
+   "jp": "カタログ見てるだけじゃ　つまんねえな{br}カーショップに行ってみるか{eom}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00BE95",
+   "jp": "やっぱ　やめとこ{eom}",
+   "en": "",
+   "list": false,
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00BEA0",
+   "jp": "うちの近所にあるショップでいいな{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00BEB5",
+   "jp": "いらっしゃいませ{br}お客さん　初めてですね{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00BECE",
+   "jp": "まあね{br}ちょっと車を見せてほしいんだけど{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00BEE7",
+   "jp": "お客さん{br}今は何に乗ってらっしゃるんですか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00BF04",
+   "jp": "いや　今は車持ってないんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00BF17",
+   "jp": "そうですか{br}じゃあ　駐車場なんかありますか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00BF33",
+   "jp": "駐車場なんか無くても　車は買えるんだろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00BF4F",
+   "jp": "いや　それがですね{br}今は駐車場がないと　車は買えないことに{br}なってるんですよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00BF7E",
+   "jp": "えっ　そうなの？{br}駐車場が無いとダメ？{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00BF98",
+   "jp": "そうなんですよ　ですから　先に駐車場を{br}探していただかないと{br}車はお売りできないんですよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 54,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00BFCE",
+   "jp": "そうか・・・{br}駐車場か・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00BFE2",
+   "jp": "どこかに心あたりはありませんか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00BFF6",
+   "jp": "うーん{br}あるにはあるんだけど・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C00A",
+   "jp": "でしたら　駐車場の契約を済ませてから{br}また　おいでください{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C030",
+   "jp": "でもなあ・・・・{br}あそこのおやじ　変わりもんだからなあ・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C051",
+   "jp": "ここのおやじ　苦手なんだよなあ{br}ガキの頃　よくおこられたし・・・{end}ごめんください{eom}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C080",
+   "jp": "あっ　このクソガキ！{br}また　なんか悪さしよったか！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C09E",
+   "jp": "ちょ　ちょっと待った{br}まだ　なんにもしてねえよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C0B9",
+   "jp": "じゃあ　何の用じゃ{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C0C7",
+   "jp": "おっさんのとこのさあ{br}駐車場　貸してくんねえかなあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C0EA",
+   "jp": "なんじゃと　駐車場じゃと？{br}おまえが使うのか{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C107",
+   "jp": "ああ　車買いたいもんで・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C11A",
+   "jp": "（あれ？　何か変だなあ？？）{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C12D",
+   "jp": "ついこの間まで鼻たらして{br}悪さばかりしてたクソガキが{br}もう免許取れるとしになったか{end}うちのガラス割ったり{br}盆栽こわしたりしてた　ガキがのう・・・{end}カキ盗んだり　タマのひげ切ったり{br}バクチク打ち込んだり・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 121,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C1A6",
+   "jp": "わかった　わかった{br}昔の事はあやまるから{br}だから駐車場　貸してくれよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C1D1",
+   "jp": "まったく　お前は昔っから{br}くどくどくどくどくどくどくどくどくどくど{br}くどくどくどくどくどくどくどくどくどくど{eom}",
+   "en": "",
+   "list": false,
+   "max": 59,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C20C",
+   "jp": "（まったく　しつけーなあ・・・・{br}　でも何か変なんだよな　このおやじ{br}　しばらく会ってなかったけど・・・）{eom}",
+   "en": "",
+   "list": false,
+   "max": 59,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C247",
+   "jp": "人の話を聞いとるのか！{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C258",
+   "jp": "こ　こらっ！{br}なにをするんじゃ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C26B",
+   "jp": "あっ・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C275",
+   "jp": "ぎゃ――――――――っはっはっは{br}カツラだあ{br}うひょ――　おっさんカツラだったのかー！{end}おかしいと思ったんだよなあ{br}ガキの頃とちっとも変わんねえんだもん{br}まさか　カツラとはねえ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 108,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C2E1",
+   "jp": "か　かえせ！{br}かえさんと　ひどいぞ{br}もう　駐車場は貸してやらん！{eom}",
+   "en": "",
+   "list": false,
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C308",
+   "jp": "ふーん　そんなこと言っていいんだ{br}おっさんがカツラだって知ったら{br}みんな　よろこぶぞー{end}ガキの頃　ずいぶん　怒られたもんなあ{br}オレの友達でも根にもってる奴多いし・・・{br}みんな　大よろこびだな{end}明日になったら　町中この話で{br}もちきりだな{br}よっ！　この人気者！{eom}",
+   "en": "",
+   "list": false,
+   "max": 151,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C39F",
+   "jp": "わ　わかった{br}駐車場　貸してやるから{br}このことは誰にも言わんでくれ　なっ{eom}",
+   "en": "",
+   "list": false,
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C3CC",
+   "jp": "ただで貸してくれる？{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C3DA",
+   "jp": "このガキャ！{br}下手に出りゃ　調子にのりよって・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C3FB",
+   "jp": "あっそう　もう駐車場なんてどうでもいいや{br}こっちの方が　おもしれえもんな{br}誰に言いに行こうかなあ{eom}",
+   "en": "",
+   "list": false,
+   "max": 58,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C435",
+   "jp": "わ　わかった　わかった{br}ただでいいから　誰にも言わんでくれ{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C457",
+   "jp": "ほんとに　ただで貸してくれるんだな{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C46C",
+   "jp": "約束じゃ{br}ただし　お前の車だけじゃぞ{br}そのかわり　カツラの事は内緒じゃ{eom}",
+   "en": "",
+   "list": false,
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C499",
+   "jp": "よし　わかった{br}オレも男だ　カツラの事は誰にも言わねえ{br}安心していいぜ{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C4C5",
+   "jp": "絶対じゃぞ{br}ああ・・・　ワシャ　めまいがしてきた・・{br}もう寝よ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "00C4ED",
+   "jp": "やったぜ！{br}これで車が買えるぞ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

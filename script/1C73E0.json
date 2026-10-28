@@ -1,0 +1,861 @@
+{
+ "table": "1C73E0",
+ "kind": "scene",
+ "segments": [
+  {
+   "id": "1C74B6",
+   "jp": "これは　ちがう{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C74C0",
+   "jp": "ここは　ちがう{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C74CA",
+   "jp": "ナンパしに行こうかなあ{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C74D9",
+   "jp": "でも成功したためしがないからなあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C74F1",
+   "jp": "いったいどうやれば　うまくいくんだろう{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7507",
+   "jp": "うーん{br}なんか参考になるようなものは{br}ないかなあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7527",
+   "jp": "そうだ{br}本屋だ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7534",
+   "jp": "最近よく　デートマニュアルなんて{br}売ってるからな{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7552",
+   "jp": "きっと　うまくいくナンパのやり方{br}なんてのも売ってんだろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7573",
+   "jp": "えーっと　どこにあるかな？{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7583",
+   "jp": "あっ　これだ！{br}「ドクター今村のナンパ必勝法！」{eom}",
+   "en": "",
+   "list": false,
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C75A3",
+   "jp": "でも{br}これ買うの　はずかしいな{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C75B6",
+   "jp": "立ち読みしちまえ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C75C4",
+   "jp": "え―――っと{br}フム　フム{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C75D6",
+   "jp": "「ナンパはシチュエーションが大事{br}景色のいいところなら１００パーセントＯＫ{br}女の子もナンパされるのを待っている」{eom}",
+   "en": "",
+   "list": false,
+   "max": 66,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7618",
+   "jp": "「はんか街などは　さけた方が良い」{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C762F",
+   "jp": "ガ――――――ン！{br}そうか　そうだったのか{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C764D",
+   "jp": "オレ　今まで{br}女の子がたくさんいる場所が{br}いいんだと思ってた{eom}",
+   "en": "",
+   "list": false,
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7674",
+   "jp": "だからか・・・・{br}だから　今まで成功しなかったのか・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7696",
+   "jp": "そうとわかれば{br}さっそくナンパだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C76A9",
+   "jp": "いったん家へ帰って{br}身だしなみを　ととのえよう{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C76C6",
+   "jp": "さてと{br}この辺で　景色のいいところってどこだろう{br}地図で探してみるか・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C76F4",
+   "jp": "これだ！{br}港タワーだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7702",
+   "jp": "ここなら景色はいいし{br}シチュエーションとしてはカンペキだ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7724",
+   "jp": "さっそく　行くぜ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7731",
+   "jp": "へっへっへ{br}１００％ＯＫだもんな{br}女の子も待ってるんだもんな{eom}",
+   "en": "",
+   "list": false,
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7755",
+   "jp": "オレにナンパされたいのは　どの娘だ？{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C776B",
+   "jp": "くそー{br}あの本に　もうちょっと早く出会っていれば{eom}",
+   "en": "",
+   "list": false,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C778A",
+   "jp": "オレの彼女いない歴にも{br}ピリオドがうてたのになあ{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C77A8",
+   "jp": "まあいいや{br}これからオレのバラ色の人生が始まるんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C77C8",
+   "jp": "なんて声をかけようかな{br}やっぱり定番はコレだよな{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C77E6",
+   "jp": "そこの美しいおじょうさん{br}オレとお茶でも　いかがですか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7807",
+   "jp": "「えっ{br}私をさそってくれているの？」{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C781D",
+   "jp": "もちろんですよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7827",
+   "jp": "「あなたみたいなステキな方が・・・{br}私　夢を見ているのかしら」{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C784D",
+   "jp": "何を言ってるんです{br}あなたのような美しい方には{br}それ相応の男が必要です{eom}",
+   "en": "",
+   "list": false,
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C787C",
+   "jp": "オレ達まさに　お似合いのカップル{br}じゃないですか{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C789A",
+   "jp": "「そんな{br}私に　あなたみたいなステキな男性は{br}もったいないわ」{eom}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C78BF",
+   "jp": "ハッハッハ{br}まったく　けんきょなお方だ{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C78D6",
+   "jp": "そういうところも気に入りました{br}オレとぜひ　つき合ってください{eom}",
+   "en": "",
+   "list": false,
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C78FB",
+   "jp": "「まあ　何てことでしょう{br}今日は私にとって{br}今までで　もっともすばらしい日ですわ」{eom}",
+   "en": "",
+   "list": false,
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C792D",
+   "jp": "「あなたのようなステキな方に{br}見そめられるなんて」{eom}",
+   "en": "",
+   "list": false,
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C794B",
+   "jp": "「私　もう死んでもいい！」{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C795D",
+   "jp": "ハッハッハ{br}大げさだなあ{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C796D",
+   "jp": "「いいえ{br}大げさなもんですか{br}私　あなたに身も心もささげます」{eom}",
+   "en": "",
+   "list": false,
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7993",
+   "jp": "「もう好きにしてっ！！」{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C79A3",
+   "jp": "なんちって　なんちって{br}くそ―――　たまんねえ{br}コンニャロ　コンニャロ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C79CD",
+   "jp": "あなた{br}何やってんの？{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C79DC",
+   "jp": "ゲッ{eom}",
+   "en": "",
+   "list": false,
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C79E1",
+   "jp": "い　いや別に・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C79EE",
+   "jp": "（そ　そうだナンパしなきゃ）{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C79FF",
+   "jp": "え――っ　オホンッ{eom}",
+   "en": "",
+   "list": false,
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7A0D",
+   "jp": "そこの美しいおじょうさん{br}オレとお茶でも　いかがですか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7A2E",
+   "jp": "イヤ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7A34",
+   "jp": "・・・・・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7A41",
+   "jp": "・・・・・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7A4E",
+   "jp": "ま　まあ　こんなこともあるよな{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7A60",
+   "jp": "ここは気をとり直して{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7A6F",
+   "jp": "かわいい娘いねえかなあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7A81",
+   "jp": "あれは好みじゃないし・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7A92",
+   "jp": "あれもタイプじゃない・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7AA2",
+   "jp": "あっ　あの娘かわいい！{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7AB1",
+   "jp": "あの　ちょっと{eom}",
+   "en": "",
+   "list": false,
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7ABB",
+   "jp": "はい？{eom}",
+   "en": "",
+   "list": false,
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7AC1",
+   "jp": "そこの美しいおじょうさん{br}オレとお茶でも　いかがですか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7AE2",
+   "jp": "ノオッ！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7AEA",
+   "jp": "・・・・・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7AF7",
+   "jp": "・・・・・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7B04",
+   "jp": "・・・・・・・・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7B11",
+   "jp": "なんだよ！{br}成功しねえじゃねえかよっ！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7B2A",
+   "jp": "くそう　あの本インチキじゃねーか！{br}何がドクター今村だ！{eom}",
+   "en": "",
+   "list": false,
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7B4D",
+   "jp": "おっ{br}それにしても　あの娘かわいいなあ{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7B64",
+   "jp": "なんだ　男連れか・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7B74",
+   "jp": "なに話してんだろ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7B83",
+   "jp": "どうしてゼロヨンに復帰しないの！{br}このままじゃ　負け犬よばわりされたままよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7BAF",
+   "jp": "別に　そう思いたい奴には{br}思わせとけばいいさ{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7BCC",
+   "jp": "・・・・ゼロヨン？{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7BD8",
+   "jp": "コーヒー　お待たせ{eom}",
+   "en": "",
+   "list": false,
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7BE5",
+   "jp": "あれ　あの人は！{eom}",
+   "en": "",
+   "list": false,
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7BF1",
+   "jp": "あら{br}この間　空港でぶつかった人ね{eom}",
+   "en": "",
+   "list": false,
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7C09",
+   "jp": "よく会うね{eom}",
+   "en": "",
+   "list": false,
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7C12",
+   "jp": "あなたも　ゼロヨンやってたんですか？{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7C27",
+   "jp": "何言ってるの{br}この人が本当のチャンプなのよ{eom}",
+   "en": "",
+   "list": false,
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7C44",
+   "jp": "えっ？{br}チャンプって　あのガラの悪い奴だろ{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7C5E",
+   "jp": "バカ言わないで{br}あいつはね　この人の・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7C78",
+   "jp": "まあ　そんなこと{br}どうでもいいじゃないか{eom}",
+   "en": "",
+   "list": false,
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7C8F",
+   "jp": "よくないわ{eom}",
+   "en": "",
+   "list": false,
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7C97",
+   "jp": "とにかく　今はその気にならないんだ{eom}",
+   "en": "",
+   "list": false,
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7CAD",
+   "jp": "あの　その{br}オレ　{c05}っていうんだけど{eom}",
+   "en": "",
+   "list": false,
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7CC2",
+   "jp": "よかったら　お茶でも・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7CD2",
+   "jp": "私　あきらめないわ{br}チャンプにゼロヨンをやらせてみせる{eom}",
+   "en": "",
+   "list": false,
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7CF1",
+   "jp": "ちったあ　人の話を聞け！！{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7D04",
+   "jp": "う――ん・・・・{br}ナンパのやり方なんて{br}人に聞くのは　はずかしいなあ{eom}",
+   "en": "",
+   "list": false,
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7D2E",
+   "jp": "どっかに売ってないかなあ・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "1C7D41",
+   "jp": "この街で　そんな参考書みたいなものを{br}売ってそうなところは・・・{eom}",
+   "en": "",
+   "list": false,
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}
