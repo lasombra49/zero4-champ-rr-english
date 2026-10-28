@@ -32,434 +32,434 @@
   {
    "id": "03F0EB",
    "jp": "炎の術{c05}{br}",
-   "en": "",
+   "en": "Fire Art{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F0F2",
    "jp": "破壊の術{c05}{br}",
-   "en": "",
+   "en": "Ruin Art{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F0FB",
    "jp": "風の術{c05}{br}",
-   "en": "",
+   "en": "Wind Art{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F102",
    "jp": "竜巻の術{c05}{br}",
-   "en": "",
+   "en": "Twister Art{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F10B",
    "jp": "氷の術{c05}{br}",
-   "en": "",
+   "en": "Ice Art{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F112",
    "jp": "氷牙の術{c05}{br}",
-   "en": "",
+   "en": "Ice Fang Art{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F11B",
    "jp": "雷の術{c05}{br}",
-   "en": "",
+   "en": "Thunder Art{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F122",
    "jp": "雷球の術{c05}{br}",
-   "en": "",
+   "en": "Ball Lightning{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F12B",
    "jp": "催眠術{c05}{br}",
-   "en": "",
+   "en": "Hypnosis{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F133",
    "jp": "混乱の術{c05}{br}",
-   "en": "",
+   "en": "Confusion Art{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F13C",
    "jp": "脱力の術{c05}{br}",
-   "en": "",
+   "en": "Weaken Art{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F145",
    "jp": "増強の術{c05}{br}",
-   "en": "",
+   "en": "Power-Up Art{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F14E",
    "jp": "防御の術{c05}{br}",
-   "en": "",
+   "en": "Guard Art{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F157",
    "jp": "幻惑の術{c05}{br}",
-   "en": "",
+   "en": "Illusion Art{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F160",
    "jp": "回復術(小){c05}{br}",
-   "en": "",
+   "en": "Heal (S){c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F16A",
    "jp": "回復術(中){c05}{br}",
-   "en": "",
+   "en": "Heal (M){c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F174",
    "jp": "回復術(大){c05}{br}",
-   "en": "",
+   "en": "Heal (L){c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F17E",
    "jp": "治癒術{c05}{br}",
-   "en": "",
+   "en": "Cure Art{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F186",
    "jp": "復活術{c05}{br}",
-   "en": "",
+   "en": "Revive Art{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F18E",
    "jp": "黄泉の術{c05}{br}",
-   "en": "",
+   "en": "Hades Art{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F197",
    "jp": "妖魔の術{c05}{br}",
-   "en": "",
+   "en": "Specter Art{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F1A0",
    "jp": "悪魔の術{c05}{br}",
-   "en": "",
+   "en": "Demon Art{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F1A9",
    "jp": "天魔の術{c05}{br}",
-   "en": "",
+   "en": "Heaven's Wrath{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F1B2",
    "jp": "降魔の術{c05}{br}",
-   "en": "",
+   "en": "Exorcism{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F1BB",
    "jp": "祈り{c05}{br}",
-   "en": "",
+   "en": "Prayer{c05}",
    "list": true,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F1C0",
    "jp": "死にまね{c05}{br}",
-   "en": "",
+   "en": "Play Dead{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F1C7",
    "jp": "雌黄の剣{c05}{br}",
-   "en": "",
+   "en": "Orpiment Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F1D0",
    "jp": "東雲の剣{c05}{br}",
-   "en": "",
+   "en": "Dawn Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F1D9",
    "jp": "空五倍子の剣{c05}{br}",
-   "en": "",
+   "en": "Gallnut Sword{c05}",
    "list": true,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F1E6",
    "jp": "珊瑚の剣{c05}{br}",
-   "en": "",
+   "en": "Coral Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F1EF",
    "jp": "滅紫の剣{c05}{br}",
-   "en": "",
+   "en": "Dusk Sword{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F1F8",
    "jp": "睡魔の杖{c05}{br}",
-   "en": "",
+   "en": "Sleep Staff{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F201",
    "jp": "風神の杖{c05}{br}",
-   "en": "",
+   "en": "Wind God Staff{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F20A",
    "jp": "雷神の杖{c05}{br}",
-   "en": "",
+   "en": "Thunder Staff{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F213",
    "jp": "天命の杖{c05}{br}",
-   "en": "",
+   "en": "Destiny Staff{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F21C",
    "jp": "ブラッディアクス{c05}{br}",
-   "en": "",
+   "en": "Bloody Axe{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F226",
    "jp": "ブーメラン{c05}{br}",
-   "en": "",
+   "en": "Boomerang{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F22D",
    "jp": "アイスダガー{c05}{br}",
-   "en": "",
+   "en": "Ice Dagger{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F235",
    "jp": "フレイムナックル{c05}{br}",
-   "en": "",
+   "en": "Flame Knuckles{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F23F",
    "jp": "天命の杖{c05}{br}",
-   "en": "",
+   "en": "Destiny Staff{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F248",
    "jp": "パワーシールド{c05}{br}",
-   "en": "",
+   "en": "Power Shield{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F251",
    "jp": "栄養ドリンク{c05}{br}",
-   "en": "",
+   "en": "Energy Drink{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F25B",
    "jp": "きず薬{c05}{br}",
-   "en": "",
+   "en": "Salve{c05}",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F261",
    "jp": "魔法の薬{c05}{br}",
-   "en": "",
+   "en": "Magic Potion{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F26A",
    "jp": "ソニアのつゆ{c05}{br}",
-   "en": "",
+   "en": "Sonia Dew{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F272",
    "jp": "ソニアの葉{c05}{br}",
-   "en": "",
+   "en": "Sonia Leaf{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F27A",
    "jp": "ソニアのたね{c05}{br}",
-   "en": "",
+   "en": "Sonia Seed{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F282",
    "jp": "センナの実{c05}{br}",
-   "en": "",
+   "en": "Senna Fruit{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

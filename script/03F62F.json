@@ -77,11 +77,11 @@
   {
    "id": "03F6F7",
    "jp": "シンナースプレー{br}",
-   "en": "",
+   "en": "Thinner Spray",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F700",
@@ -104,11 +104,11 @@
   {
    "id": "03F704",
    "jp": "ラブ・ガン{br}",
-   "en": "",
+   "en": "Love Gun",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F70A",
@@ -122,20 +122,20 @@
   {
    "id": "03F70C",
    "jp": "スタンガン{br}",
-   "en": "",
+   "en": "Stun Gun",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F712",
    "jp": "ネットマシンガン{br}",
-   "en": "",
+   "en": "Net Machine Gun",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F71B",
@@ -158,11 +158,11 @@
   {
    "id": "03F71F",
    "jp": "ドーピング{br}",
-   "en": "",
+   "en": "Doping",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F725",
@@ -212,11 +212,11 @@
   {
    "id": "03F72F",
    "jp": "金縛りの牙{br}",
-   "en": "",
+   "en": "Paralyzing Fang",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F738",
@@ -248,11 +248,11 @@
   {
    "id": "03F73E",
    "jp": "魔性の香{br}",
-   "en": "",
+   "en": "Bewitching Scent",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F746",
@@ -266,11 +266,11 @@
   {
    "id": "03F748",
    "jp": "狂気の香{br}",
-   "en": "",
+   "en": "Maddening Scent",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F750",
@@ -311,20 +311,20 @@
   {
    "id": "03F758",
    "jp": "ポルターガイスト{br}",
-   "en": "",
+   "en": "Poltergeist",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F761",
    "jp": "ナイトフォース{br}",
-   "en": "",
+   "en": "Night Force",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F769",
@@ -338,11 +338,11 @@
   {
    "id": "03F76B",
    "jp": "腐った肉臭{br}",
-   "en": "",
+   "en": "Rotten Meat Reek",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F774",
@@ -356,20 +356,20 @@
   {
    "id": "03F776",
    "jp": "吹き矢{br}",
-   "en": "",
+   "en": "Blowgun",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F77C",
    "jp": "魔物の槍{br}",
-   "en": "",
+   "en": "Demon Spear",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F784",
@@ -383,11 +383,11 @@
   {
    "id": "03F786",
    "jp": "締め付け包帯{br}",
-   "en": "",
+   "en": "Squeeze Bandage",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F791",
@@ -401,11 +401,11 @@
   {
    "id": "03F793",
    "jp": "見えない悪魔{br}",
-   "en": "",
+   "en": "Invisible Devil",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F79D",
@@ -455,20 +455,20 @@
   {
    "id": "03F7A7",
    "jp": "眠りのカマ{br}",
-   "en": "",
+   "en": "Sleep Scythe",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F7AE",
    "jp": "怪力必勝{br}",
-   "en": "",
+   "en": "Brute Strength",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F7B7",
@@ -482,11 +482,11 @@
   {
    "id": "03F7B9",
    "jp": "天下武者{br}",
-   "en": "",
+   "en": "Warrior Supreme",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F7C2",
@@ -527,11 +527,11 @@
   {
    "id": "03F7CA",
    "jp": "アイスダスト{br}",
-   "en": "",
+   "en": "Ice Dust",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F7D1",
@@ -563,29 +563,29 @@
   {
    "id": "03F7D7",
    "jp": "スモークブレス{br}",
-   "en": "",
+   "en": "Smoke Breath",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F7DF",
    "jp": "スリープガス{br}",
-   "en": "",
+   "en": "Sleep Gas",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F7E6",
    "jp": "目つぶしガス{br}",
-   "en": "",
+   "en": "Blinding Gas",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F7EE",
@@ -599,47 +599,47 @@
   {
    "id": "03F7F0",
    "jp": "夢魔の術{br}",
-   "en": "",
+   "en": "Nightmare Art",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F7F8",
    "jp": "盲目の炎{br}",
-   "en": "",
+   "en": "Blinding Flame",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F800",
    "jp": "氷魔のささやき{br}",
-   "en": "",
+   "en": "Ice Demon Whisper",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F80A",
    "jp": "サムソン{br}",
-   "en": "",
+   "en": "Samson",
    "list": true,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F80F",
    "jp": "地獄のまどわし{br}",
-   "en": "",
+   "en": "Hellish Lure",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F819",
@@ -671,74 +671,74 @@
   {
    "id": "03F81F",
    "jp": "しびれ投げキッス{br}",
-   "en": "",
+   "en": "Numbing Air Kiss",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F829",
    "jp": "ハイな踊り{br}",
-   "en": "",
+   "en": "Wild Dance",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F830",
    "jp": "魔性のウインク{br}",
-   "en": "",
+   "en": "Wicked Wink",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F83A",
    "jp": "女王様とおよび！{br}",
-   "en": "",
+   "en": "Call Me Queen!",
    "list": true,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F846",
    "jp": "みなぎるロウソク{br}",
-   "en": "",
+   "en": "Burning Candle",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F84F",
    "jp": "縛りロープ{br}",
-   "en": "",
+   "en": "Binding Rope",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F856",
    "jp": "縛りのサンバ{br}",
-   "en": "",
+   "en": "Bondage Samba",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F85E",
    "jp": "踊り狂い{br}",
-   "en": "",
+   "en": "Dance Frenzy",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F865",
@@ -770,11 +770,11 @@
   {
    "id": "03F86B",
    "jp": "眠りのダンス{br}",
-   "en": "",
+   "en": "Sleepy Dance",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "03F873",
