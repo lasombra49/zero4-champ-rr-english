@@ -9,6 +9,7 @@ lorom
 !last44 = $7FFFF2   ; $44 (line) after our last draw
 !curw   = $7FFFF3   ; advance of the glyph just rendered by $00:DBC0
 !fresh  = $7FFFF4   ; 1 = a glyph was rendered since the last draw (0 = padding call with a blank glyph)
+!off    = $7FFFF5   ; draw offset inside a fixed 12 px cell (name-entry keyboard), 0 elsewhere
 !ow     = $0C       ; DP scratch: 1 = overwrite the first column instead of OR
 !lim    = $0D       ; DP scratch: byte limit inside the 3-column window (clips at the line's last column)
 
@@ -26,8 +27,53 @@ org $00DBA9
     lda #$60
 
 ; ---------------------------------------------------------------------------------------------------------------
+incsrc "gen/reloc.asm"
+
 org $5F8000
 VwfWidth:                   ; A8 X8
+    ; name-entry keyboard (table 009A9D): fixed 12 px cells, so the letters stay on the cursor grid.
+    ; Test the text pointer $45-$47 against the keyboard block [!T, !E] ($3F-$41 is not enough: scene
+    ; dialogue reads through $5B and leaves $3F pointing at the keyboard after name entry).
+    ; The name field under the keyboard prints from RAM $00:1805-$180C (logged at $00:DBC0), so that too.
+    lda $47
+    bne .kbd
+    rep #$20
+    lda $45
+    cmp.w #$1805
+    bcc .vwf16
+    cmp.w #$180D
+    bcs .vwf16
+    bra .fixed
+.kbd:
+    cmp.b #!T_009A9D>>16
+    bne .vwf
+    rep #$20
+    lda $45
+    cmp.w #!T_009A9D&$FFFF
+    bcc .vwf16
+    cmp.w #(!E_009A9D&$FFFF)+1
+    bcs .vwf16
+.fixed:
+    sep #$20
+    lda #$00                ; centre the glyph in its cell: !off = (12 - width) / 2 (1-byte codes only)
+    ldx $01
+    bne .fxoff
+    ldx $00
+    lda #12
+    sec
+    sbc.l Widths,x
+    bcs +
+    lda #$00
++   lsr a
+.fxoff:
+    sta.l !off
+    lda #12
+    bra .set
+.vwf16:
+    sep #$20
+.vwf:
+    lda #$00
+    sta.l !off
     lda $01
     bne .two
     ldx $00
@@ -89,12 +135,16 @@ VwfDraw:                    ; A8 X8. In: glyph in $06C0 (left col 32 B) / $06E0 
     asl a
     sta $4203               ; product = line * columns * 2 (units of 8x8 tiles)
     lda.l !px
+    clc
+    adc.l !off              ; centring offset (keyboard cells), 0 elsewhere
     and #$07
     sta $07                 ; shift
     bne +
     lda #$01
     sta !ow                 ; glyph starts on a column boundary: overwrite
 +   lda.l !px
+    clc
+    adc.l !off
     lsr a
     lsr a
     lsr a
@@ -230,3 +280,4 @@ Widths2:
 assert pc() <= $5F9000
 
 incsrc "gen/font.asm"
+incsrc "gen/kbd.asm"        ; name-entry key labels DEL / END (tools/kbdglyphs.py)

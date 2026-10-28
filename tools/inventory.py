@@ -66,6 +66,20 @@ def direct_tables():
             found.setdefault(off(bank, hi << 8 | lo), []).append(
                 {"at": m.start(), "lo": m.start() + 1, "hi": m.start() + 2, "bank": m.start() + 3,
                  "lo2": m.start() + 7, "hi2": m.start() + 8, "bank2": m.start() + 9, "bank3": m.start() + 13})
+    # Same shape into any DP triple: LDA tab,x STA d / LDA tab+1,x STA d+1 / LDA #bank STA d+2. The name-entry
+    # keyboard ($01:9816, $01:9847, $01:99BA) reads the 009A9D row strings this way to find the picked character.
+    # Only attached to tables already found above, so it cannot invent a table.
+    for m in re.finditer(rb"\xbf(.)(.)(.)\x85(.)\xbf(.)(.)(.)\x85(.)\xa9(.)\x85(.)", ROM, re.S):
+        lo, hi, bank, d = m[1][0], m[2][0], m[3][0], m[4][0]
+        if d == 0x48 or not (m[8][0] == d + 1 and m[10][0] == d + 2 and m[9][0] == bank):
+            continue
+        if (m[5][0], m[6][0], m[7][0]) != ((lo + 1) & 0xFF, hi + (lo == 0xFF), bank) or not hi & 0x80:
+            continue
+        tab = off(bank, hi << 8 | lo)
+        if tab in found and not any(r["at"] == m.start() for r in found[tab]):
+            found[tab].append({"at": m.start(), "lo": m.start() + 1, "hi": m.start() + 2, "bank": m.start() + 3,
+                               "lo2": m.start() + 7, "hi2": m.start() + 8, "bank2": m.start() + 9,
+                               "bank3": m.start() + 13})
     return found
 
 
