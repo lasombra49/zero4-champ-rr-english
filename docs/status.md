@@ -2,27 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6 (translate), with engine done enough for text. Last build: see `git log`.
+- **Phase:** script done (6-7); graphics survey and debug tool next (2 + 8). Last build: see `git log`.
 - **Done:**
   - Recon: encoding, font, kanji table (`tbl/kanji.txt`), message engine, all text sources (`docs/re/text.md`).
   - Identity build byte-exact (`python3 build.py --identity`), roundtrip test, relocation of every table to the
-    3 MB expansion (banks $40-$5E), marker build (`--marker`).
-  - VWF engine (`asm/main.asm`) + English font from the game's own Latin glyphs (`tools/mkfont.py`), checked in
-    the opening scene and the file menu.
-  - Fit tooling: `tools/textfit.py` (wrap per box, orphan-page check), `tools/batches.py export/check/merge`,
-    per-table overrides in `tools/windows.json` (menu widths marked there still need an in-game check).
-  - Translated tables (script/*.json en): 00A2D5 00AAA5 00BE0A 00D1A9 00DDB6 00DE68 00E07A 00F7DD 00FC11 00FC2A
-    010788 011ABE 012151 012472 01331F 014560 0156B5 0169F8 017116 01730B 0174CE 018374 018A2D 018F96.
-  - Source research (D8): `docs/style-reference.md` now carries sourced series canon, Yokohama setting, era
-    notes, voices for every recurring character, racing/RPG terms; `tools/terms.json` + lint gate period terms.
+    3 MB expansion (banks $40-$5E), marker build (`--marker`). Relocated addresses -> `asm/gen/reloc.asm`.
+  - VWF engine (`asm/main.asm`) + English font from the game's own Latin glyphs (`tools/mkfont.py`).
+  - All script tables translated and tone-reviewed against `docs/style-reference.md` (D8; review fixes in
+    work/review/r01-r11). Only 4 junk kana items in 0031C7 (unused slot) stay untranslated.
+  - Name entry in English (`docs/re/name-entry.md`): routes `tools/routes/name_ken.txt` (types "Ken"),
+    `name_del.txt` (DEL + END). Opening checked in-game with the name spliced.
+  - HUD labels in English (D9): tile codec `tools/z4gfx.py`, `tools/hudfont.py` (`docs/re/graphics.md`).
 - **Next:**
-  - DONE 2026-10-28: tone review of all translated tables (20 fixes, work/review/r01-r10), RPG messages 03F87F
-    translated. Script complete except the name-entry keyboard 009A9D and 4 junk kana items in 0031C7 (unused).
-  - Translate the remaining tables (`python3 tools/batches.py export <TABLE>`; list: `ls script`).
-  - DONE: English name entry (docs/re/name-entry.md). Test route tools/routes/name_ken.txt types "Ken"; name_del.txt DEL+END.
-  - Debug tool (phase 2): reach scenes without playing. Routes: `tools/routes/to_name.txt` (cold boot to the
-    keyboard; menus ignore input while their text is still printing, so keep the waits).
-  - Graphics survey (HUD date/money "月日円", title, menus drawn as tiles).
-  - Re-check $7F:FFF0-FFF4 (VWF RAM) is untouched during races.
-- **Open bugs:** none logged yet.
-- **Waiting on the user:** nothing.
+  1. Debug tool (phase 2): warp to scenes without playing (find the scene/story-flag RAM; a Lua warp script in
+     `tools/debug/`). Needed to reach shops, races, results, RPG floors, ending and credits for QA.
+  2. Graphics survey: tour every screen with the debug tool + static sweep (decompress every block found via
+     `$00:89C1`, render sheets). List in `docs/re/graphics.md`; then redraw (credits, race/result screens, menus).
+  3. In-game width check of menu tables marked in `tools/windows.json`.
+  4. Re-check $7F:FFF0-FFF5 (VWF RAM) is untouched during races.
+  5. Release script (bps + README + qa_gate).
+- **Open bugs:** none logged.
+- **Waiting on the user:** nothing (D9 HUD wording can be revisited).
