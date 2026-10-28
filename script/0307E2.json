@@ -5,20 +5,20 @@
   {
    "id": "0307E6",
    "jp": "どの車を見よう？{end}",
-   "en": "",
+   "en": "Which car to look at?",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0307F2",
    "jp": "どの車で出場しようかな？{eom}",
-   "en": "",
+   "en": "Which car should I race?",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

@@ -5,38 +5,38 @@
   {
    "id": "048008",
    "jp": "ただいまより　エキジビションマッチを{br}行います　なおこの試合に勝った方が{br}日本ランキング　１位となります{end}",
-   "en": "",
+   "en": "We will now hold an exhibition match. The winner of this race will become No. 1 in the Japan rankings.",
    "list": false,
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "048046",
    "jp": "赤いＮＳＸ（手前）が現在のチャンプ{br}白いＧＴ〈ーF〉〈R〉改（奥）が先代のチャンプです{end}",
-   "en": "",
+   "en": "The red NSX (front) is the current Champ. The modified white GT-R (back) is the former Champ.",
    "list": false,
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "04807A",
    "jp": "手前　赤のスープラが　{c05}{br}奥　グレーのスターレットが　藤原大輔{end}",
-   "en": "",
+   "en": "Front: the red Supra, {c05}.{br}Back: the gray Starlet, Daisuke Fujiwara.",
    "list": false,
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0480A3",
    "jp": "（奥）　黒いスープラが　藤原大輔{end}",
-   "en": "",
+   "en": "(Back) The black Supra: Daisuke Fujiwara.",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

@@ -5,299 +5,299 @@
   {
    "id": "036E6D",
    "jp": "プレイヤー人数{br}",
-   "en": "",
+   "en": "Players",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036E77",
    "jp": "１ＰＬＡＹＥＲ{br}",
-   "en": "",
+   "en": "1 PLAYER",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036E7F",
    "jp": "２ＰＬＡＹＥＲＳ{br}",
-   "en": "",
+   "en": "2 PLAYERS",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036E88",
    "jp": "３ＰＬＡＹＥＲＳ{br}",
-   "en": "",
+   "en": "3 PLAYERS",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036E91",
    "jp": "４ＰＬＡＹＥＲＳ{br}",
-   "en": "",
+   "en": "4 PLAYERS",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036E9A",
    "jp": "ゲーム選択{br}",
-   "en": "",
+   "en": "Game Select",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036EA2",
    "jp": "ゼロヨン／ゼロセン{br}",
-   "en": "",
+   "en": "Zero-Yon/Zero-Sen",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036EAC",
    "jp": "最高速{br}",
-   "en": "",
+   "en": "Top Speed",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036EB3",
    "jp": "メドレー{br}",
-   "en": "",
+   "en": "Medley",
    "list": true,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036EB8",
    "jp": "時間指定{br}",
-   "en": "",
+   "en": "Time Set",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036EC1",
    "jp": "コース選択{br}",
-   "en": "",
+   "en": "Course Select",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036EC9",
    "jp": "ノーマルコース{br}",
-   "en": "",
+   "en": "Normal Course",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036ED1",
    "jp": "ウェットコース{br}",
-   "en": "",
+   "en": "Wet Course",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036ED9",
    "jp": "アイスコース{br}",
-   "en": "",
+   "en": "Ice Course",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036EE0",
    "jp": "　４００ｍ{br}",
-   "en": "",
+   "en": "400m",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036EE6",
    "jp": "１０００ｍ{br}",
-   "en": "",
+   "en": "1000m",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036EEC",
    "jp": "対戦回数{br}",
-   "en": "",
+   "en": "Rounds",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036EF5",
    "jp": "１回戦{br}",
-   "en": "",
+   "en": "1 Round",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036EFB",
    "jp": "３回戦{br}",
-   "en": "",
+   "en": "3 Rounds",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036F01",
    "jp": "５回戦{br}",
-   "en": "",
+   "en": "5 Rounds",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036F07",
    "jp": "ＲＡＮＫＩＮＧ{br}",
-   "en": "",
+   "en": "RANKING",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036F0F",
    "jp": "画面選択{br}",
-   "en": "",
+   "en": "Camera",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036F18",
    "jp": "上ふかん{br}",
-   "en": "",
+   "en": "Overhead",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036F1E",
    "jp": "後ふかん{br}",
-   "en": "",
+   "en": "Rear View",
    "list": true,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036F24",
    "jp": "ＶＳ・ＣＯＭ{br}",
-   "en": "",
+   "en": "VS. COM",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036F2B",
    "jp": "ＴＩＭＥ　ＡＴＴＡＣＫ{br}",
-   "en": "",
+   "en": "TIME ATTACK",
    "list": true,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036F37",
    "jp": "ゲーム・コース選択{br}",
-   "en": "",
+   "en": "Game/Course Select",
    "list": true,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036F43",
    "jp": "ゼロヨンラップ{br}",
-   "en": "",
+   "en": "Zero-Yon Lap",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036F4B",
    "jp": "ゼロヨン最高速{br}",
-   "en": "",
+   "en": "Zero-Yon Top Speed",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036F56",
    "jp": "ゼロセンラップ{br}",
-   "en": "",
+   "en": "Zero-Sen Lap",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036F5E",
    "jp": "ゼロセン最高速{br}",
-   "en": "",
+   "en": "Zero-Sen Top Speed",
    "list": true,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036F69",
    "jp": "はい{br}",
-   "en": "",
+   "en": "Yes",
    "list": true,
    "max": 3,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "036F6C",
    "jp": "いいえ{br}",
-   "en": "",
+   "en": "No",
    "list": true,
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
