@@ -5,371 +5,371 @@
   {
    "id": "0145BA",
    "jp": "{c05}ちょっと{eom}",
-   "en": "",
+   "en": "{c05}, come here a minute.",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0145C2",
    "jp": "へ？{eom}",
-   "en": "",
+   "en": "Huh?",
    "list": false,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0145C7",
    "jp": "お父さんが話しがあるって{eom}",
-   "en": "",
+   "en": "Dad wants to talk to you.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0145D8",
    "jp": "おまえ　大学はどうしたんだ{br}そろそろ受験の時期だろう{br}勉強はしてたんだろうな{eom}",
-   "en": "",
+   "en": "What about college? It's almost exam season. You have been studying, I trust?",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014609",
    "jp": "うっ　そ　それは・・・{eom}",
-   "en": "",
+   "en": "Ugh... W-well, about that...",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014617",
    "jp": "なんだおまえ　やっていないのか！{br}いったい　どういうつもりだ{br}他にやりたいことでもあるのか{eom}",
-   "en": "",
+   "en": "What? You haven't been?! What on earth are you thinking? Is there something else you want to do?",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014648",
    "jp": "ゼ　ゼロヨン・・・{eom}",
-   "en": "",
+   "en": "Z-Zero-Yon...",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014654",
    "jp": "なんだって？！{eom}",
-   "en": "",
+   "en": "What was that?!",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01465E",
    "jp": "い　いや　あのオレ車好きだから・・・{eom}",
-   "en": "",
+   "en": "N-no, I mean, I really like cars, so...",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014675",
    "jp": "なんだ　車の整備士にでもなりたいのか{eom}",
-   "en": "",
+   "en": "What, you want to be a car mechanic?",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01468E",
    "jp": "そ　そうなんだ{br}だから今その勉強をしてるんだよ{end}何の目的もなく大学に行くより{br}本当に自分の好きなことをみつけた方が{br}いいと思うんだ　そうだろオヤジ！{eom}",
-   "en": "",
+   "en": "Y-yeah, that's it! That's what I'm studying right now!{p}Isn't it better to find something I really love than go to college with no goal? Right, Pop?!",
    "list": false,
    "max": 94,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0146EC",
    "jp": "うーん{br}まあ　お前がそう思うんなら{br}好きにやってみろ{eom}",
-   "en": "",
+   "en": "Hmm... Well, if that's how you feel, go ahead and give it a try.",
    "list": false,
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01470C",
    "jp": "（ふー　やべえ　やべえ・・・）{eom}",
-   "en": "",
+   "en": "(Whew... That was close...)",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01471E",
    "jp": "{c05}！{br}ちょうどよかったわ　ちょっと私の車見て{br}なんか調子悪いみたい{eom}",
-   "en": "",
+   "en": "{c05}! Perfect timing. Take a look at my car, will you? Something seems off.",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014748",
    "jp": "何言ってんだよ{br}てめーで　修理に出せよな{eom}",
-   "en": "",
+   "en": "What're you talking about? Take it to a repair shop yourself.",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014764",
    "jp": "あんた　整備士目指してるんでしょ{br}これくらい　できなくてどうすんのよ{end}それとも　お父さんに言ったことは{br}口から出まかせだったの？{br}お父さんに　言いつけるからね{eom}",
-   "en": "",
+   "en": "You're going to be a mechanic, aren't you? You'd better be able to handle something like this.{p}Or was all that stuff you told Dad a big lie? I'm gonna tell on you.",
    "list": false,
    "max": 94,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0147C2",
    "jp": "わかったよ{br}見てきてやるからちょっと待ってろ{br}ったく　性格ブスめ・・・{eom}",
-   "en": "",
+   "en": "Fine, I'll go take a look, so wait a sec. Geez, what a rotten personality...",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0147EC",
    "jp": "直ったぜ{br}エアクリーナーが目づまりおこしてたぞ{eom}",
-   "en": "",
+   "en": "All fixed. Your air filter was clogged.",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014808",
    "jp": "サンキュー　なかなかやるじゃないの{br}整備士になるってのも{br}まんざらウソじゃなさそうね{eom}",
-   "en": "",
+   "en": "Thanks! Not bad. Maybe that mechanic thing wasn't a total lie after all.",
    "list": false,
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014838",
    "jp": "たりめーよ{eom}",
-   "en": "",
+   "en": "Darn right.",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014840",
    "jp": "おい　{c05}{br}ちょっと　こっちへ来い！{eom}",
-   "en": "",
+   "en": "Hey, {c05}. Come over here a minute!",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014855",
    "jp": "なんだよ{eom}",
-   "en": "",
+   "en": "What?",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01485C",
    "jp": "お前　将来のことどうするつもりだ{br}整備士になりたいっていうから{br}好きにさせてきたが{end}高校を卒業してから{br}もうすぐ丸３年になるんだぞ{br}いつまでもフラフラしてるんじゃない！{eom}",
-   "en": "",
+   "en": "What do you plan to do with your future? You said you wanted to be a mechanic, so I let you do as you pleased.{p}But it's been almost three years since you finished high school. You can't drift around forever!",
    "list": false,
    "max": 101,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0148C1",
    "jp": "オヤジ　もう少しまってくれ{br}もう少しでケリがつくんだ{br}整備士の勉強だってしてるよ{eom}",
-   "en": "",
+   "en": "Pop, give me just a little longer. I'm almost done with this. And I am studying to be a mechanic.",
    "list": false,
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0148F3",
    "jp": "お前　ケリがつくっていったい何のことだ{br}だいたい・・・{eom}",
-   "en": "",
+   "en": "\"Almost done\"? Almost done with what? Honestly...",
    "list": false,
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014913",
    "jp": "お父さん　{c05}を信用してあげて{br}この間も私の車をあっという間に{br}直してくれたんだから{end}お父さん　いつも言ってるじゃないの{br}男は夢を持ってなくちゃだめだって{br}{c05}は　たしかにお父さんの息子よ{eom}",
-   "en": "",
+   "en": "Dad, trust {c05}. The other day he fixed my car in no time at all.{p}You always say a man needs to have a dream, right? {c05} is definitely your son, Dad.",
    "list": false,
    "max": 112,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014983",
    "jp": "よし　わかった{br}あと１年好きにさせてやる{br}それでダメだったら　就職するんだ{eom}",
-   "en": "",
+   "en": "All right. I'll give you one more year. If it doesn't work out, you get a job.",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0149AF",
    "jp": "約束するよ{br}亜紀　恩にきるぜ{eom}",
-   "en": "",
+   "en": "It's a promise. Aki, I owe you one.",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0149C5",
    "jp": "おい　{c05}{eom}",
-   "en": "",
+   "en": "{c05}.",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0149CC",
    "jp": "なんだい？{eom}",
-   "en": "",
+   "en": "What is it?",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0149D4",
    "jp": "お前　１年前の約束をおぼえてるか？{eom}",
-   "en": "",
+   "en": "Do you remember the promise you made a year ago?",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0149ED",
    "jp": "あっ　そういえば・・・{eom}",
-   "en": "",
+   "en": "Oh, right...",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0149FB",
    "jp": "あれから１年たったぞ{br}もうケリはついたんだろうな{eom}",
-   "en": "",
+   "en": "It's been a year. I trust you're done with whatever it was?",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014A17",
    "jp": "そ　それは・・・{eom}",
-   "en": "",
+   "en": "W-well, uh...",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014A22",
    "jp": "まさか男同士の約束をやぶろうってんじゃ{br}ないだろうな！{br}あと１年だけって　約束したはずだぞ{eom}",
-   "en": "",
+   "en": "Don't tell me you're going to break a promise between men! You promised: one more year, and that's all!",
    "list": false,
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014A5A",
    "jp": "・・・・・・{eom}",
-   "en": "",
+   "en": "......",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014A63",
    "jp": "お前まさか　もうちょっとだけ待ってくれ{br}なんて　みっともないことを{br}言うつもりじゃないだろうな{eom}",
-   "en": "",
+   "en": "You're not going to say something as shameful as \"give me just a little longer,\" are you?",
    "list": false,
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014A98",
    "jp": "わかったよ　オレも男だ　約束は守る{br}期限内に成しとげられなかった{br}オレに力がなかったのさ{end}約束通り　就職するよ{br}オレだって　今まで遊んでたわけじゃない{br}すぐにでも整備士で通用する腕前はあるぜ{eom}",
-   "en": "",
+   "en": "All right. I'm a man. I'll keep my promise. I couldn't make it happen in time... I just didn't have what it takes.{p}I'll get a job, like I promised. I wasn't just goofing off, you know. I could work as a mechanic tomorrow.",
    "list": false,
    "max": 122,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014B12",
    "jp": "そうか　お前・・・{br}それでいいんだな{eom}",
-   "en": "",
+   "en": "I see... Are you sure about this?",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014B28",
    "jp": "ああ　もういいんだ{br}オレなりに　精いっぱいやったから{br}悔いはない・・・{eom}",
-   "en": "",
+   "en": "Yeah, I'm sure. I gave it everything I had, my way. No regrets...",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "014B50",
    "jp": "今度は　整備士で日本一になってやるぜ！{eom}",
-   "en": "",
+   "en": "This time I'll be the best mechanic in Japan!",
    "list": false,
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
