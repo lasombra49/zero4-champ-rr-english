@@ -14,56 +14,56 @@
   {
    "id": "01C097",
    "jp": "ＣＰＵチューン{c05}{br}",
-   "en": "",
+   "en": "ECU Tune{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01C0A0",
    "jp": "ポート研磨{c05}{br}",
-   "en": "",
+   "en": "Port Polishing{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01C0A9",
    "jp": "ボアアップ{c05}{br}",
-   "en": "",
+   "en": "Bore-Up{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01C0B0",
    "jp": "軽量化{c05}{br}",
-   "en": "",
+   "en": "Weight Cut{c05}",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01C0B8",
    "jp": "エアロチューン{c05}{br}",
-   "en": "",
+   "en": "Aero Tune{c05}",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01C0C1",
    "jp": "トラクション．Ｃ{c05}{br}",
-   "en": "",
+   "en": "Traction C.{c05}",
    "list": true,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

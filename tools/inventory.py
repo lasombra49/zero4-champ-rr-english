@@ -103,7 +103,7 @@ def page_end(o, limit=1500):
     return None
 
 
-def segment_end(o, targets, list_mode):
+def segment_end(o, targets, list_mode, strict=False):
     """End of the segment starting at o."""
     if list_mode:  # menu list item: one line, through its 00 (a list's last item is followed by code/data)
         i = o
@@ -128,6 +128,10 @@ def segment_end(o, targets, list_mode):
         if nxt is None:
             return e
         if any(t in targets for t in range(e + 1, nxt)):  # a "page" that runs over another string: not ours
+            return e
+        body = ROM[e:nxt - 2]
+        # menu/description tables: a following "page" with little hiragana is code or data, not a page
+        if strict and (not body or sum(1 for b in body if 0x09 <= b <= 0x58) / len(body) < 0.3):
             return e
         e = nxt
 
@@ -162,7 +166,8 @@ def build():
             e = page_end(o)
             nxt = min((x for x in tset if x > o), default=None)
             list_mode = e is None or (nxt is not None and e > nxt)
-            segs[o] = {"start": o, "end": segment_end(o, tset, list_mode), "list": list_mode}
+            segs[o] = {"start": o, "end": segment_end(o, tset, list_mode, strict=t["kind"] != "scene"),
+                       "list": list_mode}
     return tables, targets, segs
 
 

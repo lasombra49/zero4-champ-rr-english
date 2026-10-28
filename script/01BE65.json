@@ -5,110 +5,110 @@
   {
    "id": "01BE7D",
    "jp": "これはスモールターボです{br}パワーの出方がスムーズで{br}運転しやすいですよ{end}",
-   "en": "",
+   "en": "A Small Turbo. Smooth power delivery makes it easy to drive.",
    "list": false,
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BEA6",
    "jp": "これはミドルターボです{br}かなりパワーが上がるし{br}ターボラグもそこそこですよ{end}",
-   "en": "",
+   "en": "A Medium Turbo. A good power boost, with only modest turbo lag.",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BECE",
    "jp": "これはビッグターボです{br}パワーは一番だけど{br}ターボラグが大きいですね{end}",
-   "en": "",
+   "en": "A Big Turbo. Tops for power, but the turbo lag is big.",
    "list": false,
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BEF5",
    "jp": "スーパーチャージャーです{br}特に中低速のパワーと{br}ピックアップが良くなります{end}",
-   "en": "",
+   "en": "A Supercharger. Better low- to mid-range power and throttle pickup.",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BF21",
    "jp": "ハイパーチャージャーです{br}パワーはものすごいですが{br}高回転がちょっと苦手です{end}",
-   "en": "",
+   "en": "A Hypercharger. Tremendous power, but weak at high revs.",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BF4E",
    "jp": "これをつけないとターボや{br}チャージャー類の効果が{br}半分になってしまいます{end}",
-   "en": "",
+   "en": "Without this, turbos and superchargers only work half as well.",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BF79",
    "jp": "ギアチェンジが苦手な人は{br}この４速ＭＴを使うと{br}いいでしょう{end}",
-   "en": "",
+   "en": "If gear changes aren't your thing, try this 4-speed manual.",
    "list": false,
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BF9E",
    "jp": "ギアチェンジが得意な人は{br}この６速ＭＴを使うと{br}高タイムが期待できます{end}",
-   "en": "",
+   "en": "Good at gear changes? With this 6-speed manual, expect fast times.",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BFCB",
    "jp": "これをつけると　クラッチを{br}切らずにギアチェンジを行う{br}ことが　できるようになります{end}",
-   "en": "",
+   "en": "With this, you can change gears without using the clutch.",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01BFF9",
    "jp": "車のパワーが上がったら{br}スリックタイヤをつけないと{br}高タイムは期待できません{end}",
-   "en": "",
+   "en": "Once your car gets powerful, you need slicks to post good times.",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01C026",
    "jp": "道路が濡れた状況で　最高の{br}グリップ力が得られるように{br}作られたタイヤです{end}",
-   "en": "",
+   "en": "Tires built to give maximum grip on wet roads.",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01C057",
    "jp": "凍結した道路や雪道では{br}このタイヤをはいてないと{br}まともに走ることはできません{end}",
-   "en": "",
+   "en": "On icy or snowy roads, you can barely drive without these.",
    "list": false,
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

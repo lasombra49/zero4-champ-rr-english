@@ -5,56 +5,56 @@
   {
    "id": "01C0D7",
    "jp": "これは車のコンピューターを改良して{br}１８０ｋｍで働くリミッターを{br}解除するものです{end}",
-   "en": "",
+   "en": "This modifies the car's engine computer to remove the speed limiter that kicks in at 180 km/h.",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01C108",
    "jp": "エンジンを一回バラして組み直すことにより{br}本来のパワーを１００％引き出します{br}高回転までスムーズに回るようになりますよ{end}",
-   "en": "",
+   "en": "Tearing the engine down and rebuilding it unlocks 100% of its true power. It'll rev smoothly all the way up.",
    "list": false,
    "max": 73,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01C151",
    "jp": "シリンダーを大きく広げてやることにより{br}排気量をアップさせます{br}全域においてパワーが上がりますよ{end}",
-   "en": "",
+   "en": "Boring out the cylinders increases displacement. More power across the whole rev range.",
    "list": false,
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01C18B",
    "jp": "車の余分なものをすべて取り外し軽くします{br}ゼロヨンには不可欠なチューンといえます{end}",
-   "en": "",
+   "en": "Strips everything unnecessary off the car to make it lighter. An essential tune for Zero-Yon.",
    "list": false,
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01C1BE",
    "jp": "車体にいろいろなエアロパーツを取り付けて{br}空気抵抗を少なくします{br}特に高速域で効果を発揮します{end}",
-   "en": "",
+   "en": "Fits the body with aero parts to cut drag. Especially effective at high speed.",
    "list": false,
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01C200",
-   "jp": "これはトラクションコントロールシステムの{br}略で　電子制御でホイルスピンを起こさない{br}ようにしてくれるハイテクパーツです{end}ポずヲカポＶヲキポ誌クエなャ{br}３ｖそむラャｖそＶこヴ憶ｖそ４ｖそｓこ６ちＬマｑ{br}ゆｔそーう３ｖそは兄{br}むリｃの？ｖそリｓａｖそりそ４ｖそＬマｑ{br}ゆｔそー￥３ｖそは兄{br}むリーｗテ３７そい０Ｌ９Ｏ誌{br}ＬＡＯ誌力{end}",
-   "en": "",
+   "jp": "これはトラクションコントロールシステムの{br}略で　電子制御でホイルスピンを起こさない{br}ようにしてくれるハイテクパーツです{end}",
+   "en": "Short for Traction Control System: a high-tech part that electronically stops wheelspin.",
    "list": false,
-   "max": 179,
+   "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
