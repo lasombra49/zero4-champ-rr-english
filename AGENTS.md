@@ -7,6 +7,7 @@ Skill: translate-retro-game; `python3 tools/skill.py` prints its folder. Read it
 - Check:    `python3 -X utf8 tools/check.py` (roundtrip test + lint incl. period/terminology rules in `tools/terms.json`; the pre-commit hook runs this)
 - Smoke:    `MESEN=$PWD/tools/mesen/Mesen python3 -X utf8 "$(python3 tools/skill.py)/scripts/emu.py" build/zero4rr_en.sfc --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Opening scene: same with `--route work/r_open.txt --mash 45 --frames 9000` (route = tools/routes/to_name.txt + start)
+- Warp (debug build): `python3 tools/debug/warp.py regen` once per build, then `python3 tools/debug/warp.py <scene>` (`list` for names; docs/re/debug.md). Never ask the user to play to a scene.
 - Text: `tools/batches.py export|check|merge TABLE`; review: `tools/review_dump.py TABLE`, fixes `tools/fix.py work/review/rNN.tsv` (id<TAB>English, any tables)
 - Release:  not written yet (bps.py make + verify; never publish without the user)
 
