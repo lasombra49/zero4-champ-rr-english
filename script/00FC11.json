@@ -5,29 +5,29 @@
   {
    "id": "00FC17",
    "jp": "警備員{br}",
-   "en": "",
+   "en": "Guard",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FC1E",
    "jp": "駐車場{br}",
-   "en": "",
+   "en": "Parking",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FC25",
    "jp": "いかない{br}",
-   "en": "",
+   "en": "Not now",
    "list": true,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

@@ -5,452 +5,452 @@
   {
    "id": "00F845",
    "jp": "バイトに行くか{eom}",
-   "en": "",
+   "en": "Guess I'll head to work.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F850",
    "jp": "やっぱ　やめとこ{eom}",
-   "en": "",
+   "en": "Nah, forget it.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F85B",
    "jp": "その本はもう見たな{eom}",
-   "en": "",
+   "en": "Already looked at that book.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F869",
    "jp": "いつ見てもかわいいなあ{eom}",
-   "en": "",
+   "en": "Cute as ever, no matter how many times I look.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F878",
    "jp": "そこには何もない{eom}",
-   "en": "",
+   "en": "Nothing there.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F884",
    "jp": "まずはチューナーを探すことが先決だ{eom}",
-   "en": "",
+   "en": "First things first: I need to find a tuner.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F89B",
    "jp": "レースの申し込みをする前に{br}まゆみに電話しなきゃな{eom}",
-   "en": "",
+   "en": "Before I sign up for a race, I'd better give Mayumi a call.",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F8BC",
    "jp": "Ｈな本なんかないぞ{eom}",
-   "en": "",
+   "en": "There aren't any dirty magazines in here!",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F8C9",
    "jp": "Ｈなビデオなんかないってば！{eom}",
-   "en": "",
+   "en": "I said there aren't any dirty videos!",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F8DA",
    "jp": "こりゃまた　あったかーい{eom}",
-   "en": "",
+   "en": "Ahh, nice and toasty.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F8E9",
    "jp": "うーん　すずしーい{eom}",
-   "en": "",
+   "en": "Mmm, nice and cool.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F8F5",
    "jp": "あっ　ノミめっけた！{eom}",
-   "en": "",
+   "en": "Hey, I found a flea!",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F902",
    "jp": "ゲームでもすっかな{eom}",
-   "en": "",
+   "en": "Maybe I'll play a game.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F90E",
    "jp": "どれをしようかな{eom}",
-   "en": "",
+   "en": "Which one should I play?",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F919",
    "jp": "中華街でも行って来るかな{eom}",
-   "en": "",
+   "en": "Maybe I'll swing by Chinatown.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F92D",
    "jp": "港公園でも行って来るか{eom}",
-   "en": "",
+   "en": "Maybe I'll go to Harbor Park.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F940",
    "jp": "港タワーに行くか{eom}",
-   "en": "",
+   "en": "Guess I'll go to Harbor Tower.",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F94D",
    "jp": "球場でも行ってみるか{eom}",
-   "en": "",
+   "en": "Maybe I'll check out the ballpark.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F95D",
    "jp": "本屋に行って来るか{eom}",
-   "en": "",
+   "en": "Guess I'll go to the bookstore.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F96D",
    "jp": "床屋にでも行くか{eom}",
-   "en": "",
+   "en": "Maybe I'll get a haircut.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F97B",
    "jp": "茶店に茶でも飲みに行ってくるかな{eom}",
-   "en": "",
+   "en": "Maybe I'll go have some tea at the teahouse.",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F993",
    "jp": "マユミのとこへ遊びに行ってこようかな{eom}",
-   "en": "",
+   "en": "Maybe I'll go hang out at Mayumi's.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F9AA",
    "jp": "今日もいい天気だなあ{eom}",
-   "en": "",
+   "en": "Nice weather again today.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F9BB",
    "jp": "電話に・・・{eom}",
-   "en": "",
+   "en": "The phone...",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F9C6",
    "jp": "だれもでんわ！！{eom}",
-   "en": "",
+   "en": "Why'd it break up with me? Too many hang-ups!!",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F9D1",
    "jp": "なんちって{eom}",
-   "en": "",
+   "en": "Ba-dum-tss.",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F9D9",
    "jp": "ふとんがふっとんだ！{eom}",
-   "en": "",
+   "en": "The futon took off... it's a FLY-ton!",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00F9E6",
    "jp": "こんなこと言ってっから{br}大学落ちるのかなあ・・・{eom}",
-   "en": "",
+   "en": "Maybe this is why I failed my college exams...",
    "list": false,
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FA05",
    "jp": "そろそろ掃除しないとなあ{br}すげー　ほこり・・・{eom}",
-   "en": "",
+   "en": "I oughta clean up soon. Look at all this dust...",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FA21",
    "jp": "この辺の本は　あまり読まないから{br}ほこりをかぶってるな・・・{eom}",
-   "en": "",
+   "en": "I don't read the books around here much, so they're all dusty...",
    "list": false,
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FA45",
    "jp": "・・・教科書か{eom}",
-   "en": "",
+   "en": "...Textbooks, huh.",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FA52",
    "jp": "さーてと{br}今日はどの娘とデートしようかな？{eom}",
-   "en": "",
+   "en": "Now then... Which girl should I take on a date today?",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FA6D",
    "jp": "順子か真保か　それとも明子か・・・{br}く―――っ　もてる男はつれえなあ{eom}",
-   "en": "",
+   "en": "Junko, Maho, or maybe Akiko... Aaagh! Being this popular is rough!",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FA9C",
    "jp": "ぐふふふ　しょうがねえなあ{br}全員相手に　してやるか！{eom}",
-   "en": "",
+   "en": "Heh heh heh. Oh well, guess I'll just take 'em all on!",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FABD",
    "jp": "以上　エイプリールフールでした！！{eom}",
-   "en": "",
+   "en": "...April Fools'!!",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FAD3",
    "jp": "さみし―――――い！！！{eom}",
-   "en": "",
+   "en": "I'm so LONELYYYYY!!!",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FAE7",
    "jp": "この辺に時計があるといいなあ{eom}",
-   "en": "",
+   "en": "Sure would be nice to have a clock around here.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FAFB",
    "jp": "あっ　今日オレの誕生日だ{eom}",
-   "en": "",
+   "en": "Oh, today's my birthday.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FB0F",
    "jp": "とはいえ　誰がプレゼントくれるでもなし{eom}",
-   "en": "",
+   "en": "Not like anybody's gonna give me a present, though.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FB26",
    "jp": "とほほほほ・・・{eom}",
-   "en": "",
+   "en": "Boo hoo hoo...",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FB31",
    "jp": "あっ　１００円めっけ！{eom}",
-   "en": "",
+   "en": "Hey, I found 100 yen!",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FB40",
    "jp": "たかと思ったら　ゲームのコインか・・{br}つまんねえな{eom}",
-   "en": "",
+   "en": "...Or not. It's just an arcade token. Lame.",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FB5D",
    "jp": "今日はクリスマスイブか・・・{eom}",
-   "en": "",
+   "en": "Today's Christmas Eve, huh...",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FB70",
    "jp": "こいつに飾り付けでもしてみるか{eom}",
-   "en": "",
+   "en": "Maybe I'll try decorating this thing.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FB84",
    "jp": "・・・・・・・・・・・・・・・{br}今年もひとり・・・{eom}",
-   "en": "",
+   "en": "...............{br}Alone again this year...",
    "list": false,
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FBA2",
    "jp": "オロロ――――――ン{eom}",
-   "en": "",
+   "en": "Waaaaaaaaaah...",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FBB5",
    "jp": "あっ　今日はバレンタインデーか・・・{eom}",
-   "en": "",
+   "en": "Oh, today's Valentine's Day...",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FBCC",
    "jp": "誰かチョコレートくんねえかなあ・・・{eom}",
-   "en": "",
+   "en": "Wish somebody would give me chocolate...",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FBE2",
    "jp": "しょうがねーから自分で買いに行くか{eom}",
-   "en": "",
+   "en": "Guess I'll just have to go buy some myself.",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00FBFA",
    "jp": "オレも落ちぶれたもんだよなあ{eom}",
-   "en": "",
+   "en": "Man, how low I've sunk.",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

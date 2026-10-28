@@ -5,1091 +5,1091 @@
   {
    "id": "01088C",
    "jp": "あっ　女の子が倒れてる{eom}",
-   "en": "",
+   "en": "Whoa, a girl fell down.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01089D",
    "jp": "大丈夫？{eom}",
-   "en": "",
+   "en": "You okay?",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0108A7",
    "jp": "はい　ちょっと転んだだけですから{eom}",
-   "en": "",
+   "en": "Yes, I just tripped a little.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0108BB",
    "jp": "ひざから血が出てるよ{br}はい　ハンカチ{eom}",
-   "en": "",
+   "en": "Your knee's bleeding. Here, take my handkerchief.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0108D2",
    "jp": "どうもすいません{br}いいんですか　こんなかわいいハンカチ{br}花柄・・・？{eom}",
-   "en": "",
+   "en": "Thank you so much. Is it really okay? Such a cute handkerchief... Flowers...?",
    "list": false,
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0108F9",
    "jp": "あっそれね　えーっと　その　あっそうだ{br}アネキにプレゼントしようと思って{br}買ったやつなんだ{eom}",
-   "en": "",
+   "en": "Oh, that? Uh, well, it's, uh... Oh, right! I bought it to give to my big sister.",
    "list": false,
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01092B",
    "jp": "えっ　お姉さんに？{eom}",
-   "en": "",
+   "en": "Oh, for your sister?",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010938",
    "jp": "いいの　いいの　安物だから{eom}",
-   "en": "",
+   "en": "Don't worry about it. It was cheap.",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01094A",
    "jp": "でも・・・{br}これ洗って返します{eom}",
-   "en": "",
+   "en": "Still... I'll wash it and give it back.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01095E",
    "jp": "いいよ気にしないで{eom}",
-   "en": "",
+   "en": "Really, don't worry about it.",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01096B",
    "jp": "いえ　そうさせてください{br}そうしないと私の気がすみませんから{br}連絡先を教えていただけますか？{eom}",
-   "en": "",
+   "en": "No, please, let me. Otherwise I won't feel right. Could you tell me how to reach you?",
    "list": false,
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0109A2",
    "jp": "いいけど・・・{eom}",
-   "en": "",
+   "en": "Sure, I guess...",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0109AC",
    "jp": "どうもありがとうございました{br}ハンカチは必ずお返しします{eom}",
-   "en": "",
+   "en": "Thank you so much. I'll be sure to give the handkerchief back.",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0109CD",
    "jp": "いやー　かわいい娘だったなあ・・・{br}でも１０００円のハンカチで　どうこう{br}なるってもんじゃないか・・・{eom}",
-   "en": "",
+   "en": "Man, she was cute... But it's not like a 1,000-yen handkerchief is gonna lead anywhere...",
    "list": false,
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010A05",
    "jp": "はい　赤沢です{eom}",
-   "en": "",
+   "en": "Hello, Akazawa residence.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010A11",
    "jp": "あの　{c05}さんいらっしゃいますか{eom}",
-   "en": "",
+   "en": "Um, is {c05} there?",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010A23",
    "jp": "オレだけど{eom}",
-   "en": "",
+   "en": "Speaking.",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010A2B",
    "jp": "あの私　元町でハンカチをお借りした{eom}",
-   "en": "",
+   "en": "Um, I'm the girl who borrowed your handkerchief in Motomachi.",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010A43",
    "jp": "ああ　あのときの{eom}",
-   "en": "",
+   "en": "Oh, hey! From the other day!",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010A4E",
    "jp": "水上なえ　といいます{eom}",
-   "en": "",
+   "en": "My name is Nae Mizukami.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010A5D",
    "jp": "なえちゃんか　いい名前だね{eom}",
-   "en": "",
+   "en": "Nae, huh? That's a nice name.",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010A6F",
    "jp": "あのー　ハンカチお返ししたいんですが{br}今日　時間あります？{eom}",
-   "en": "",
+   "en": "Um... I'd like to return your handkerchief. Are you free today?",
    "list": false,
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010A94",
    "jp": "あるある　ヒマもてあましてたんだ{eom}",
-   "en": "",
+   "en": "Totally! I was bored out of my skull.",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010AA7",
    "jp": "じゃあ　１２時に港公園でいいですか？{eom}",
-   "en": "",
+   "en": "Then how about Harbor Park at 12 o'clock?",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010AC0",
    "jp": "うん　せっかくだから{br}昼メシいっしょに食わない？{eom}",
-   "en": "",
+   "en": "Sure. And while we're at it, wanna grab lunch together?",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010ADD",
    "jp": "いいですよ{eom}",
-   "en": "",
+   "en": "Okay.",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010AE5",
    "jp": "じゃ決まりだ{br}１２時に港公園で{eom}",
-   "en": "",
+   "en": "Then it's a date! Harbor Park at 12.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010AFC",
    "jp": "はい　それじゃ{eom}",
-   "en": "",
+   "en": "Okay, see you then.",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010B06",
    "jp": "うひょ―――{br}やった―――！{end}こうしちゃいられない{br}今　１０時か{br}床屋行ってからでも間に合うな{eom}",
-   "en": "",
+   "en": "Woo-hooooo! All riiight!{p}No time to waste... It's 10 now... I've got time to hit the barber first.",
    "list": false,
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010B46",
    "jp": "いらっしゃいませ{eom}",
-   "en": "",
+   "en": "Welcome!",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010B51",
    "jp": "今日デートだから　カッコよくして{eom}",
-   "en": "",
+   "en": "I've got a date today, so make me look cool.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010B66",
    "jp": "じゃあ　こちらへどうぞ{eom}",
-   "en": "",
+   "en": "Right this way, then.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010B74",
    "jp": "あー　ねむて――{eom}",
-   "en": "",
+   "en": "Ahh... so sleepy...",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010B81",
    "jp": "ん　ここは？{br}やべー　寝ちまった{br}もう１２時だ{eom}",
-   "en": "",
+   "en": "Huh? Where am I? Crap, I fell asleep! It's already 12!",
    "list": false,
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010B9D",
    "jp": "金ここに置いとくよ――{eom}",
-   "en": "",
+   "en": "I'll leave the money here!",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010BAF",
    "jp": "あっ　お客さーん{eom}",
-   "en": "",
+   "en": "Ah, sir! Wait!",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010BBB",
    "jp": "ゴメン　ゴメン{br}ちょっと車がこんでてさあ{br}１０分の遅刻だね{eom}",
-   "en": "",
+   "en": "Sorry, sorry! Traffic was a mess. Guess I'm ten minutes late, huh?",
    "list": false,
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010BDF",
    "jp": "あなた　だれですか？{eom}",
-   "en": "",
+   "en": "Who are you?",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010BEC",
    "jp": "えっ　何言ってんの{br}さては怒ってるんだ{br}１０分遅れたくらい許してよ{eom}",
-   "en": "",
+   "en": "Huh? What are you talking about? Oh, you're mad. C'mon, it was only ten minutes.",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010C16",
    "jp": "私あなたみたいな人　知りませんから{eom}",
-   "en": "",
+   "en": "I don't know anyone like you.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010C2D",
    "jp": "オレだよ　{c05}だよ{br}ハンカチ返すって約束したじゃないか{eom}",
-   "en": "",
+   "en": "It's me! {c05}! You promised to give back the handkerchief!",
    "list": false,
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010C4D",
    "jp": "{c05}さんから頼まれたんですね{br}ひどい・・・{eom}",
-   "en": "",
+   "en": "{c05} asked you to come instead, didn't he? That's awful...",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010C65",
    "jp": "オレが　{c05}だよ{br}変なこと言うなよ{eom}",
-   "en": "",
+   "en": "I AM {c05}! Quit saying weird stuff!",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010C7A",
    "jp": "じゃ　ハンカチ返します{br}{c05}さんに渡しといてください{br}さよなら{eom}",
-   "en": "",
+   "en": "Then here's the handkerchief. Please give it to {c05}. Goodbye.",
    "list": false,
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010C9D",
    "jp": "あっ・・・{br}なんなんだよ　いったい{br}１０分遅れただけじゃねえかよ！{end}くそ――　ムカつくぜ{eom}",
-   "en": "",
+   "en": "Ah... What the heck was that? I was only ten minutes late!{p}Dammit... That ticks me off.",
    "list": false,
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010CD1",
    "jp": "ただいまー{eom}",
-   "en": "",
+   "en": "I'm home!",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010CD9",
    "jp": "キャ―――！！{eom}",
-   "en": "",
+   "en": "EEEEEK!!",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010CE6",
    "jp": "何がキャーだよ{br}いつも　下着姿でウロウロしてるくせに{eom}",
-   "en": "",
+   "en": "What's with the \"eek\"? You walk around in your underwear all the time.",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010D07",
    "jp": "どなたですかな{eom}",
-   "en": "",
+   "en": "And who might you be?",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010D11",
    "jp": "何いってんだよ{eom}",
-   "en": "",
+   "en": "What are you talking about?",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010D1C",
    "jp": "そいつチカンよ！{br}私がおフロ入ってるとこ　のぞいたんだから{eom}",
-   "en": "",
+   "en": "He's a pervert! He peeked at me in the bath!",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010D3E",
    "jp": "それは　本当か！{eom}",
-   "en": "",
+   "en": "Is that true?!",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010D4B",
    "jp": "わっ！　バカ！{br}何言ってんだよ！{eom}",
-   "en": "",
+   "en": "Wha?! You idiot! What are you saying?!",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010D60",
    "jp": "貴様！　そこになおれっ！！{eom}",
-   "en": "",
+   "en": "You scoundrel! Stand still and face me!!",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010D72",
    "jp": "オレだよ　オレ！{br}{c05}だよっ！{eom}",
-   "en": "",
+   "en": "It's me, me! {c05}!",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010D83",
    "jp": "ふざけるな！！{eom}",
-   "en": "",
+   "en": "Don't you mock me!!",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010D8D",
    "jp": "ヒエ―――――――ッ！！！{eom}",
-   "en": "",
+   "en": "YIIIIIIIIIIKES!!!",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010DA4",
    "jp": "どうしたってんだよ{br}自分の子供がわかんねえなんて・・・{eom}",
-   "en": "",
+   "en": "What is going on? My own dad doesn't recognize me...",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010DC6",
    "jp": "おい　ちょっと金貸してくんねえか{eom}",
-   "en": "",
+   "en": "Hey, could you lend me some money?",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010DDB",
    "jp": "なんだこの野郎　オレにたかってんのか{br}いい根性してるじゃねえか{br}今日のオレはきげんが悪いぜ{eom}",
-   "en": "",
+   "en": "What the--? You trying to shake me down? You've got some nerve. I'm in a lousy mood today.",
    "list": false,
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010E12",
    "jp": "何言ってんだよ{br}貸してくれって言ってるだけだろ{eom}",
-   "en": "",
+   "en": "What's your problem? I'm just asking you to lend me some.",
    "list": false,
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010E30",
    "jp": "うりゃ――あああ・・・{eom}",
-   "en": "",
+   "en": "Hyaaaaaaah...",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010E40",
    "jp": "ひええええええ{eom}",
-   "en": "",
+   "en": "Yaaaaaargh!",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010E4A",
    "jp": "まったく　ついてねえぜ{end}あー　ションベンしてえ{eom}",
-   "en": "",
+   "en": "Man, I can't catch a break.{p}Ugh... I gotta take a leak.",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010E65",
    "jp": "あー　すっきりした{eom}",
-   "en": "",
+   "en": "Ahh, much better.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010E71",
    "jp": "ん！？{end}こ　この顔は！{br}だれだ！？{br}オレの顔じゃねえ・・・{eom}",
-   "en": "",
+   "en": "Huh?!{p}Th-this face! Who is that?! That's not my face...",
    "list": false,
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010E94",
    "jp": "・・・・・・・・・・{eom}",
-   "en": "",
+   "en": "..........",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010EA1",
    "jp": "いったいどうなってんだ？{br}オレが別人になってる・・・{eom}",
-   "en": "",
+   "en": "What in the world is going on? I've turned into somebody else...",
    "list": false,
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010EC0",
    "jp": "おい！{br}何やってんだ！{eom}",
-   "en": "",
+   "en": "Hey! What are you doing?!",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010ECF",
    "jp": "へ？{eom}",
-   "en": "",
+   "en": "Huh?",
    "list": false,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010ED4",
    "jp": "こんなところで何やってるのか聞いてるんだ{eom}",
-   "en": "",
+   "en": "I'm asking what you're doing in a place like this.",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010EED",
    "jp": "い　いや　その{br}オレが　オレじゃなくなってて・・・{br}あんた　だれ？{eom}",
-   "en": "",
+   "en": "W-well, uh, I'm... I'm not me anymore... Who are you?",
    "list": false,
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010F11",
    "jp": "私がわからないのか{br}君の上官のメンフィスだよ{br}マーシー！　記憶がないのか！？{eom}",
-   "en": "",
+   "en": "You don't recognize me? It's me, your commander, Memphis! Marcy! Have you lost your memory?!",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010F40",
    "jp": "上官？　マーシー？{eom}",
-   "en": "",
+   "en": "Commander? Marcy?",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010F4E",
    "jp": "ああ　なんてことだ{br}いいか？　お前の名前はマーシー{br}我々と地球の調査に来た　マルク星人だ{eom}",
-   "en": "",
+   "en": "Oh, this is terrible. Listen. Your name is Marcy. You're a Markian, here with us to study the Earth!",
    "list": false,
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010F89",
    "jp": "？？？？{eom}",
-   "en": "",
+   "en": "????",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010F90",
    "jp": "我々は自由に　その姿を変えられる{br}だから地球人に変装して{br}おのおの調査してたんじゃないか！{eom}",
-   "en": "",
+   "en": "We can change our appearance at will. That's why we've each been disguised as Earthlings, doing our research!",
    "list": false,
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010FCD",
    "jp": "オ　オレが宇宙人！？{br}このオレが・・・{br}そんなバカな！？{eom}",
-   "en": "",
+   "en": "M-me, an alien?! Me...?! No way!",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "010FEF",
    "jp": "なーんちゃって　ドッキリＴＶでーす{br}まんまと引っかかりましたね{br}マルク星人なんて　いるわけないでしょう{eom}",
-   "en": "",
+   "en": "Just kidding! It's Candid Camera TV! You fell for it hook, line and sinker! There's no such thing as Markians!",
    "list": false,
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011028",
    "jp": "まぎらわしいこと　すんじゃねえー！！！{eom}",
-   "en": "",
+   "en": "Don't screw with me like that!!!",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01103E",
    "jp": "ゴメンなさ――い！{eom}",
-   "en": "",
+   "en": "So sorryyyy!",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01104C",
    "jp": "ったくどうなってんだよ　いったい・・・{eom}",
-   "en": "",
+   "en": "What the heck is going on here...",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011062",
    "jp": "アラ　光一じゃないの{br}こんなところで何してんの{eom}",
-   "en": "",
+   "en": "Well, if it isn't Koichi. What are you doing here?",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01107F",
    "jp": "また来たか　今度は何だ？{eom}",
-   "en": "",
+   "en": "Oh great, another one. Now what?",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011092",
    "jp": "（でも　美人だなあ・・・）{eom}",
-   "en": "",
+   "en": "(She sure is pretty, though...)",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0110A4",
    "jp": "何ブツブツ言ってんの{br}ちょうど良かったわ　ヒマなんでしょ{br}買い物につき合ってもらうわよ{eom}",
-   "en": "",
+   "en": "What are you mumbling about? Good timing. You're not doing anything, right? You're coming shopping with me.",
    "list": false,
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0110D8",
    "jp": "ちょ　ちょっと・・・{eom}",
-   "en": "",
+   "en": "H-hey, wait...",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0110E5",
    "jp": "さあ　買い物も終わったし{br}ご飯食べに行きましょう{eom}",
-   "en": "",
+   "en": "There, shopping's done. Let's go get something to eat.",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011106",
    "jp": "あ　あのオレ　ごちそうするよ{eom}",
-   "en": "",
+   "en": "Uh, um, I'll treat.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011117",
    "jp": "何言ってんのよ{br}光一が出したことなんか　ないくせに{eom}",
-   "en": "",
+   "en": "What are you talking about? You've never paid for anything in your life, Koichi.",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011138",
    "jp": "・・・・・・・・・・{br}（うーん　推理すると　この女の人は{br}オレのことを　だれかと間違えてるんだな）{end}（そのだれかの顔に今オレはなっている・・{br}それにしても　こんなキレイなひとに{br}いつもおごらせてるなんて　ひでえ奴だな）{eom}",
-   "en": "",
+   "en": "..........{br}(Hmm... If I put two and two together, this lady thinks I'm somebody else.){p}(And right now I've got that somebody's face... Still, making a beautiful lady like this pay for everything? What a jerk.)",
    "list": false,
    "max": 122,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0111B2",
    "jp": "そろそろ帰りましょうか{eom}",
-   "en": "",
+   "en": "Shall we head home?",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0111C1",
    "jp": "えっ？　帰るってどこに？{eom}",
-   "en": "",
+   "en": "Huh? Home? Where?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0111D1",
    "jp": "私達の家に決まってるじゃない{br}どうしたの光ちゃん　今日変よ{eom}",
-   "en": "",
+   "en": "Our house, of course. What's wrong with you, Koichi? You're acting weird today.",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0111F9",
    "jp": "（ニャロウ！　こんなキレイな人と{br}いっしょに住んでいやがんのか{br}なんてうらやま・・　いやムカつく奴だ）{eom}",
-   "en": "",
+   "en": "(Grrr! He lives with a beautiful lady like this?! How envi-- I mean, what a jerk!)",
    "list": false,
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011232",
    "jp": "行きましょう{eom}",
-   "en": "",
+   "en": "Let's go.",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01123C",
    "jp": "い　いや　ちょっと待った　オレ・・・{eom}",
-   "en": "",
+   "en": "N-no, hold on a sec, I...",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011252",
    "jp": "（表札には「片品」ってかいてあったけど{br}彼女の名前なのかなあ・・・）{eom}",
-   "en": "",
+   "en": "(The nameplate said \"Katashina\"... Is that her name?)",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01127F",
    "jp": "ただいま――{eom}",
-   "en": "",
+   "en": "I'm home!",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01128A",
    "jp": "キャッ　光ちゃんが２人！{eom}",
-   "en": "",
+   "en": "Eek! There are two Koichis!",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01129B",
    "jp": "てめー　人に化けて何やってんだ！！{eom}",
-   "en": "",
+   "en": "You jerk! What are you doing, pretending to be me?!",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0112B2",
    "jp": "いや　違う{br}オレ何が何だか　さっぱり・・・{eom}",
-   "en": "",
+   "en": "N-no, it's not like that! I have no idea what's going on...",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0112CD",
    "jp": "なんだお前　気づいてないのか{eom}",
-   "en": "",
+   "en": "What, you still haven't figured it out?",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0112E0",
    "jp": "どういうこと？{eom}",
-   "en": "",
+   "en": "What do you mean?",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0112EA",
    "jp": "さっき　床屋のとみえから電話があって{br}客をオレの顔にしたっていうんだよ{end}あいつ　特殊メイクにこっててさ{br}だれかにやりたくって{br}しょうがなかったらしいんだ{end}そしたら　つごうよくマヌケな客が{br}気持ちよさそうに寝てたから{br}つい　やっちまったんだと{end}オレの写真が手元にあったから{br}オレの顔にしたらしいんだ{end}もちろん　客が起きて気づいたら{br}タネあかしを　するつもりだったそうだけど{end}その客　起きたかと思ったら　カガミも見ずに{br}走ってどっか行っちまったんだと{br}まさかそいつが　うちに来てるとはねえ・・{eom}",
-   "en": "",
+   "en": "Tomie at the barbershop just called. Said she made one of her customers look like me.{p}She's really into special-effects makeup, see. She was dying to try it out on somebody.{p}Then this dope of a customer conveniently fell sound asleep in her chair, so she just went for it.{p}She had a photo of me handy, so she gave him my face.{p}Of course, she was gonna tell him once he woke up and noticed.{p}But the guy woke up, ran off without even looking in the mirror... Who'd have thought he'd end up at our place...",
    "list": false,
    "max": 279,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011401",
    "jp": "そうだったのか・・・{eom}",
-   "en": "",
+   "en": "So that's what happened...",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01140E",
    "jp": "あっ　なえちゃん{end}おいどうしてくれるんだ　てめーのせいで{br}なえちゃんにフラれちゃったぞ{eom}",
-   "en": "",
+   "en": "Oh no, Nae...{p}Hey, what are you gonna do about this?! Thanks to you, Nae dumped me!",
    "list": false,
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01143D",
    "jp": "知らねーよ　オレには関係ないだろ{br}やったのは　とみえだ{end}それにお前　今日オレのダチ殴っただろう{br}オレに金借りようとしたら{br}いきなり殴られたって言ってたぞ{eom}",
-   "en": "",
+   "en": "How should I know? It's got nothing to do with me. Tomie's the one who did it.{p}Besides, you slugged my buddy today, didn't you? He said he asked you for a loan and you just hauled off and hit him.",
    "list": false,
    "max": 91,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011498",
    "jp": "ああ　あれか{br}あれは　あいつが悪い{br}いきなり　金貸せなんて言うから{eom}",
-   "en": "",
+   "en": "Oh, that. That was his fault. He came at me out of nowhere, demanding money.",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0114C0",
    "jp": "まあ　お互い様ってとこだな{br}洗面所貸してやるからメイク落としたら{br}とっとと出てけ{eom}",
-   "en": "",
+   "en": "Well, I guess we're even. I'll let you use the washroom. Get that makeup off and get out.",
    "list": false,
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0114F3",
    "jp": "言われなくたって出ていかあ{eom}",
-   "en": "",
+   "en": "You don't have to tell me twice.",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011505",
    "jp": "フー　さっぱりした{br}やっと自分の顔にもどったぜ{eom}",
-   "en": "",
+   "en": "Whew, that's better. I've finally got my own face back.",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011522",
    "jp": "ねーちゃん　そいつにタオル貸してやれ{eom}",
-   "en": "",
+   "en": "Sis, lend this guy a towel.",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011538",
    "jp": "ねーちゃん！？{br}おい　この人お前のねーちゃんなのか！{eom}",
-   "en": "",
+   "en": "Sis?! Hey, this lady's your sister?!",
    "list": false,
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011557",
    "jp": "ああ　そうだ{br}ははあ　てめえ勘違いして{br}変なことしようと思ってたな{eom}",
-   "en": "",
+   "en": "Yeah, that's right. Aha... You got the wrong idea and were planning something funny, weren't you?",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "01157F",
    "jp": "そんなこと思ってねえけど・・・{br}そうか　兄弟だったのか{br}うんうん　そうだろ{eom}",
-   "en": "",
+   "en": "I wasn't planning anything... So you're brother and sister. Yeah, yeah, I figured.",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0115AA",
    "jp": "お前さあ　バカじゃないの？{br}兄弟かそうじゃないかぐらい{br}会話でわかんだろ{eom}",
-   "en": "",
+   "en": "Are you stupid or something? You can tell if people are siblings just by how they talk.",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0115D6",
    "jp": "へえ　あなたってそんな顔だったの{br}ステキよ{br}名前は何ていうの？{eom}",
-   "en": "",
+   "en": "Oh my, so that's what you really look like. You're cute. What's your name?",
    "list": false,
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0115FC",
    "jp": "{c05}です{eom}",
-   "en": "",
+   "en": "I'm {c05}.",
    "list": false,
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011602",
    "jp": "そう　また遊びに来てね{eom}",
-   "en": "",
+   "en": "Well, come visit again sometime.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "011612",
    "jp": "はい　また来ます{eom}",
-   "en": "",
+   "en": "I will!",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
