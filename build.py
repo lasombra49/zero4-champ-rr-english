@@ -9,6 +9,7 @@ Relocation: every message table (pointer list, plus group table for scenes, plus
 into the expanded banks $40-$5F (file 0x200000-0x2FFFFF); each code/event reference in the table's `src` gets the
 new address. Writes build/writes.json (every range written) for romdiff.py."""
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -17,6 +18,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import check_rom  # noqa: E402
 import inventory  # noqa: E402
+import textfit  # noqa: E402
 from tbl import Table  # noqa: E402
 
 ORIG = ROOT / "rom" / "Zero 4 Champ RR (Japan) (Rev 1).sfc"
@@ -52,7 +54,10 @@ def cpu(o):
 def load_script():
     segs = {}
     for f in sorted((ROOT / "script").glob("*.json")):
-        for s in json.loads(f.read_text(encoding="utf-8"))["segments"]:
+        d = json.loads(f.read_text(encoding="utf-8"))
+        prof, _ = textfit.profile(d["table"], d["kind"], d["segments"])
+        for s in d["segments"]:
+            s["_prof"] = prof
             segs[int(s["id"], 16)] = s
     return segs
 
@@ -60,21 +65,25 @@ def load_script():
 def text_for(s, mode):
     if mode == "marker":
         return marker(s)
-    if mode in ("jp", "identity"):
+    if mode in ("jp", "identity") or not s.get("en"):
         return s["jp"]
-    return s["en"] if s.get("en") else s["jp"]
+    text, probs = textfit.fit_segment(s, s["_prof"])
+    if probs:
+        print(f"warning {s['id']}: " + "; ".join(probs))
+    return text
 
 
 def marker(s):
-    """Id marker that keeps the segment's control structure: [id] then the original terminator tokens."""
+    """Id marker that keeps the segment's control structure: the id (hex digits draw with the English font), the
+    original splice codes in order (callbacks may consume state per call), then the original terminator."""
     jp = s["jp"]
     tail = ""
     for t in ("{eom}", "{end}", "{br}"):
         if jp.endswith(t):
             tail = t
             break
-    head = "".join(tok for tok in ("{c05}",) if jp.startswith(tok))
-    return f"{head}#{s['id']}" + tail
+    ctrl = "".join(re.findall(r"\{c0[567]\}", jp))
+    return f"{s['id']}{ctrl}{tail}"
 
 
 def build(mode):
