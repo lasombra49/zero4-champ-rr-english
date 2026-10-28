@@ -5,236 +5,236 @@
   {
    "id": "052AD4",
    "jp": "教習所に行くか{eom}",
-   "en": "",
+   "en": "Guess I'll go to driving school.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052AE2",
    "jp": "今日は実地だな{eom}",
-   "en": "",
+   "en": "Today's a driving lesson.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052AF0",
    "jp": "今日は学科のテストか{eom}",
-   "en": "",
+   "en": "Today's the written test, huh.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052B01",
    "jp": "おはようございます{br}今日は実地教習ですね{br}３番の車に行って下さい{eom}",
-   "en": "",
+   "en": "Good morning. You have a driving lesson today. Please go to car number 3.",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052B2E",
    "jp": "おはようございます{br}今日は学科のテストがあります{br}教室の方でお待ち下さい{eom}",
-   "en": "",
+   "en": "Good morning. You have a written test today. Please wait in the classroom.",
    "list": false,
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052B5E",
    "jp": "やっぱ　やめとこ{eom}",
-   "en": "",
+   "en": "Nah, forget it.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052B69",
    "jp": "よろしくお願いします{eom}",
-   "en": "",
+   "en": "Nice to meet you. I'm in your hands.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052B77",
    "jp": "はいよろしく{eom}",
-   "en": "",
+   "en": "Likewise.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052B80",
    "jp": "今日は車を操作する練習をします{br}私の言うとおりに操作してみなさい{eom}",
-   "en": "",
+   "en": "Today we'll practice operating the car. Do exactly as I say.",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052BAE",
    "jp": "はい{eom}",
-   "en": "",
+   "en": "Yes, sir.",
    "list": false,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052BB3",
    "jp": "じゃあまずクラッチを切って１速に入れて{eom}",
-   "en": "",
+   "en": "All right, first push in the clutch and shift into 1st.",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052BCC",
    "jp": "じゃあ今日はここまでにしましょう{eom}",
-   "en": "",
+   "en": "All right, let's stop here for today.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052BE1",
    "jp": "うまくなりましたね{br}次は学科のテストですよ{eom}",
-   "en": "",
+   "en": "You've gotten good. Next is the written test.",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052BFC",
    "jp": "はい{eom}",
-   "en": "",
+   "en": "Yes, sir.",
    "list": false,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052C01",
    "jp": "でもちょっとそれじゃあ次の段階に{br}進めるわけには行きませんね{br}もう一度同じ練習をしましょう{eom}",
-   "en": "",
+   "en": "Hmm, I can't let you move on to the next stage like that. Let's repeat the same lesson.",
    "list": false,
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052C3B",
    "jp": "ゲッ　ショーック！！{eom}",
-   "en": "",
+   "en": "Gah... What a SHOCK!!",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052C48",
    "jp": "みなさん{sp2}今日は学科のテストを行います{br}今までに学んだことの成果を発揮して{br}ください{end}９０点以上の方は合格です{br}免許を取ることができます{br}では始めてください{eom}",
-   "en": "",
+   "en": "Everyone, today we'll have the written test. Show us what you've learned so far.{p}Anyone who scores 90 or more passes and can get a license. You may begin.",
    "list": false,
    "max": 103,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052CAF",
    "jp": "はい{sp2}そこまで{eom}",
-   "en": "",
+   "en": "All right, time's up.",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052CB9",
    "jp": "９０点以上の方は合格です{eom}",
-   "en": "",
+   "en": "Those who scored 90 or more have passed.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052CCE",
    "jp": "やったぜ！{eom}",
-   "en": "",
+   "en": "All right!",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052CD6",
    "jp": "残念ながら９０点に達しなかった方は{br}もう一度学科テストを受けてもらいます{br}今度こそがんばってください{eom}",
-   "en": "",
+   "en": "Those who didn't reach 90 will have to take the written test again. Do better next time.",
    "list": false,
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052D17",
    "jp": "クソー　今度こそ合格してやる{eom}",
-   "en": "",
+   "en": "Dammit! I'll pass for sure next time.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052D2C",
    "jp": "{c05}さんは　{c06}点です{eom}",
-   "en": "",
+   "en": "{c05}: {c06} points.",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052D39",
    "jp": "おめでとうございます{br}きょうでおわりです{br}よかったですね{eom}",
-   "en": "",
+   "en": "Congratulations. Today's your last day. Well done!",
    "list": false,
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052D58",
    "jp": "どうもありがとう{eom}",
-   "en": "",
+   "en": "Thank you very much!",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "052D63",
    "jp": "{c05}は免許試験場でのテストにも{br}合格し念願の運転免許を手に入れた{eom}",
-   "en": "",
+   "en": "{c05} passed the test at the licensing center, too, and got the driver's license he'd dreamed of.",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

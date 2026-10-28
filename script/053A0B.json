@@ -5,29 +5,29 @@
   {
    "id": "053A13",
    "jp": "本番にそなえて車の整備をしとこう{eom}",
-   "en": "",
+   "en": "Better get the car ready for the big day.",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "053A2B",
    "jp": "これでよしと{br}明日は　がんばるぞ！{eom}",
-   "en": "",
+   "en": "There we go. Tomorrow, I'm giving it my all!",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "053A41",
    "jp": "さてと　そろそろ行くか！{eom}",
-   "en": "",
+   "en": "All right, time to go!",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

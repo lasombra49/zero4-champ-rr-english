@@ -5,20 +5,20 @@
   {
    "id": "053AB2",
    "jp": "車を見てこようかな{eom}",
-   "en": "",
+   "en": "Maybe I'll go look at cars.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "053AC0",
    "jp": "やっぱ　やめとこ{eom}",
-   "en": "",
+   "en": "Nah, forget it.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
