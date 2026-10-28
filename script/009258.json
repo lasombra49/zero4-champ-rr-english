@@ -5,101 +5,101 @@
   {
    "id": "00926E",
    "jp": "実行するファイルを選んでください{end}",
-   "en": "",
+   "en": "Select a file.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "009283",
    "jp": "セーブですか？　ロードですか？{end}",
-   "en": "",
+   "en": "Save or load?",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "009294",
    "jp": "{c05}さん　セーブするファイルを{br}選んでください{end}",
-   "en": "",
+   "en": "{c05}, choose a file to save to.",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0092AD",
    "jp": "{c05}さん　{c05}に{br}セーブしますか？{end}",
-   "en": "",
+   "en": "{c05}, save to {c05}?",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0092BE",
    "jp": "{c05}さん　{c05}さんの{br}ファイルに上書きしていいですか？{end}",
-   "en": "",
+   "en": "{c05}, overwrite {c05}'s file?",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0092DB",
    "jp": "セーブしました{end}",
-   "en": "",
+   "en": "Saved.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0092E4",
    "jp": "{c05}さん　ロードするファイルを{br}選んでください{end}",
-   "en": "",
+   "en": "{c05}, choose a file to load.",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0092FD",
    "jp": "{c05}さんのデータをロードします{br}いいですか？{end}",
-   "en": "",
+   "en": "Load {c05}'s data. Okay?",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "009314",
    "jp": "ロードできるファイルがありません{br}最初からやり直しますか？{end}",
-   "en": "",
+   "en": "There are no files to load.{br}Start a new game?",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "009336",
    "jp": "そのファイルにはデータがありません{br}最初からやり直しますか？{end}",
-   "en": "",
+   "en": "That file has no data.{br}Start a new game?",
    "list": false,
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "009359",
    "jp": "最初からやり直します{br}いいですね？{end}",
-   "en": "",
+   "en": "Starting a new game.{br}Okay?",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

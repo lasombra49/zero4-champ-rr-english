@@ -143,7 +143,7 @@ def fit_segment(seg, prof):
     en = seg["en"]
     if seg["list"]:
         limit = max(jp_line_w(seg["jp"][: -len(term)] if term else seg["jp"]), 24)
-        limit = prof.get("item_px", limit)
+        limit = max(limit, prof.get("item_px", 0))  # windows.json widens an item's limit, never narrows it
         w = text_w(en)
         probs = [f"list item {w}px > {limit}px"] if w > limit else []
         if "{br}" in en or "{p}" in en:

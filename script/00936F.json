@@ -5,65 +5,65 @@
   {
    "id": "00938D",
    "jp": "実行{br}",
-   "en": "",
+   "en": "Run",
    "list": true,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "009392",
    "jp": "削除{br}",
-   "en": "",
+   "en": "Delete",
    "list": true,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "009397",
    "jp": "セーブ{br}",
-   "en": "",
+   "en": "Save",
    "list": true,
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00939B",
    "jp": "ロード{br}",
-   "en": "",
+   "en": "Load",
    "list": true,
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00939F",
    "jp": "ファイル１{c05}{br}",
-   "en": "",
+   "en": "File 1{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0093A6",
    "jp": "ファイル２{c05}{br}",
-   "en": "",
+   "en": "File 2{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0093AD",
    "jp": "ファイル３{c05}{br}",
-   "en": "",
+   "en": "File 3{c05}",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0093B4",
@@ -77,65 +77,65 @@
   {
    "id": "0093BB",
    "jp": "日目{br}",
-   "en": "",
+   "en": "days",
    "list": true,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0093C0",
    "jp": "データ　無し{br}",
-   "en": "",
+   "en": "No Data",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0093C8",
    "jp": "　最初から　{br}",
-   "en": "",
+   "en": "New Game",
    "list": true,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0093D1",
    "jp": "消去{br}",
-   "en": "",
+   "en": "Erase",
    "list": true,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0093D6",
    "jp": "書き込み{br}",
-   "en": "",
+   "en": "Write",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0093DD",
    "jp": "読み込み{br}",
-   "en": "",
+   "en": "Read",
    "list": true,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0093E4",
    "jp": "複写{br}",
-   "en": "",
+   "en": "Copy",
    "list": true,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
