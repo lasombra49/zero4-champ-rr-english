@@ -5,515 +5,515 @@
   {
    "id": "00E0F8",
    "jp": "あの　ちょっと・・・{eom}",
-   "en": "",
+   "en": "Um, excuse me...",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E105",
    "jp": "はい{eom}",
-   "en": "",
+   "en": "Yes?",
    "list": false,
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E10A",
    "jp": "あのさ　オレ{c05}っていうんだけど{br}ちょっと話しない？{eom}",
-   "en": "",
+   "en": "Hey, so, my name's {c05}. Wanna talk for a bit?",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E127",
    "jp": "あなたどういう神経してるの？{br}私　今バイト中なのよ{eom}",
-   "en": "",
+   "en": "Are you for real? I'm at work right now.",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E148",
    "jp": "まあまあ　気にしない　気にしない{eom}",
-   "en": "",
+   "en": "Aw, c'mon, don't worry about it.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E15D",
    "jp": "お客さんとしてなら　お話し聞きますけど？{eom}",
-   "en": "",
+   "en": "I'll talk to you if you're a customer.",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E177",
    "jp": "そう　オレ客なんだ{eom}",
-   "en": "",
+   "en": "Yeah, I'm a customer.",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E184",
    "jp": "はいはい　じゃあお客様何をお求めでしょう{eom}",
-   "en": "",
+   "en": "Fine, fine. What can I get for you, sir?",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E19F",
    "jp": "ロングヘアーの美しいあなたを・・・{eom}",
-   "en": "",
+   "en": "A lovely long-haired girl like you...",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E1B4",
    "jp": "キャハハハ　何いってんの　バッカみたい{br}私いそがしいんだからね{br}用がないなら帰って{eom}",
-   "en": "",
+   "en": "Ahahaha! What are you saying? You're such a goof. Look, I'm busy. If you don't need anything, go home.",
    "list": false,
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E1E4",
    "jp": "うそうそ　何か買うからさ{br}名前教えてよ{eom}",
-   "en": "",
+   "en": "Kidding, kidding! I'll buy something. Tell me your name.",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E1FF",
    "jp": "ヒロコよ{br}教えたんだから何か買ってよね{eom}",
-   "en": "",
+   "en": "It's Hiroko. Now I told you, so buy something.",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E218",
    "jp": "よお　ヒロコ　デートしようぜ{eom}",
-   "en": "",
+   "en": "Yo, Hiroko. Let's go on a date.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E229",
    "jp": "なに言ってんのよ　{br}私バイト中なんだから　帰ってよ{eom}",
-   "en": "",
+   "en": "What are you talking about? I'm working. Go home.",
    "list": false,
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E249",
    "jp": "あっ　お客に対してそういうこと言うわけ{br}店長　ここのバイトたいど悪いよー！{eom}",
-   "en": "",
+   "en": "Oh, so that's how you talk to customers? Hey, manager! Your staff here has a bad attitude!",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E277",
    "jp": "ちょっと　やめてよ{br}お客だっていうのなら何か買ってよね{eom}",
-   "en": "",
+   "en": "Hey, cut it out! If you're a customer, then buy something.",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E298",
    "jp": "アラ　{c05}君{end}ゴメンね　彼女まだ帰って来ないのよ{br}もうすぐ帰って来ると思うから{br}もう少し待ってて{eom}",
-   "en": "",
+   "en": "Oh, {c05}.{p}Sorry, she isn't back yet. She should be back any minute, so wait a little longer.",
    "list": false,
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E2D5",
    "jp": "よろしくたのむぜ{eom}",
-   "en": "",
+   "en": "Thanks, I'm counting on you.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E2E0",
    "jp": "おい　ヒロコ{br}いいかげん　デートくらいしてくれても{br}いいんじゃねえか？{eom}",
-   "en": "",
+   "en": "Hey, Hiroko. Don't you think it's about time you went on just one date with me?",
    "list": false,
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E306",
    "jp": "そうね　あなたうちの店で{br}いろいろ買ってくれたし{br}デートしてあげたいんだけど・・・{eom}",
-   "en": "",
+   "en": "Well, you have bought a lot of stuff at our store... I'd like to go on a date with you, but...",
    "list": false,
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E334",
    "jp": "だけど？{eom}",
-   "en": "",
+   "en": "But?",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E33B",
    "jp": "私　彼氏いるの{eom}",
-   "en": "",
+   "en": "I have a boyfriend.",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E348",
    "jp": "な　なんだって――っ！！{br}そんなこと　ひとことも{br}言ってなかったじゃねえか！{eom}",
-   "en": "",
+   "en": "Wh-WHAAAAT?! You never said a single word about that!",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E374",
    "jp": "ゴメンね{br}何度も言おうと思ったんだけど{br}言い出せなくて{eom}",
-   "en": "",
+   "en": "I'm sorry. I kept meaning to tell you, but I couldn't bring myself to.",
    "list": false,
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E398",
    "jp": "オロロ――ン{br}オレ　いったい何のために　今まで・・・{eom}",
-   "en": "",
+   "en": "Waaaaah... Then what was all of this even for...",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E3B9",
    "jp": "そのかわり　私の友達紹介するわ{eom}",
-   "en": "",
+   "en": "Tell you what. I'll introduce you to a friend of mine.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E3D0",
    "jp": "友達？{br}かわいい娘か？{eom}",
-   "en": "",
+   "en": "A friend? Is she cute?",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E3E1",
    "jp": "すっごくかわいい娘よ　リツコっていうの{eom}",
-   "en": "",
+   "en": "She's super cute. Her name's Ritsuko.",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E3F8",
    "jp": "ほんとか？　絶対だな！{eom}",
-   "en": "",
+   "en": "For real? You promise?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E408",
    "jp": "本当よ{br}ただし　彼女今アメリカに行ってるのよ{br}だから　帰りしだい連絡するわ{eom}",
-   "en": "",
+   "en": "It's true. But she's in America right now. I'll call you as soon as she gets back.",
    "list": false,
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E439",
    "jp": "じゃあ　オレの電話番号教えとくよ{br}絶対電話くれよ　絶対だからな{eom}",
-   "en": "",
+   "en": "Then I'll give you my phone number. Call me for sure. I mean it!",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E466",
    "jp": "わかったわよ{br}まったく　げんきんなんだから・・・{eom}",
-   "en": "",
+   "en": "Okay, okay. Honestly, you're so shameless...",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E481",
    "jp": "ヒロコちゃん！{eom}",
-   "en": "",
+   "en": "Hiroko!",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E48B",
    "jp": "あら　{c05}君{eom}",
-   "en": "",
+   "en": "Oh, {c05}.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E494",
    "jp": "今度の休み　ヒマ？{eom}",
-   "en": "",
+   "en": "You free this weekend?",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E4A3",
    "jp": "ヒマじゃないわ　彼とデート{eom}",
-   "en": "",
+   "en": "Nope. Date with my boyfriend.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E4B4",
    "jp": "な　なにい！！{br}ヒロコちゃん　彼氏いんの？{eom}",
-   "en": "",
+   "en": "Wh-WHAT?! Hiroko, you've got a boyfriend?",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E4CE",
    "jp": "言わなかったっけ？{eom}",
-   "en": "",
+   "en": "Didn't I tell you?",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E4DB",
    "jp": "聞いてないよ――{eom}",
-   "en": "",
+   "en": "You did NOT!",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E4E9",
    "jp": "古いわねえ{eom}",
-   "en": "",
+   "en": "How old-fashioned.",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E4F2",
    "jp": "もうだめだ・・・{br}オレは希望を失った・・・・・{eom}",
-   "en": "",
+   "en": "It's over... I've lost all hope...",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E50F",
    "jp": "そんなにガッカリしないでよ{eom}",
-   "en": "",
+   "en": "Don't be so disappointed.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E51F",
    "jp": "これがガッカリせずにいられますかってんだ{br}あ――あ　オレもう死のうかな・・・{eom}",
-   "en": "",
+   "en": "How could I NOT be disappointed? Aaah... Maybe I should just die...",
    "list": false,
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E54B",
    "jp": "大げさねえ{br}わかったわ　友達紹介してあげる{eom}",
-   "en": "",
+   "en": "Don't be so dramatic. Fine, I'll introduce you to a friend.",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E568",
    "jp": "友達？{end}かわいい？{eom}",
-   "en": "",
+   "en": "A friend?{p}Is she cute?",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E577",
    "jp": "すごくかわいいわよ　リツコっていうの{eom}",
-   "en": "",
+   "en": "She's really cute. Her name's Ritsuko.",
    "list": false,
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E58C",
    "jp": "女の子のかわいいはあてになんねえからなあ{eom}",
-   "en": "",
+   "en": "Girls always say that about their friends...",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E5A5",
    "jp": "いやならいいのよ{eom}",
-   "en": "",
+   "en": "Fine, if you don't want to...",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E5B0",
    "jp": "あっ　うそうそ　紹介して{eom}",
-   "en": "",
+   "en": "Ah, kidding, kidding! Introduce me!",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E5C1",
    "jp": "わかったわよ{br}彼女ついこの間までアメリカに行ってたから{br}しばらく会ってないの{end}今日　電話してみるから{br}明日あなたの家に連絡するわ{eom}",
-   "en": "",
+   "en": "All right. She was in America until just recently, so I haven't seen her in a while.{p}I'll give her a call today, and get in touch with you at home tomorrow.",
    "list": false,
    "max": 82,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E613",
    "jp": "じゃあ　オレの電話番号教えとくよ{br}絶対電話くれよ　絶対だからな{eom}",
-   "en": "",
+   "en": "Then I'll give you my phone number. Call me for sure. I mean it!",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E640",
    "jp": "わかったわ{eom}",
-   "en": "",
+   "en": "Okay.",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E648",
    "jp": "買うの？{eom}",
-   "en": "",
+   "en": "Buying it?",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E650",
    "jp": "どうもありがとう{br}他に買うものはある？{eom}",
-   "en": "",
+   "en": "Thank you very much. Anything else you'd like?",
    "list": false,
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E668",
    "jp": "お金　たりないわよ{eom}",
-   "en": "",
+   "en": "You don't have enough money.",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E675",
    "jp": "帰るの？{eom}",
-   "en": "",
+   "en": "Leaving?",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00E67D",
    "jp": "何を買ってくれる？{eom}",
-   "en": "",
+   "en": "What would you like to buy?",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

@@ -5,821 +5,821 @@
   {
    "id": "00D277",
    "jp": "また　来とくれ{eom}",
-   "en": "",
+   "en": "Come again, now.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D282",
    "jp": "何を売りたいのじゃ？{eom}",
-   "en": "",
+   "en": "What do you want to sell?",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D291",
    "jp": "何を買う？{eom}",
-   "en": "",
+   "en": "What'll you buy?",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D29B",
    "jp": "それなら　{c06}円でひきとるぞ{br}それでいいのか？{eom}",
-   "en": "",
+   "en": "I'll take that off your hands for {c06} yen. That all right?",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D2B5",
    "jp": "買うのか？{eom}",
-   "en": "",
+   "en": "Buying it, then?",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D2BE",
    "jp": "そうか残念じゃの{eom}",
-   "en": "",
+   "en": "Is that so? What a shame.",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D2CB",
    "jp": "毎度ありい{eom}",
-   "en": "",
+   "en": "Much obliged!",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D2D5",
    "jp": "おぬし　金がたりないぞい{eom}",
-   "en": "",
+   "en": "You haven't got enough money, sonny.",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D2E5",
    "jp": "他に何か売ってくれるか？{eom}",
-   "en": "",
+   "en": "Anything else you'd like to sell me?",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D2F7",
    "jp": "ほかに買うものはあるのか？{eom}",
-   "en": "",
+   "en": "Anything else you'd like to buy?",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D308",
    "jp": "どうする？{eom}",
-   "en": "",
+   "en": "What'll it be?",
    "list": false,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D310",
    "jp": "あっ　売る物がないや{eom}",
-   "en": "",
+   "en": "Oh, I've got nothing to sell.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D31F",
    "jp": "もう　持てんようじゃが{eom}",
-   "en": "",
+   "en": "Looks like you can't carry any more.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D32E",
    "jp": "おばばの店に行くか{eom}",
-   "en": "",
+   "en": "Guess I'll go to the old lady's shop.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D33C",
    "jp": "やっぱ　やめとこ{eom}",
-   "en": "",
+   "en": "Nah, forget it.",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D347",
    "jp": "ヘイ　彼女！{eom}",
-   "en": "",
+   "en": "Hey, babe!",
    "list": false,
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D352",
    "jp": "わしに　何か用かの？{eom}",
-   "en": "",
+   "en": "Something I can do for you, dearie?",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D361",
    "jp": "ゲッ　ババアだ{br}やなもんに声かけちゃったなあ・・・{eom}",
-   "en": "",
+   "en": "Ugh, an old hag. Of all the people to hit on...",
    "list": false,
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D37E",
    "jp": "こりゃまた　かわいい男の子じゃのう{br}わしとお茶がのみたいのか？{eom}",
-   "en": "",
+   "en": "My, my, what a cute young man. You'd like to have tea with me, is that it?",
    "list": false,
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D3A3",
    "jp": "んなわきゃ　ねーだろ{br}まちがえたんだよ{eom}",
-   "en": "",
+   "en": "Like hell I would! That was a mistake!",
    "list": false,
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D3B9",
    "jp": "そうかそうか　ひとめぼれか{br}男に声をかけられたのは７０年ぶりじゃ{br}うれしいのお{eom}",
-   "en": "",
+   "en": "I see, I see. Love at first sight! It's been seventy years since a man last called out to me. How delightful!",
    "list": false,
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D3E6",
    "jp": "ババア　年いくつだよ{eom}",
-   "en": "",
+   "en": "How old ARE you, lady?",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D3F4",
    "jp": "さてと　どこに行こうかの？{eom}",
-   "en": "",
+   "en": "Now then, where shall we go?",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D405",
    "jp": "どこにも行かねえよ{eom}",
-   "en": "",
+   "en": "We're not going anywhere!",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D412",
    "jp": "茶店でしぶーいお茶でものむか{br}それとも　デスコでヒーバーするか・・・{eom}",
-   "en": "",
+   "en": "A nice cup of bitter tea at a teahouse? Or shall we go boogie at the \"disco-teck\"...",
    "list": false,
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D43A",
    "jp": "行かねえって言ってんだろ！！{eom}",
-   "en": "",
+   "en": "I SAID we're not going!!",
    "list": false,
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D44D",
    "jp": "そうじゃ　ウチに来るか？{br}今日はだれもおらんのじゃ{end}でも　ヘンなことしちゃ　イヤよ　ウフ{eom}",
-   "en": "",
+   "en": "I know! Why don't you come over to my place? Nobody's home today.{p}But no funny business, now. Tee-hee.",
    "list": false,
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D480",
    "jp": "ゲエエエ―――――――ッ！！！{br}するわきゃ　ねーだろっ！！！！{eom}",
-   "en": "",
+   "en": "GAAAAAAAAAH!!! As if I would!!!!",
    "list": false,
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D4A9",
    "jp": "よし　じゃあ行くかの{eom}",
-   "en": "",
+   "en": "Well then, off we go.",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D4B7",
    "jp": "あっ　ババア！　やめろ！！　さわるな！！{eom}",
-   "en": "",
+   "en": "Hey, lady! Quit it! Don't touch me!!",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D4CE",
    "jp": "そんなに　よろこばんでいいぞ{eom}",
-   "en": "",
+   "en": "No need to get so excited, dearie.",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D4DF",
    "jp": "ババア！　てめえ　耳とおいだろ{br}ちったあ　人の言うこときけ！！{eom}",
-   "en": "",
+   "en": "Old woman! Are you deaf?! Listen to what people say for once!!",
    "list": false,
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D504",
    "jp": "ほんに　かわいい子じゃ{eom}",
-   "en": "",
+   "en": "Such a sweet boy.",
    "list": false,
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D513",
    "jp": "うわああああぁぁぁぁ{br}はなせえええええぇぇぇぇぇ{eom}",
-   "en": "",
+   "en": "Waaaaaaaaah! Let goooooooo!",
    "list": false,
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D52E",
    "jp": "てめえ　妖怪人食いだな！{br}たいじしてくれるっ！！{eom}",
-   "en": "",
+   "en": "You're some kind of man-eating ghoul! I'll exorcise you!!",
    "list": false,
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D54D",
    "jp": "あれ　ここは？{eom}",
-   "en": "",
+   "en": "Huh? Where am I?",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D557",
    "jp": "わしの店じゃ{eom}",
-   "en": "",
+   "en": "My shop.",
    "list": false,
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D561",
    "jp": "なんか変な店だなあ{br}このババアには　ピッタリだけど・・・{eom}",
-   "en": "",
+   "en": "What a weird shop... Perfect for this old bat, though...",
    "list": false,
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D582",
    "jp": "何か　買っていかんか？{eom}",
-   "en": "",
+   "en": "Won't you buy something?",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D592",
    "jp": "あっ　ババア　てめえ！{br}最初っから　それが目的か{eom}",
-   "en": "",
+   "en": "Hey, you old hag! That was your plan all along!",
    "list": false,
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D5B1",
    "jp": "最近は客が減ってのお{br}客引きでもせんと　やっていけんでな{br}わしのお色気で　客を連れて来とるんじゃ{eom}",
-   "en": "",
+   "en": "Business has been slow lately. I have to drum up customers somehow. So I use my feminine charms to bring them in.",
    "list": false,
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D5EF",
    "jp": "お色気じゃなくて　もののけだろ{eom}",
-   "en": "",
+   "en": "Feminine charms? More like a ghoul's curse.",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D603",
    "jp": "客引きでもなけりゃ{br}だれがお前なんかのナンパに引っかかるか{br}わしゃ理想が高いんじゃ{eom}",
-   "en": "",
+   "en": "If not to drum up business, why would I fall for a pickup line from the likes of you? I have high standards, I do.",
    "list": false,
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D636",
    "jp": "ガ―――――――――――――――――ン！{end}ババアにまで　フラれた・・・{end}こんな　ババアにまで・・・・・・{end}ガックシ・・・・・・・・・{br}オレ・・・　もうだめだ・・・・・・・{br}きっと　一生彼女できないんだ・・・・・・{eom}",
-   "en": "",
+   "en": "DOOOOOOOOM!{p}Even an old hag shot me down...{p}Even an old hag like this...{p}Sigh......... I'm done for...{br}I'll never get a girlfriend. Never ever...",
    "list": false,
    "max": 133,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D6BB",
    "jp": "おい　何か買っていかんか？{eom}",
-   "en": "",
+   "en": "Hey. Won't you buy something?",
    "list": false,
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D6CD",
    "jp": "こんなババアに・・・{eom}",
-   "en": "",
+   "en": "By an old hag like this...",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D6DA",
    "jp": "え―――い！{br}ババア　ババアって　うるさいの！{br}そんな性格じゃから　彼女ができんのじゃ！{eom}",
-   "en": "",
+   "en": "Oh, hush! Old hag this, old hag that! With an attitude like that, no wonder you can't get a girlfriend!",
    "list": false,
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D710",
    "jp": "う　うるせ――――っ！！{br}ババアにオレの気持ちがわかるかよ{eom}",
-   "en": "",
+   "en": "Sh-shut uuuuup!! What would an old hag know about how I feel?!",
    "list": false,
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D736",
    "jp": "もういい　オレはもう女はいらねえ・・・{br}金だ・・・{br}金に生きてやる！！{eom}",
-   "en": "",
+   "en": "Fine. I don't need women anymore... Money... I'll live for money!!",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D760",
    "jp": "ケケケケケッ{br}世界一の金持ちになって{br}女たちを　見返してやる――――っ！{eom}",
-   "en": "",
+   "en": "Heh heh heh heh heh! I'll be the richest man in the world, and show those women what they're missing!",
    "list": false,
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D793",
    "jp": "さわがしい男じゃの{br}はよ何か買って帰れ{eom}",
-   "en": "",
+   "en": "What a noisy young man. Hurry up, buy something and go home.",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D7AD",
    "jp": "よし　ババア　買ってやるよ{br}こうなったらヤケだ{br}バイトしまくって金持ちになってやる！{eom}",
-   "en": "",
+   "en": "All right, lady, I'll buy something. Now I'm desperate. I'll work every job I can find and get rich!",
    "list": false,
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D7DD",
    "jp": "この店には　何が売ってるの？{eom}",
-   "en": "",
+   "en": "So what do you sell here?",
    "list": false,
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D7F1",
    "jp": "何でも　あるぞい{eom}",
-   "en": "",
+   "en": "Anything and everything.",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D7FD",
    "jp": "じゃあ　警備のときに使える{br}強力な武器なんてのは？{eom}",
-   "en": "",
+   "en": "Then how about a powerful weapon I can use on my security job?",
    "list": false,
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D820",
    "jp": "今はないのう{br}もちろん　取りよせることは可能じゃが・・{eom}",
-   "en": "",
+   "en": "Nothing like that right now. I could order one in, of course...",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D842",
    "jp": "取りよせるとしたら{br}何日ぐらいかかんの？{eom}",
-   "en": "",
+   "en": "If you order it, how many days will it take?",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D85C",
    "jp": "まあ品物にもよるが{br}だいたい　ひと月もあれば・・・{eom}",
-   "en": "",
+   "en": "Well, it depends on the item, but about a month or so...",
    "list": false,
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D87B",
    "jp": "え――！{br}そんなにかかんの{br}もっと早くなんない？{eom}",
-   "en": "",
+   "en": "Whaaat?! That long? Can't you make it any faster?",
    "list": false,
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D899",
    "jp": "何か本物があって　そのニセモノを作るなら{br}すぐにできるが・・・{eom}",
-   "en": "",
+   "en": "If you bring me the real thing, I can make a copy of it right away...",
    "list": false,
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D8BF",
    "jp": "本物ねえ・・・{eom}",
-   "en": "",
+   "en": "The real thing, huh...",
    "list": false,
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D8CB",
    "jp": "あっ　そうだ！{br}おやじのコレクションがあるぞ！{eom}",
-   "en": "",
+   "en": "Oh, I know! Dad's collection!",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D8E5",
    "jp": "日本刀もいっぱい持ってるからな{end}命よりも大事だとか言ってるけど{br}少し借りるだけならバレやしないだろう{br}たしか名刀「月光」ってのを持ってたよな{eom}",
-   "en": "",
+   "en": "He's got tons of Japanese swords.{p}He says they're more precious than his life, but if I just borrow one for a bit, he'll never know. I'm pretty sure he has a famous one called \"Moonlight.\"",
    "list": false,
    "max": 89,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D93E",
    "jp": "な　なんと　月光とな{br}月光と言えば　名刀中の名刀{br}あの正宗にもおとらぬと言われる刀じゃ{eom}",
-   "en": "",
+   "en": "Wh-what?! Moonlight, you say? Why, Moonlight is the finest of all famous blades! They say it's every bit the equal of a Masamune!",
    "list": false,
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D97A",
    "jp": "へえ{br}そんなにすごいの{eom}",
-   "en": "",
+   "en": "Huh. It's that amazing?",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D988",
    "jp": "すごいなんてもんじゃない{br}ぜひ持ってきてくれ{br}１度お目にかかりたいと思っておったんじゃ{end}持ってきてくれたら{br}ただで月光のレプリカを作ってやろう{eom}",
-   "en": "",
+   "en": "Amazing doesn't begin to describe it! Bring it here, I beg you! I've always wanted to see it with my own eyes.{p}If you bring it to me, I'll make you a replica of Moonlight for free.",
    "list": false,
    "max": 83,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D9DB",
    "jp": "えっ　ただでいいの？{br}すぐに持ってくるよ{br}ちょっと待ってて{eom}",
-   "en": "",
+   "en": "Really? For free? I'll go get it right now! Wait here!",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00D9FD",
    "jp": "変な店だな{end}すいませーん{end}だれもいないのか・・・{br}不用心な店だな{eom}",
-   "en": "",
+   "en": "What a weird shop.{p}Hellooo?{p}Nobody's here... Not very careful, are they?",
    "list": false,
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DA28",
    "jp": "おお　よく来たな{br}今日は何の用じゃ{eom}",
-   "en": "",
+   "en": "Ah, you came. What can I do for you today?",
    "list": false,
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DA41",
    "jp": "しめしめ　だれもいないな・・・{end}たしか　屋根裏部屋だったよな{eom}",
-   "en": "",
+   "en": "Heh heh, nobody's around...{p}I'm pretty sure it was up in the attic.",
    "list": false,
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DA68",
    "jp": "すげーいっぱいあんなあ・・・{eom}",
-   "en": "",
+   "en": "Whoa, there's a ton of them...",
    "list": false,
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DA79",
    "jp": "おやじの奴　こんな物買わねーで{br}車でも買やあいいのにな・・・{end}名刀「月光」か・・・{br}どれも似たよーなもんだけどなあ{br}てきとうに　持っていくか{eom}",
-   "en": "",
+   "en": "Instead of buying junk like this, the old man oughta buy a car...{p}The famous sword \"Moonlight,\" huh... They all look the same to me. I'll just grab one.",
    "list": false,
    "max": 85,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DACE",
    "jp": "こいつにするか・・・{eom}",
-   "en": "",
+   "en": "Guess I'll take this one...",
    "list": false,
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DADB",
    "jp": "よし　きっとこれだな{br}さっそく　持っていこう{eom}",
-   "en": "",
+   "en": "All right, this must be it. Let's take it over there.",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DAF5",
    "jp": "ばあさん{br}持ってきたぜ！{eom}",
-   "en": "",
+   "en": "Granny! I brought it!",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DB05",
    "jp": "どれどれ{eom}",
-   "en": "",
+   "en": "Let's have a look.",
    "list": false,
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DB0C",
    "jp": "ばかもん！{br}「月光」がこんな　なまくらな訳がなかろう{end}本物の「月光」はな{br}{c05}{end}もう一度　さがして来い！{eom}",
-   "en": "",
+   "en": "You fool! Moonlight would never be a dull piece of junk like this!{p}The real Moonlight...{br}{c05}{p}Go back and look again!",
    "list": false,
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DB4E",
    "jp": "なんだよ　えらそうに・・・{eom}",
-   "en": "",
+   "en": "Geez, what a know-it-all...",
    "list": false,
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DB5E",
    "jp": "しかし　日本刀ってのは　どいつもこいつも{br}似たような形してやがんなあ・・・{br}こんなのの　どこがいいんだろ{end}今度こそは　間違えないようにしないとな{br}どれを　持っていこう{eom}",
-   "en": "",
+   "en": "Still, these Japanese swords all look the same... What's so great about 'em?{p}I'd better not mess up this time. Which one should I take?",
    "list": false,
    "max": 97,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DBBF",
    "jp": "おお！{br}これぞまさしく「月光」！！{end}この輝きといい　つやといい　さすが名刀{br}すばらしいわい{eom}",
-   "en": "",
+   "en": "Ohhh! This is Moonlight, without a doubt!!{p}The gleam, the luster... A true masterpiece. Simply magnificent.",
    "list": false,
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DBF5",
    "jp": "そんなもんかねえ・・・{br}それよりも　約束忘れてねえだろうな{br}そいつのレプリカただで作ってくれるんだろ{eom}",
-   "en": "",
+   "en": "If you say so... More importantly, you didn't forget our deal, right? You're making me a replica of this for free?",
    "list": false,
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DC2E",
    "jp": "わかったわかった　あわてるでない{br}今作ってやるから　ちょっと待っておれ{eom}",
-   "en": "",
+   "en": "Yes, yes, I know. Don't be in such a rush. I'll make it now, so wait a moment.",
    "list": false,
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DC57",
    "jp": "ったく　おせえなあ・・・{br}何やってんだ{eom}",
-   "en": "",
+   "en": "Geez, she's slow... What's she doing in there?",
    "list": false,
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DC6E",
    "jp": "ババア　出来たか？{eom}",
-   "en": "",
+   "en": "Is it done yet, granny?",
    "list": false,
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DC7C",
    "jp": "ああ　われながらいい出来じゃ{br}ほれ　受け取れ{br}本物も返すぞ{eom}",
-   "en": "",
+   "en": "Yes, and a fine job it is, if I do say so myself. Here you go. And I'm returning the real one, too.",
    "list": false,
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DCA3",
    "jp": "・・・・・・{eom}",
-   "en": "",
+   "en": "......",
    "list": false,
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DCAC",
    "jp": "おい　ババア！{br}これ　木でできてんじゃねーか{eom}",
-   "en": "",
+   "en": "Hey, old lady! This thing's made of wood!",
    "list": false,
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DCC6",
    "jp": "あたりまえじゃ{br}おまえのようなひよっ子に{br}本物の刀をやれるわけなかろう{eom}",
-   "en": "",
+   "en": "Of course it is. As if I'd give a real sword to a greenhorn like you.",
    "list": false,
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DCF0",
    "jp": "ひでー　これじゃイカサマだ！{br}オレは警備のときに使える{br}強力な武器っていったはずだぜ！{eom}",
-   "en": "",
+   "en": "That's a rip-off! I told you I wanted a powerful weapon for my security job!",
    "list": false,
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DD25",
    "jp": "わかっておる{br}この「月光」はな　竹光とはいえ{br}そのへんの　なまくら刀にひけをとらん{end}わしを信用して　そいつを使ってみろ{br}きっと　お前の助けになるはずじゃ{br}なんなら返してもらっても　いいんじゃぞ{eom}",
-   "en": "",
+   "en": "I know. This \"Moonlight\" may be bamboo, but it's every bit as good as some dull old blade.{p}Trust me and give it a try. I'm sure it will help you. And if not, you can always give it back.",
    "list": false,
    "max": 111,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DD94",
    "jp": "わかったよ{br}だまされたと思って　使ってやるよ{br}また来るぜ{eom}",
-   "en": "",
+   "en": "All right. I'll give it a shot, even if I'm being had. See you around.",
    "list": false,
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

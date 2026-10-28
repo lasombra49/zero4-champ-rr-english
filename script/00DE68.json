@@ -5,20 +5,20 @@
   {
    "id": "00DE6C",
    "jp": "買いに来た{br}",
-   "en": "",
+   "en": "Buy",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "00DE74",
    "jp": "売りに来た{br}",
-   "en": "",
+   "en": "Sell",
    "list": true,
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
