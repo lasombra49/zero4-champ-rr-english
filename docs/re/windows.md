@@ -31,3 +31,11 @@ Select, the course names, 1/3/5 Rounds, Game/Course Select, the four Zero-Yon/Ze
 Rear View. Checked in-game: Game/Course Select (1 PLAYER), Game Select, Course Select, Camera, Rounds
 (2 PLAYERS). 2-4 PLAYERS need more controllers: add `"Port2": {"Type": "SnesController"}` under "Snes" in
 tools/mesen/settings.json (local file), else the cursor skips to RANKING.
+
+## Save slots (2026-10-29)
+Overflow sweep over all 26 scene warps (tools/debug/sweep.sh) found one more: the slot line's day count
+"日目" -> " days" (table 00936F, index 8). The label is drawn once into a template ($01:88B4, `$56`) and copied
+into each slot ($01:8BBB, 3 columns), then each slot line is recoloured and uploaded as 0x34 bytes ($01:8C4F,
+$01:8C80 top row, $01:8CB4 bottom row). asm/main.asm widens all four to 4 columns / 0x36 bytes. Checked on a
+real save (save menu stub $01:83E8 via the warp hook, then cold boot with the .srm: "File 1  Ken  0 days").
+Note: tools/fix.py strips leading spaces; a leading space has to be set in the script JSON directly.

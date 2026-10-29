@@ -34,6 +34,20 @@ ListPad:                    ; (a numeric branch target, bcc $D91C, assembles as 
     nop
     nop                     ; falls into STZ $42 / RTL at $00:D927
 
+; Save/file slots: the day-count label (日目 -> " days", table 00936F) is drawn once into a template ($01:88B4,
+; 2 cells) and its first 3 tilemap columns are copied into each slot line ($01:8BBB loop). English needs 4
+; columns (the slot line has blank cells before the window frame): 3 cells, copy 4 columns.
+org $0188B5
+    db $03
+org $018BCA
+    db $08
+org $018C50
+    db $36                  ; slot line recolour loop: 0x34 -> 0x36 bytes (one more column)
+org $018C81
+    db $36                  ; slot line DMA size, top row: 0x34 -> 0x36 bytes
+org $018CB5
+    db $36                  ; slot line DMA size, bottom row
+
 ; Per-character DMA: 3 tile columns (96 bytes) instead of 2, since a shifted glyph can span three.
 org $00DBA9
     lda #$60
