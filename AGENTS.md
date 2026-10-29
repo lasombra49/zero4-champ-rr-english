@@ -11,6 +11,14 @@ Skill: translate-retro-game; `python3 tools/skill.py` prints its folder. Read it
 - Text: `tools/batches.py export|check|merge TABLE`; review: `tools/review_dump.py TABLE`, fixes `tools/fix.py work/review/rNN.tsv` (id<TAB>English, any tables)
 - Release:  not written yet (bps.py make + verify; never publish without the user)
 
+## Fresh session setup (nothing copyrighted is in git; the user attaches these)
+- ROM -> `rom/Zero 4 Champ RR (Japan) (Rev 1).sfc` (`python3 tools/check_rom.py` verifies it).
+- Mesen 2.2.1 Linux zip -> unzip into `tools/mesen/`; DSP-1: `SNES_dsp1.rom` -> `tools/mesen/Firmware/dsp1.rom`,
+  `SNES_dsp1b.rom` -> `tools/mesen/Firmware/dsp1b.rom`. Copy `tools/emu-config/mesen-settings.json` to `tools/mesen/settings.json`.
+- Skill: clone github.com/minhnhattonthat/translate-retro-game and point `TRANSLATE_SKILL` at its `skills/translate-retro-game`
+  (or symlink it to the default path `tools/skill.py` prints). Install the pre-commit hook: copy `$SKILL/scripts/hooks/pre-commit`
+  to `.git/hooks/` with `CHECK='python3 -X utf8 tools/check.py'`. Then `python3 build.py` and `python3 tools/debug/warp.py regen`.
+
 ## Paths
 - Original ROM: `rom/Zero 4 Champ RR (Japan) (Rev 1).sfc` (gitignored; SHA-1 in `rom.sha1`). DSP-1 game.
 - Emulator: `tools/mesen/Mesen` = Mesen 2.2.1 Linux x64 from the user (gitignored), firmware in `tools/mesen/Firmware/` (dsp1.rom, dsp1b.rom from the user). Pass `MESEN=` since emu.py looks for Mesen.exe. Settings copy: `tools/emu-config/`.
