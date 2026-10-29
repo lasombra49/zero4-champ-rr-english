@@ -20,8 +20,14 @@
 Why: the VS menus ($08:F50E-$08:FE90) draw each item with `$00:D88F` into its own VWF buffer, with `$56` hard-coded
 per item to the Japanese length (`A9 nn 85 56` at 28 sites: $08:F551, F5B1, ... FE84) and the tilemap row placed by
 `$00:DD0C` from `$00-$03` set per row in `$08:F6E6` (map address = the centring for the Japanese length; $02/$03 =
-first tile + attributes). Each item buffer is 0x400 bytes of VRAM ($5200, $5400, ...): 32 tiles = 16 columns =
-at most 128 px per item. Text-only fixes cannot fit "Top Speed" in 36 px, so the plan is engine work (D4):
-per item, raise `$56` to the English width in cells and move the tilemap start left by half the extra columns
-(keep 128 px max, so "Zero-Yon/Zero-Sen Top Speed" style items need wording within 128 px). Same pattern likely
-in the other VS screens (Rounds, Camera, Course: probe them after the fix).
+first tile + attributes). Each item buffer is 0x400 bytes of VRAM ($5200, $5400, ...): 64 tiles = 32 columns
+(the tilemap steps 2 tile numbers per column). Text-only fixes cannot fit "Top Speed" in 36 px, so: per item,
+raise `$56` to the English width in cells and move the tilemap start left by half the extra columns.
+
+## Fixed 2026-10-29 (tools/vsmenu.py)
+All 13 clipped VS items (static check: every `$56` / `$42` pair in the VS code against the English px width)
+are widened by tools/vsmenu.py at build time: Game Select, Zero-Yon/Zero-Sen, Top Speed, Time Set, Course
+Select, the course names, 1/3/5 Rounds, Game/Course Select, the four Zero-Yon/Zero-Sen courses, Overhead /
+Rear View. Checked in-game: Game/Course Select (1 PLAYER), Game Select, Course Select, Camera, Rounds
+(2 PLAYERS). 2-4 PLAYERS need more controllers: add `"Port2": {"Type": "SnesController"}` under "Snes" in
+tools/mesen/settings.json (local file), else the cursor skips to RANKING.

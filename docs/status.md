@@ -18,27 +18,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Story item screen: circled 使 ("in use") -> circled ON (D13).
   - Digit "1" now 2 px each side (advance 6): "1 PLAYER" read as "1PLAYER". Lint clean.
   - VS tuning-points screen ("YOUR POINT") in English: tools/vspoints.py repacks block 0x191881 (2026-10-29).
+  - VS menus: 13 clipped items widened (tools/vsmenu.py), VS RANKING in English (tools/vsrank.py default
+    names, tools/rankbanner.py banners); all checked in-game.
   - In-game overflow probe: `tools/lua/overflow.lua` + `tools/overflow.py` (docs/re/windows.md); build writes
     build/segs.json.
   - Tank battle (Katashina) goes black from the warp: the original ROM does the same (JP debug ROM test), so it
     needs real story state, not a translation bug.
 - **Next:**
-  1. VS mode widths (docs/re/windows.md): 7 clipped items; widen per-item `$56` + recentre the tilemap row in
-     bank $08. Layout mapped: `python -X utf8 tools/re/vsmenu.py` lists every $56 / map address / $42 site.
-     Screens in bank $08: Players ($08:F539; tilemap rows $08:F6E6), Game Select ($08:F88B; rows $08:F9F4: $56
-     9/3/4/4, maps $416A/$41CE/$422E/$428E), Course Select ($08:FB6D; rows $08:FDE2: names $56 7 at col 7,
-     400m/1000m $56 5 at col 19 = two columns). $00:DD0C writes (3*$56+1)/2 columns at map $00/$01; each item
-     has 64 tiles (32 columns) of VRAM, so widening fits. Plan: a build step that rewrites these immediates from
-     the English px widths, centred on column 16.5 (start = (34 - cols) / 2). Game/Course Select + the course
-     names with Top Speed are drawn elsewhere (src refs in banks $0A/$25/$27/$2F of table 036E2B).
-     Routes: menus ignore input while printing, so "down" right after a screen opens is lost: wait ~150 frames.
   2. Run the overflow probe over every reachable list/menu (shops, tune menu, RPG, file/save menus) and fix.
   3. Car spec panel in VS car select still shows "1308000円" (a different drawer from PriceYen; also "cc", "ps",
      "kgm", "kg", "SEC" unit tiles: check which are Japanese) - find its tiles/code.
   4. Unreached screens: results/rankings, ending/credits (finale 1F63EF needs the race won), tank battle (needs
      story state), parts list with a car ($17FD; mechanic scenes end without a car).
   5. Re-check $7F:FFF0-FFF5 (VWF RAM) is untouched during races; release script (bps + README + qa_gate).
-- **Open bugs:** VS menu items clipped (Next 1). Car-select 円 (Next 3).
+- **Open bugs:** Car-select 円 (Next 3).
 - **Setup notes:** asar 1.91 built from source (AGENTS.md). build/jp_debug.sfc = original ROM + asm/debug.asm
   (pad the dump to 3 MB, apply with asar) for "is this the original game's behaviour?" checks; its hub state
   comes from the same name_ken route.
