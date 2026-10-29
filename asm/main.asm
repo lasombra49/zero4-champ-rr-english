@@ -506,6 +506,7 @@ incsrc "gen/rankbanner.asm" ; VS ranking banners LAP / SPEED / MEDLEY (tools/ran
 incsrc "gen/carpanel.asm"   ; car spec panel price unit YEN (tools/carpanel.py)
 incsrc "gen/shortarts.asm"  ; RPG field Arts popups read short art names (tools/shortarts.py)
 incsrc "gen/credits.asm"    ; staff credits in English (tools/credits.py)
+incsrc "gen/shopicons.asm"  ; story shop icons BUY / SELL / TUNE / PARTS (tools/shopicons.py)
 
 org $00ABAF
     jml PriceYen            ; was STZ $F5 / STZ $F6 / LDA #$0B / STA $F7 + the leading-zero loop (to $ABC6)

@@ -212,7 +212,7 @@
   {
    "id": "01BC27",
    "jp": "どの車をチューンしますか？{end}",
-   "en": "Which car would you like tuned?",
+   "en": "Which car shall I tune?",
    "list": false,
    "max": 16,
    "notes": "",
@@ -221,7 +221,7 @@
   {
    "id": "01BC37",
    "jp": "この車はフルチューン済みです{end}",
-   "en": "This car is already fully tuned.",
+   "en": "This car is fully tuned.",
    "list": false,
    "max": 18,
    "notes": "",
@@ -230,7 +230,7 @@
   {
    "id": "01BC49",
    "jp": "このパーツを買いますか？{end}",
-   "en": "Would you like to buy this part?",
+   "en": "Will you buy this part?",
    "list": false,
    "max": 15,
    "notes": "",
@@ -239,7 +239,7 @@
   {
    "id": "01BC58",
    "jp": "お客さん{br}お金が足りませんよ{end}",
-   "en": "Sir, you don't have enough money.",
+   "en": "Sir, you don't have{br}enough money.",
    "list": false,
    "max": 19,
    "notes": "",
@@ -257,7 +257,7 @@
   {
    "id": "01BC77",
    "jp": "このパーツはこれ以上{br}買えませんよ{end}",
-   "en": "You can't buy any more of this part.",
+   "en": "You can't buy any more{br}of this part.",
    "list": false,
    "max": 22,
    "notes": "",

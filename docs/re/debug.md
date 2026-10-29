@@ -53,6 +53,14 @@
 - warp.py finale --frames 15000 --script tools/debug/entry.lua --var SCRIPT=0x02C113 reaches the credits around
   frame 11500 (they run about 3000 frames).
 
+## Story shops (verified 2026-10-29: work/play/parts2, work/play/tune)
+- The Pro Street scene's "stub" ($03:AB5C) sets only the group, so warp to it with entry.lua:
+  `warp.py pro_street --frames 2650 --mash 0 --script tools/debug/entry.lua --var SCRIPT=0x03AD78 --script
+  tools/debug/poke.lua --var A1=0x17F9 --var V1=3 ... A4=0x17FC V4=3 --var A5=0x17FD --var V5=1` ("Welcome!").
+  Shop type per shop = `$17F9 + $17E2` (0 buy car $03:C243, 1 sell $03:CABE, 2 tune $03:CDA4, 3 parts $03:D251);
+  `$17FD` = the car (1 = Corolla Levin GT-Z). Then A (Welcome), A (open), pick, A.
+- VS race: `tools/lua/p2mash.lua` presses controller 2 (no effect: the VS. COM car is the white one).
+
 ## Not covered yet
 - Direct-table screens (shops' item lists, menus, races, results, RPG floors) are reached from inside scenes by
   choices; add routes per screen.

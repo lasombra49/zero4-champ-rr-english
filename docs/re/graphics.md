@@ -72,6 +72,8 @@ Decompressor `$00:89C1` (block pointer `$39-$3B`), per-tile loop `$00:89E9`, mod
 | car spec panel (VS car select) | small 円 after the price | BG1 4bpp | block 0x1B0002 tiles $E4 $E5 / $E8 $E9 | English: YEN (tools/carpanel.py) |
 | staff credits (after the win ending; routine $0A:F703, script $0A:F457) | 47 lines of staff / companies, 16 px glyphs | BG3 2bpp (tiles + map at VRAM word $4000) | file 0x1B4DB8 / block 0x1B4DDA (0x1800 B of 64 B tilemap rows, tiles from $100); line list $0A:FA2F (value - $8000 = v, rows at block 2v / 2v+0x40); load list $0A:FE07 (pointer 0x057E09) | English (D16, tools/credits.py; 718 tiles, grown into unused VRAM to $3FF) |
 | win ending scenes (finale 1F63EF group 0x11) | crowd, parade car, Media Rings backdrop, "Fin" | | | already English (sponsor logos are real brands) |
-| (not reached yet) | results/rankings screen, story shop parts lists | | | add warps/routes |
+| story shop icon (Pro Street shops, sprite 0 at x 216 y 7) | 買う 売る チューン パーツ | OBJ 4bpp, VRAM word $6000 | block 0x1B8189 (64 tiles; four 32x32 icons in a 16-tile-wide sheet) | English: BUY SELL TUNE PARTS (D17, tools/shopicons.py); BUY checked in-game |
+| story parts shop / tune shop (Pro Street, shop type $17F9+$17E2 = 3 / 2; route in docs/re/debug.md) | item grid prices, names, descriptions, tune list | | | English; all 12 parts and 6 tunes checked; buy prompt fixed (D17) |
+| VS race result sprites | FLYING / WIN! / DRAW, course + RANKING label | OBJ | | already English (OBJ dump in a VS race); the player car never leaves neutral from scripted input, original too |
 
 Static sweep: `tools/re/blocks.py` -> 563 blocks in work/re/blocks/ (match with `vramfind.py DUMP work/re/blocks`).
