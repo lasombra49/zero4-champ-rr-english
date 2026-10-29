@@ -158,7 +158,7 @@
   {
    "id": "03F160",
    "jp": "回復術(小){c05}{br}",
-   "en": "Heal (S){c05}",
+   "en": "Heal{c05}",
    "list": true,
    "max": 10,
    "notes": "",
@@ -167,7 +167,7 @@
   {
    "id": "03F16A",
    "jp": "回復術(中){c05}{br}",
-   "en": "Heal (M){c05}",
+   "en": "Healmore{c05}",
    "list": true,
    "max": 10,
    "notes": "",
@@ -176,7 +176,7 @@
   {
    "id": "03F174",
    "jp": "回復術(大){c05}{br}",
-   "en": "Heal (L){c05}",
+   "en": "Healall{c05}",
    "list": true,
    "max": 10,
    "notes": "",

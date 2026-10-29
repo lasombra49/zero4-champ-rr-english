@@ -49,8 +49,10 @@ Decompressor `$00:89C1` (block pointer `$39-$3B`), per-tile loop `$00:89E9`, mod
   逃げる 攻げき 道具, 24 arts, 祈る, 死んだふり. LCD style: stroke colour 1 + drop shadow colour 3 (+1,+1).
 - Same tool: set "battle" in tools/rpgui.json (214 of 259 reassignable tiles). The atlas block grew a few
   bytes, so build_asm relocates it to $5F:C000 and repoints 0x045C79.
-- Not reached in-game yet: the arts list, status words, other party members (need party + MP); previews with
-  `python tools/rpgui.py sheet battle 0 OUT.png --grey --en`.
+- Checked in-game 2026-10-29 (docs/re/debug.md has the routes): arts icons + LCD art names (Specter), ailment
+  words Dazed / Blind / Numb on the command LCD, Mudo and Ball Pops panels, field Arts list (script 03F07C),
+  party-of-six pick (map 2). Map 2 had its own copy of the six names (rows 5-6), missed by the first pass: now
+  words in rpgui.json; they share the atlas names' English tiles, so the budget did not move.
 
 ## Survey (graphics.md of the skill: every tile-drawn Japanese element)
 | Screen | Element | Layer | Source | Status |
