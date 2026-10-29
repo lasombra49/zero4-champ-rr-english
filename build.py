@@ -176,6 +176,19 @@ def main():
     for flag, m in (("--identity", "identity"), ("--reloc-jp", "jp"), ("--marker", "marker")):
         if flag in sys.argv:
             mode = m
+    if mode in ("en", "marker"):
+        # generated from the ROM's own data, so not committed (asm/gen/font.asm, hud.asm, rpg.asm; widths*.bin)
+        import contextlib
+        import io
+        import hudfont
+        import kbdglyphs
+        import mkfont
+        import rpgui
+        with contextlib.redirect_stdout(io.StringIO()):
+            mkfont.main()      # font.asm, widths*.bin, tbl/en.tbl (read by build() below)
+            hudfont.main()     # hud.asm, hud_months.asm
+            kbdglyphs.main()   # kbd.asm
+        rpgui.build_asm()      # rpg.asm
     rom, writes = build(mode)
     out = ROOT / "build"
     out.mkdir(exist_ok=True)
@@ -183,8 +196,6 @@ def main():
     path = out / name
     path.write_bytes(rom)
     if mode in ("en", "marker") and (ROOT / "asm" / "main.asm").exists():
-        import rpgui  # RPG menu graphics from the ROM's own blocks (asm/gen/rpg.asm is not committed: game data)
-        rpgui.build_asm()
         r = subprocess.run([str(ASAR), "--fix-checksum=off", str(ROOT / "asm" / "main.asm"), str(path)])
         if r.returncode:
             raise SystemExit("asar failed")
