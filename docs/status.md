@@ -34,7 +34,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
      story state), parts list with a car ($17FD; mechanic scenes end without a car).
   5. Release script (bps + README + qa_gate). (VWF RAM $7F:FFF0-FFF5: checked untouched during a VS race.)
   6. VS race results screen not seen: with 2 controllers plugged in, the VS. COM opponent never leaves the line,
-     so the race never ends; retry with Port2 removed from tools/mesen/settings.json.
+     so the race never ends; same with one controller. Check on the JP debug ROM (build/jp_debug.sfc) whether
+     the original does this from a scripted run (likely needs input), then look at the results screen.
 - **Open bugs:** none logged.
 - **Setup notes:** asar 1.91 built from source (AGENTS.md). build/jp_debug.sfc = original ROM + asm/debug.asm
   (pad the dump to 3 MB, apply with asar) for "is this the original game's behaviour?" checks; its hub state
