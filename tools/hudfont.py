@@ -69,6 +69,37 @@ BIG = {  # 5x11 caps for month names, rows 3-13 like the HUD digits; 1 px core s
 # Shop price lists (item/parts) end in digit entry $0B = a small 円 (top $19E, bottom $1AB = block tiles
 # $9E/$AB). It becomes a full-height ¥ in the digits' style; PriceYen (asm/main.asm) moves it in front.
 YEN_TOP, YEN_BOTTOM = 0x9E, 0xAB
+# Story item screen ($00:9D10, table 0031C7): a circled 使 ("in use") before active items, block tiles
+# $A0 $A1 / $AD $AE (16x16, ring in colour 3). It becomes a circled "ON" (D13).
+INUSE = (0xA0, 0xA1, 0xAD, 0xAE)
+
+
+def read16(t, idx4):
+    q = [[0] * 16 for _ in range(16)]
+    for idx, (x0, y0) in zip(idx4, ((0, 0), (8, 0), (0, 8), (8, 8))):
+        b = t[idx * 16:idx * 16 + 16]
+        for r in range(8):
+            for c in range(8):
+                q[y0 + r][x0 + c] = ((b[2 * r] >> (7 - c)) & 1) | (((b[2 * r + 1] >> (7 - c)) & 1) << 1)
+    return q
+
+
+def circled(t, idx4, text, x0, top):
+    """Clear everything inside the ring (between the first and last ring pixel of each row, ring rows only)
+    and draw text in CAPS4, colour 3 like the ring."""
+    q = read16(t, idx4)
+    rows = [r for r in range(16) if any(q[r])]
+    for r in rows[1:-1]:
+        cols = [c for c in range(16) if q[r][c]]
+        for c in range(cols[0] + 1, cols[-1]):
+            q[r][c] = 0
+    core = word(text, x0, top=top)
+    for r in range(16):
+        for c in range(16):
+            if core[r][c]:
+                q[r][c] = 3
+    for idx, (xa, ya) in zip(idx4, ((0, 0), (8, 0), (0, 8), (8, 8))):
+        t[idx * 16:idx * 16 + 16] = tile8(q, xa, ya)
 LETTERS = sorted(set("".join(MONTHS)))  # 19 letters
 assert set(LETTERS) <= set(BIG), set(LETTERS) - set(BIG)
 
@@ -139,6 +170,7 @@ def main():
             t[idx * 16:idx * 16 + 16] = tile8(px, x0, y0)
     yen = big_letter("¥")
     t[YEN_TOP * 16:YEN_TOP * 16 + 16], t[YEN_BOTTOM * 16:YEN_BOTTOM * 16 + 16] = yen[:16], yen[16:]
+    circled(t, INUSE, "ON", 2, 5)
     # tilemap rows 18 (top) / 19 (bottom)
     def put(row, col, word16):
         o = 2 * (row * 32 + col)

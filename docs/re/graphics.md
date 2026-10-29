@@ -24,7 +24,7 @@ Decompressor `$00:89C1` (block pointer `$39-$3B`), per-tile loop `$00:89E9`, mod
   $00:D6A0 (bottom), entry $0A = blank, $0B = small 円 (used elsewhere: shop prices? survey).
 - Patch (D10): MonthDraw (asm/main.asm) writes 3 month letters (new tiles $1B0-$1D5) over the drawer's buffer;
   day moved to $4A46, rank to $4A51; labels YRS / NO. / YEN in the 才 位 円 quads; file relocated to $5F:A000.
-- Other Japanese tiles in this block: circled 優 ($1A0-$1A1/$1AD-$1AE), ▲▼ ($19F/$1AC), small 円 (entry $0B).
+- Other Japanese tiles in this block: circled 使 ($1A0-$1A1/$1AD-$1AE, was misread as 優; now ON, D13), ▲▼ ($19F/$1AC), small 円 (entry $0B, now ¥, D12).
 
 ## Security-job RPG menus (verified in-game 2026-10-29: status, items, equip, Use prompt; work/play/rpg2)
 - Tiles: file $1C:EFEF (0x0E6FEF: u8 ?, u8 palette count 1, 32 B palette) + block 0x0E7011 = 408 BG3 2bpp tiles
@@ -63,7 +63,7 @@ Decompressor `$00:89C1` (block pointer `$39-$3B`), per-tile loop `$00:89E9`, mod
 | file select | (text) | BG3 text | message 009258 | translated |
 | security-job RPG | status labels (LV HP MP 力 体力 早さ 攻撃 防御), party names (あかざわ あかね しょうこ マリアン 無道 銀玉おやじ), buttons 道具 使う 捨てる 説明, tabs 戦闘アイテム 通常アイテム, 何を?, circled equip markers 主 あ マ し 無 銀, more | BG3 2bpp, chr $8000-$97FF | block 0E7011 + maps 0E5224 (section above) | English (D11), tools/rpgui.py; battle screen (block 0D3F41 + atlas 0D3A97) English too |
 | shops (item/parts price lists) | small 円 after "…00" | BG3 | HUD block digit entry $0B (tiles $19E/$1AB), set in $00:AB68 (callers $00:A19A items, $01:CFD4, $03:D0BB parts) | English (D12): ¥ in front via PriceYen (asm/main.asm), glyph from tools/hudfont.py; checked in-game (boutique, 7-digit and 3-digit cases forced by a hook) |
-| ? | circled 優 | BG3 | HUD block tiles $1A0-$1A1/$1AD-$1AE | find where shown |
+| story item screen (event opcode 6C, list 0031C7) | circled 使 ("in use": item bit set in $1718) | BG3 | HUD block tiles $1A0-$1A1/$1AD-$1AE, placed by $00:9D10 from table $00:D6B8 | English (D13): circled ON (tools/hudfont.py); checked in-game with tools/debug/items.lua |
 | race HUD | km / SEC / gear | | | already English |
 | driving school, mahjong select, parking job | | | | no tile Japanese seen (parking HUD "¥00"? check) |
 | tank battle (katashina) | | | | black in the tour run: re-check |
