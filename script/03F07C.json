@@ -158,7 +158,7 @@
   {
    "id": "03F160",
    "jp": "回復術(小){c05}{br}",
-   "en": "Heal{c05}",
+   "en": "Heal 1{c05}",
    "list": true,
    "max": 10,
    "notes": "",

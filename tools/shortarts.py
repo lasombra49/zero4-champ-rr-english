@@ -18,7 +18,7 @@ AT, END = 0x5FBC00, 0x5FC000
 SHORT = {  # segment id -> popup name
     "03F0EB": "Fire", "03F0F2": "Ruin", "03F0FB": "Wind", "03F102": "Twister", "03F10B": "Ice",
     "03F112": "Icicle", "03F11B": "Thunder", "03F122": "Plasma", "03F12B": "Sleep", "03F133": "Chaos",
-    "03F13C": "Weaken", "03F145": "Power", "03F14E": "Guard", "03F157": "Illusion", "03F160": "Heal",
+    "03F13C": "Weaken", "03F145": "Power", "03F14E": "Guard", "03F157": "Illusion", "03F160": "Heal 1",
     "03F16A": "Heal 2", "03F174": "Heal 3", "03F17E": "Cure", "03F186": "Revive", "03F18E": "Hades",
     "03F197": "Specter", "03F1A0": "Demon", "03F1A9": "Wrath", "03F1B2": "Banish", "03F1BB": "Pray",
     "03F1C0": "Possum",

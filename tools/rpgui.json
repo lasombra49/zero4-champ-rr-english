@@ -16,7 +16,7 @@
   {"jp": "道具", "en": "Items", "map": 1, "x": 38, "y": 2, "w": 6, "h": 2, "font": "mixed", "top": 2},
   {"jp": "術", "en": "Arts", "map": 1, "x": 44, "y": 2, "w": 6, "h": 2, "font": "mixed", "top": 2},
   {"jp": "そうび", "en": "Equip", "map": 1, "x": 50, "y": 2, "w": 6, "h": 2, "font": "mixed", "top": 2},
-  {"jp": "回復小", "en": "Heal", "map": 1, "x": 56, "y": 2, "w": 6, "h": 2, "font": "mixed", "top": 2, "align": "left", "left": 2},
+  {"jp": "回復小", "en": "Heal 1", "map": 1, "x": 56, "y": 2, "w": 6, "h": 2, "font": "mixed", "top": 2, "align": "left", "left": 2},
   {"jp": "回復中", "en": "Heal 2", "map": 1, "x": 32, "y": 4, "w": 6, "h": 2, "font": "mixed", "top": 2, "align": "left", "left": 2},
   {"jp": "回復大", "en": "Heal 3", "map": 1, "x": 38, "y": 4, "w": 6, "h": 2, "font": "mixed", "top": 2, "align": "left", "left": 2},
   {"jp": "復活", "en": "Revive", "map": 1, "x": 44, "y": 4, "w": 6, "h": 2, "font": "mixed", "top": 2},
