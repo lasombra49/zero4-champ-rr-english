@@ -179,6 +179,44 @@ VwfDraw:                    ; A8 X8. In: glyph in $06C0 (left col 32 B) / $06E0 
     sep #$20
     lda $59
     sta $02
+    lda.l !fresh
+    bne .glyph
+    ; padding call (blank glyph after a string ended, e.g. list items at $00:D912): blank this window - the
+    ; first column right of the cursor (its left $07 px keep the previous glyph's tail), then the next two
+    ; columns - instead of OR-ing a blank glyph, which left old text in the field ("Baton ... rs").
+    ldx $07
+    lda.l KeepMask,x
+    sta $08
+    ldy #$00
+.pad:
+    lda [$00],y
+    and $08
+    sta [$00],y
+    tya
+    clc
+    adc #$20
+    cmp !lim
+    bcs .padn
+    tay
+    lda #$00
+    sta [$00],y
+    tya
+    clc
+    adc #$20
+    cmp !lim
+    bcs .padn
+    tay
+    lda #$00
+    sta [$00],y
+.padn:
+    tya
+    and #$1F
+    inc a
+    tay
+    cpy #$20
+    bcc .pad
+    jmp .padadv
+.glyph:
     ; draw: 32 rows-bytes, each shifted right by $07 across up to 3 columns
     ldx #$00
 .loop:
@@ -224,17 +262,40 @@ VwfDraw:                    ; A8 X8. In: glyph in $06C0 (left col 32 B) / $06E0 
     cpx #$20
     bcc .loop
     ; advance
-    lda.l !fresh
-    bne +
-    lda #12                 ; padding call (blank cell): keep the original 12 px step
-    bra ++
-+   lda.l !curw
-++  clc
+    lda.l !curw
+    clc
     adc.l !px
     sta.l !px
     lda #$00
     sta.l !fresh
+    bra .count
+.padadv:
+    ; padding: step 16 px (window = 3 columns, so the windows overlap) and hold $43 until px passes the
+    ; field end ($56 * 12 px): VWF text is narrower than the 12 px cells, so the game's own padding count
+    ; ($56 - glyphs) stopped short of the field end and its last columns kept old pixels.
+    lda.l !px
+    clc
+    adc #16
+    bcs .padend             ; px overflow: stop
+    sta.l !px
+    lda $56
+    asl a
+    clc
+    adc $56
+    asl a
+    asl a                   ; field end in px (carry: past 255, valid for $56 <= 42)
+    bcs .stamp              ; field ends past 255 px: go on until px overflows
+    cmp.l !px
+    bcc .padend
+    beq .padend
+    bra .stamp              ; not there yet: $43 unchanged, the game calls again
+.padend:
+    lda $56
+    sta $43                 ; ends the game's padding loop ($43 >= $56)
+    bra .stamp
+.count:
     inc $43
+.stamp:
     lda $43
     sta.l !last43
     lda $44
@@ -350,6 +411,8 @@ MonthDraw:                  ; A8 X8, called with JSL in place of the month's JSL
 
 incsrc "gen/hud_months.asm"
 
+KeepMask:                   ; padding: keep the left n px of the first column (n = shift 0-7)
+    db $00,$80,$C0,$E0,$F0,$F8,$FC,$FE
 Widths:
     incbin "gen/widths.bin"
 Widths2:
@@ -359,6 +422,7 @@ assert pc() <= $5F9000
 incsrc "gen/font.asm"
 incsrc "gen/kbd.asm"        ; name-entry key labels DEL / END (tools/kbdglyphs.py)
 incsrc "gen/hud.asm"        ; HUD block (labels YRS / NO. / YEN, month letters), relocated (tools/hudfont.py)
+incsrc "gen/rpg.asm"        ; security-job RPG interface words (tools/rpgui.py, tools/rpgui.json)
 
 ; HUD layout hooks (D9 revised): month name via MonthDraw, day one column right, rank digits after "NO."
 org $028034

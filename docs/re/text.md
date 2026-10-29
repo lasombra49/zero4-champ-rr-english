@@ -24,6 +24,10 @@ LoROM, 2 MB, header map $20, cart type $03 (ROM + DSP-1). Header title "ｾﾞ�
   VWF only needs a per-glyph advance.
 
 ## Message engine
+- List items (loop at $00:D8FE): codes 05-07 and 00 end the item; $00:D912 then pads the field with blank glyphs
+  (JSR $DC5E while $43 < $56). With the VWF the glyphs are narrower than the 12 px cells, so VwfDraw treats a
+  padding call (!fresh = 0) specially: clears from the cursor to 2 columns on, steps 16 px and holds $43 until
+  px passes $56 * 12 (else the field's last columns kept old text: "Baton ... rs" in the RPG item list).
 - $00:D83C opens message `$42` (1-based, bit 7 = started) from the table at `$3F-$41`: pointer =
   16-bit word `[$3F + 2*($42-1)]`, bank `$41`. Text pointer `$45-$47`, substring save `$48-$4A`.
 - $00:DA76 = per-character step (control codes above). $00:DBC0 = glyph draw.

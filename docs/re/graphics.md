@@ -26,6 +26,26 @@ Decompressor `$00:89C1` (block pointer `$39-$3B`), per-tile loop `$00:89E9`, mod
   day moved to $4A46, rank to $4A51; labels YRS / NO. / YEN in the 才 位 円 quads; file relocated to $5F:A000.
 - Other Japanese tiles in this block: circled 優 ($1A0-$1A1/$1AD-$1AE), ▲▼ ($19F/$1AC), small 円 (entry $0B).
 
+## Security-job RPG menus (verified in-game 2026-10-29: status, items, equip, Use prompt; work/play/rpg2)
+- Tiles: file $1C:EFEF (0x0E6FEF: u8 ?, u8 palette count 1, 32 B palette) + block 0x0E7011 = 408 BG3 2bpp tiles
+  at VRAM $8000 (load lists 0x045B7E/0x045BB9/0x045BF4/0x045C34: {u16 VRAM $4000, 24-bit ptr}). VRAM after
+  tile 408 belongs to BG2 (tiles 975+), and VWF text uses BG3 tiles $200+, so the set cannot grow.
+- Maps: block 0x0E5224 (one list entry at 0x045C67: {u16 $0000, u8 $7F, ptr} = WRAM $7F:0000) = three 64x32 BG3
+  maps uploaded to VRAM $2800: map 0 = 3 status panels + item window, map 1 = item/equip window + the word atlas
+  (right half: party names, menu words, buttons, digits, circled owner markers), map 2 = party of six.
+  Code copies atlas rectangles by map position, e.g. owner markers $07:AC9F read $7F:1BA0 + 4 * owner
+  (owner table $1A44: 0 none, 1-6 party, 7 = 使, which would name the 7th entry of 03F28A, an enemy: unused?).
+- `tools/rpgui.py` + `tools/rpgui.json`: redraws each word into its rectangle (fonts in tools/rpgfont.py,
+  matching the game's 1 px UI letters), then repacks the tile set (tiles whose every use is inside a word are
+  reassigned; identical tiles merge). Budget is tight (244 of 264 reassignable): place text so it touches as
+  few tile rows as possible. `python tools/rpgui.py sheet MAP OUT.png --en` previews; `build` -> asm/gen/rpg.asm
+  (in place while the recompressed blocks fit, else relocated to $5F:C000 with the load lists repointed).
+
+## Security-job RPG battle (TO DO)
+- BG3 tiles: block 0x0D3F41 (310 tiles at VRAM $8800, map at VRAM $8000 written by code): small party-name kana,
+  digits, HP/MP, gauges, command words (攻げき 逃げる 道具 ...). States: work/states/rpg_battle.mss (command
+  window up, debug ROM), rpg_prebattle.mss. Next: find the code/tables that place these tiles, then redraw.
+
 ## Survey (graphics.md of the skill: every tile-drawn Japanese element)
 | Screen | Element | Layer | Source | Status |
 |---|---|---|---|---|
@@ -33,7 +53,7 @@ Decompressor `$00:89C1` (block pointer `$39-$3B`), per-tile loop `$00:89E9`, mod
 | name entry | 削 終 keys | BG3 text | font glyphs 034F/0287 | English (DEL/END) |
 | title | logo "ZERO4 R CHAMP", STORY / VS | ? | ? | already English in JP |
 | file select | (text) | BG3 text | message 009258 | translated |
-| security-job RPG | status labels (LV HP MP 力 体力 早さ 攻撃 防御), party names (あかざわ あかね しょうこ マリアン 無道 銀玉おやじ), buttons 道具 使う 捨てる 説明, tabs 戦闘アイテム 通常アイテム, 何を?, circled equip markers 主 あ マ し 無 銀, more | BG3 2bpp, chr $8000-$97FF | block 0E7011 (408 tiles, all of BG3 on that screen; tour work/qa/tour/security_job, dump work/re/rpg) | TO DO: inventory each word's tile footprint, redraw English, recompress (relocate if bigger) |
+| security-job RPG | status labels (LV HP MP 力 体力 早さ 攻撃 防御), party names (あかざわ あかね しょうこ マリアン 無道 銀玉おやじ), buttons 道具 使う 捨てる 説明, tabs 戦闘アイテム 通常アイテム, 何を?, circled equip markers 主 あ マ し 無 銀, more | BG3 2bpp, chr $8000-$97FF | block 0E7011 + maps 0E5224 (section above) | English (D11), tools/rpgui.py; battle screen = block 0D3F41: TO DO |
 | shops (car/parts prices) | small 円 after "…00" | BG3 | HUD block digit entry $0B ($00:ABB3 sets it) | TO DO: ¥ |
 | ? | circled 優 | BG3 | HUD block tiles $1A0-$1A1/$1AD-$1AE | find where shown |
 | race HUD | km / SEC / gear | | | already English |
