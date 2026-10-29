@@ -41,10 +41,16 @@ Decompressor `$00:89C1` (block pointer `$39-$3B`), per-tile loop `$00:89E9`, mod
   few tile rows as possible. `python tools/rpgui.py sheet MAP OUT.png --en` previews; `build` -> asm/gen/rpg.asm
   (in place while the recompressed blocks fit, else relocated to $5F:C000 with the load lists repointed).
 
-## Security-job RPG battle (TO DO)
-- BG3 tiles: block 0x0D3F41 (310 tiles at VRAM $8800, map at VRAM $8000 written by code): small party-name kana,
-  digits, HP/MP, gauges, command words (攻げき 逃げる 道具 ...). States: work/states/rpg_battle.mss (command
-  window up, debug ROM), rpg_prebattle.mss. Next: find the code/tables that place these tiles, then redraw.
+## Security-job RPG battle (verified in-game 2026-10-29: command panel Attack / Run / Items, party box)
+- Tiles: file $1A:BEFF (0x0D3EFF, 2 palettes; load lists 0x045BA3/0x045BDE/0x045C19 -> VRAM $4400) + block
+  0x0D3F41 = 310 tiles numbered $80-$1B5. Atlas: block 0x0D3A97 = one 32x32 map, decompressed to WRAM $7F:3000
+  when the job starts (list entry 0x045C79); the battle map lives in WRAM $7F:4800 and windows are DMA'd from
+  the atlas (e.g. command word: $7F:30A8 -> VRAM $40B8). 36 word slots of 5x2 cells: names, 混乱 盲目 しびれ,
+  逃げる 攻げき 道具, 24 arts, 祈る, 死んだふり. LCD style: stroke colour 1 + drop shadow colour 3 (+1,+1).
+- Same tool: set "battle" in tools/rpgui.json (214 of 259 reassignable tiles). The atlas block grew a few
+  bytes, so build_asm relocates it to $5F:C000 and repoints 0x045C79.
+- Not reached in-game yet: the arts list, status words, other party members (need party + MP); previews with
+  `python tools/rpgui.py sheet battle 0 OUT.png --grey --en`.
 
 ## Survey (graphics.md of the skill: every tile-drawn Japanese element)
 | Screen | Element | Layer | Source | Status |
@@ -53,7 +59,7 @@ Decompressor `$00:89C1` (block pointer `$39-$3B`), per-tile loop `$00:89E9`, mod
 | name entry | 削 終 keys | BG3 text | font glyphs 034F/0287 | English (DEL/END) |
 | title | logo "ZERO4 R CHAMP", STORY / VS | ? | ? | already English in JP |
 | file select | (text) | BG3 text | message 009258 | translated |
-| security-job RPG | status labels (LV HP MP 力 体力 早さ 攻撃 防御), party names (あかざわ あかね しょうこ マリアン 無道 銀玉おやじ), buttons 道具 使う 捨てる 説明, tabs 戦闘アイテム 通常アイテム, 何を?, circled equip markers 主 あ マ し 無 銀, more | BG3 2bpp, chr $8000-$97FF | block 0E7011 + maps 0E5224 (section above) | English (D11), tools/rpgui.py; battle screen = block 0D3F41: TO DO |
+| security-job RPG | status labels (LV HP MP 力 体力 早さ 攻撃 防御), party names (あかざわ あかね しょうこ マリアン 無道 銀玉おやじ), buttons 道具 使う 捨てる 説明, tabs 戦闘アイテム 通常アイテム, 何を?, circled equip markers 主 あ マ し 無 銀, more | BG3 2bpp, chr $8000-$97FF | block 0E7011 + maps 0E5224 (section above) | English (D11), tools/rpgui.py; battle screen (block 0D3F41 + atlas 0D3A97) English too |
 | shops (car/parts prices) | small 円 after "…00" | BG3 | HUD block digit entry $0B ($00:ABB3 sets it) | TO DO: ¥ |
 | ? | circled 優 | BG3 | HUD block tiles $1A0-$1A1/$1AD-$1AE | find where shown |
 | race HUD | km / SEC / gear | | | already English |

@@ -16,11 +16,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - HUD revised (D10, user): "APR 10 | 18 YRS | RANK/NO. 319 | 2500000 YEN" (tools/hudfont.py, MonthDraw).
   - Debug tool: scene warp (docs/re/debug.md, `tools/debug/warp.py`); tour of all 26 scenes in work/qa/tour/.
   - Graphics survey started (docs/re/graphics.md table); static sweep tools/re/blocks.py.
+  - RPG menus in English (D11; tools/rpgui.py + rpgui.json, generated into asm/gen/rpg.asm by build.py):
+    status, items, equip, Use prompt checked in-game (work/play/rpg2). Arts list and six-member party screen
+    not reached (same tiles, previewed with `rpgui.py sheet 2 OUT --en`). VWF list padding fix (Baton...rs).
+  - RPG battle panel in English (same tool, set "battle"): Attack / Run / Items and party box checked in-game.
+    Reach it: warp security_job --frames 1560 --state-out work/states/rpg_field.mss, then play.py/emu.py from
+    that state: A, A to clear the floor message, then walk down/up (90 frames each) until an encounter.
 - **Next:**
-  1. RPG interface (block 0E7011): list every word with its tile footprint (render work/re/rpg/ui.png, BG3 map
-     dumps per RPG screen), design English to fit, redraw in the game's style, recompress/relocate, check each
-     RPG screen (status, items, equip, battle, shop) with warps.
-  2. Shop price ¥ (digit entry $0B), circled 優, tank battle screen, unreached screens (battle, results,
+  1. RPG screens not reached: arts list (menu + battle), party-of-six screen, status ailments; need a party with
+     Marian/Akane (story flags or RAM poke of the party table) - extend tools/debug for it.
+  2. Shop price ¥ (digit entry $0B), circled 優, tank battle screen, unreached screens (results,
      ending/credits, VS mode) per the graphics.md table.
   3. In-game width check of menu tables marked in `tools/windows.json`.
   4. Re-check $7F:FFF0-FFF5 (VWF RAM) is untouched during races.

@@ -80,6 +80,18 @@ def _norm(rows, n):
 
 
 MIXED = {k: _norm(v, 11) for k, v in {**_C, **_L}.items()}
+# COND: MIXED with 4 px lowercase (middle column dropped; m and w stay 5) for 40 px battle slots
+_COND_FIX = {
+    "v": ["", "", "", "#..#", "#..#", "#..#", "#..#", ".##.", ".##."],
+    "x": ["", "", "", "#..#", "#..#", ".##.", ".##.", "#..#", "#..#"],
+    "z": ["", "", "", "####", "...#", "..#.", ".#..", "#...", "####"],
+}
+COND = dict(MIXED)
+for _k, _g in MIXED.items():
+    if _k in "abcdeghnopqsuy" and len(_g[0]) == 5:
+        COND[_k] = [r[:2] + r[3:] for r in _g]
+COND.update({k: _norm(v, 11) for k, v in _COND_FIX.items()})
+COND[" "] = ["."] * 11   # 1 px space (+ the 1 px gaps either side)
 TALL = {k: _norm(v[:2] + v[1:7] + v[6:], 11) for k, v in _C.items()}  # rows 1 and 6 doubled -> 11 rows
 CAPS7 = {k: [v[i] for i in (0, 1, 3, 4, 5, 7, 8)] for k, v in _C.items()}  # 7 rows: fits one 8 px tile row
 _N = {  # 4 px capitals for 3-letter labels in a 16 px slot (stretched to 11 rows like TALL)
@@ -110,9 +122,11 @@ TINY = {k: v for k, v in {
     "T": ["###", ".#.", ".#.", ".#.", ".#."], "Y": ["#.#", "#.#", ".#.", ".#.", ".#."],
     "G": [".##", "#..", "#.#", "#.#", ".##"], "F": ["###", "#..", "##.", "#..", "#.."],
     "L": ["#..", "#..", "#..", "#..", "###"], "C": [".##", "#..", "#..", "#..", ".##"],
+    "V": ["#.#", "#.#", "#.#", "#.#", ".#."], "W": ["#.#", "#.#", "###", "###", "#.#"],
+    "'": ["#", "#", ".", ".", "."], " ": [".", ".", ".", ".", "."],
 }.items()}
 
-FONTS = {"mixed": (MIXED, 1), "tall": (TALL, 1), "caps7": (CAPS7, 1), "narrow": (NARROW, 1), "tiny": (TINY, 1)}
+FONTS = {"mixed": (MIXED, 1), "cond": (COND, 1), "tall": (TALL, 1), "caps7": (CAPS7, 1), "narrow": (NARROW, 1), "tiny": (TINY, 1)}
 
 
 def text_bitmap(text, font):
