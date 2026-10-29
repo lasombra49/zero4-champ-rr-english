@@ -188,6 +188,7 @@ def main():
         import rpgui
         import carpanel
         import rankbanner
+        import shortarts
         import vsmenu
         import vspoints
         import vsrank
@@ -200,6 +201,7 @@ def main():
             vsrank.main()      # vsrank.asm (VS ranking default names)
             rankbanner.main()  # rankbanner.asm (VS ranking banners)
             carpanel.main()    # carpanel.asm (car spec panel 円 -> YEN)
+            shortarts.main()   # shortarts.asm (RPG Arts popup short names)
         rpgui.build_asm()      # rpg.asm
     rom, writes = build(mode)
     out = ROOT / "build"
