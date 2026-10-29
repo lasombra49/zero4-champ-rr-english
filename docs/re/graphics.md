@@ -62,7 +62,7 @@ Decompressor `$00:89C1` (block pointer `$39-$3B`), per-tile loop `$00:89E9`, mod
 | title | logo "ZERO4 R CHAMP", STORY / VS | ? | ? | already English in JP |
 | file select | (text) | BG3 text | message 009258 | translated |
 | security-job RPG | status labels (LV HP MP 力 体力 早さ 攻撃 防御), party names (あかざわ あかね しょうこ マリアン 無道 銀玉おやじ), buttons 道具 使う 捨てる 説明, tabs 戦闘アイテム 通常アイテム, 何を?, circled equip markers 主 あ マ し 無 銀, more | BG3 2bpp, chr $8000-$97FF | block 0E7011 + maps 0E5224 (section above) | English (D11), tools/rpgui.py; battle screen (block 0D3F41 + atlas 0D3A97) English too |
-| shops (car/parts prices) | small 円 after "…00" | BG3 | HUD block digit entry $0B ($00:ABB3 sets it) | TO DO: ¥ |
+| shops (item/parts price lists) | small 円 after "…00" | BG3 | HUD block digit entry $0B (tiles $19E/$1AB), set in $00:AB68 (callers $00:A19A items, $01:CFD4, $03:D0BB parts) | English (D12): ¥ in front via PriceYen (asm/main.asm), glyph from tools/hudfont.py; checked in-game (boutique, 7-digit and 3-digit cases forced by a hook) |
 | ? | circled 優 | BG3 | HUD block tiles $1A0-$1A1/$1AD-$1AE | find where shown |
 | race HUD | km / SEC / gear | | | already English |
 | driving school, mahjong select, parking job | | | | no tile Japanese seen (parking HUD "¥00"? check) |

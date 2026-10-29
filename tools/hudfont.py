@@ -64,7 +64,11 @@ BIG = {  # 5x11 caps for month names, rows 3-13 like the HUD digits; 1 px core s
     "U": ["1...1", "1...1", "1...1", "1...1", "1...1", "1...1", "1...1", "1...1", "1...1", "1...1", ".111."],
     "V": ["1...1", "1...1", "1...1", "1...1", "1...1", "1...1", ".1.1.", ".1.1.", ".1.1.", "..1..", "..1.."],
     "Y": ["1...1", "1...1", "1...1", ".1.1.", ".1.1.", "..1..", "..1..", "..1..", "..1..", "..1..", "..1.."],
+    "¥": ["1...1", "1...1", ".1.1.", ".1.1.", "..1..", "11111", "..1..", "11111", "..1..", "..1..", "..1.."],
 }
+# Shop price lists (item/parts) end in digit entry $0B = a small 円 (top $19E, bottom $1AB = block tiles
+# $9E/$AB). It becomes a full-height ¥ in the digits' style; PriceYen (asm/main.asm) moves it in front.
+YEN_TOP, YEN_BOTTOM = 0x9E, 0xAB
 LETTERS = sorted(set("".join(MONTHS)))  # 19 letters
 assert set(LETTERS) <= set(BIG), set(LETTERS) - set(BIG)
 
@@ -133,6 +137,8 @@ def main():
         q = QUAD[k]
         for idx, (x0, y0) in zip((q, q + 1, q + 10, q + 11), ((0, 0), (8, 0), (0, 8), (8, 8))):
             t[idx * 16:idx * 16 + 16] = tile8(px, x0, y0)
+    yen = big_letter("¥")
+    t[YEN_TOP * 16:YEN_TOP * 16 + 16], t[YEN_BOTTOM * 16:YEN_BOTTOM * 16 + 16] = yen[:16], yen[16:]
     # tilemap rows 18 (top) / 19 (bottom)
     def put(row, col, word16):
         o = 2 * (row * 32 + col)

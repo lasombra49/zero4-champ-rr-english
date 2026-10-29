@@ -22,6 +22,18 @@ org $00DBEC
 org $00DC5E
     jml VwfDraw
 
+; List item padding $00:D91C: was `while $43 < $56: pad`, which never ran for items of $56+ glyphs (narrow VWF
+; text, e.g. "Diamond Ring" in a 8-cell field), so the field's last column kept old pixels. Now it pads at least
+; once; VwfDraw's pad path stops at the field end and holds $43 below $56 until then.
+org $00D91C
+ListPad:                    ; (a numeric branch target, bcc $D91C, assembles as a raw +$1C offset in asar 1.91)
+    jsr $DC5E
+    lda $43
+    cmp $56
+    bcc ListPad
+    nop
+    nop                     ; falls into STZ $42 / RTL at $00:D927
+
 ; Per-character DMA: 3 tile columns (96 bytes) instead of 2, since a shifted glyph can span three.
 org $00DBA9
     lda #$60
@@ -184,6 +196,21 @@ VwfDraw:                    ; A8 X8. In: glyph in $06C0 (left col 32 B) / $06E0 
     ; padding call (blank glyph after a string ended, e.g. list items at $00:D912): blank this window - the
     ; first column right of the cursor (its left $07 px keep the previous glyph's tail), then the next two
     ; columns - instead of OR-ing a blank glyph, which left old text in the field ("Baton ... rs").
+    ; Nothing to clear once px is at the field end ($56 * 12 px): the forced first call from $00:D91C lands here
+    ; for items that already fill their field.
+    lda $56
+    asl a
+    clc
+    adc $56
+    asl a
+    asl a
+    bcs .padgo              ; field end past 255 px
+    cmp.l !px
+    beq .padskip
+    bcs .padgo
+.padskip:
+    jmp .padend
+.padgo:
     ldx $07
     lda.l KeepMask,x
     sta $08
@@ -288,7 +315,13 @@ VwfDraw:                    ; A8 X8. In: glyph in $06C0 (left col 32 B) / $06E0 
     cmp.l !px
     bcc .padend
     beq .padend
-    bra .stamp              ; not there yet: $43 unchanged, the game calls again
+    lda $43                 ; not there yet: the game calls again while $43 < $56; an item with $56 or more
+    cmp $56                 ; glyphs (narrow VWF letters) needs $43 held below $56 to keep padding
+    bcc .stamp
+    lda $56
+    dec a
+    sta $43
+    bra .stamp
 .padend:
     lda $56
     sta $43                 ; ends the game's padding loop ($43 >= $56)
@@ -411,6 +444,35 @@ MonthDraw:                  ; A8 X8, called with JSL in place of the month's JSL
 
 incsrc "gen/hud_months.asm"
 
+; ---------------------------------------------------------------------------------------------------------------
+; Shop price lists ($00:AB68, called by the item and parts list drawers): 8 digit cells $F0-$F7 were
+; [price/100 as 5 BCD digits][0][0][small 円], leading zeros blanked. English: shift the digits one cell right
+; (the 円 cell takes the last 0) and put the ¥ (digit entry $0B, redrawn by tools/hudfont.py) in the cell before
+; the first digit; 7-digit prices put it in cell 0, so it always fits and the right edge stays.
+PriceYen:                   ; A8 X8, from $00:ABAF; $F0-$F4 hold the digits (F0 = millions)
+    ldx #$04
+.shift:
+    lda $F0,x
+    sta $F1,x
+    dex
+    bpl .shift
+    stz $F0
+    stz $F6
+    stz $F7
+    ldx #$00
+.lead:
+    lda $F0,x
+    bne .found
+    lda #$0A                ; blank
+    sta $F0,x
+    inx
+    cpx #$06
+    bcc .lead
+.found:
+    lda #$0B                ; ¥ (x >= 1: cell 0 was zero)
+    sta $EF,x
+    jml $00ABC6             ; the game's draw
+
 KeepMask:                   ; padding: keep the left n px of the first column (n = shift 0-7)
     db $00,$80,$C0,$E0,$F0,$F8,$FC,$FE
 Widths:
@@ -423,6 +485,9 @@ incsrc "gen/font.asm"
 incsrc "gen/kbd.asm"        ; name-entry key labels DEL / END (tools/kbdglyphs.py)
 incsrc "gen/hud.asm"        ; HUD block (labels YRS / NO. / YEN, month letters), relocated (tools/hudfont.py)
 incsrc "gen/rpg.asm"        ; security-job RPG interface words (tools/rpgui.py, tools/rpgui.json)
+
+org $00ABAF
+    jml PriceYen            ; was STZ $F5 / STZ $F6 / LDA #$0B / STA $F7 + the leading-zero loop (to $ABC6)
 
 ; HUD layout hooks (D9 revised): month name via MonthDraw, day one column right, rank digits after "NO."
 org $028034
