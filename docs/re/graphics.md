@@ -70,6 +70,8 @@ Decompressor `$00:89C1` (block pointer `$39-$3B`), per-tile loop `$00:89E9`, mod
 | VS tuning points ("YOUR POINT", after VS car select) | 18 part names + 終了 | BG3 2bpp | file 0x19185F / block 0x191881 (map 0x800 + tiles $80-$1BF), list entry 0x036DCB | English (tools/vspoints.py; story part names, Traction C. as in the story list); checked in-game incl. highlight and greyed bought parts |
 | VS RANKING | banners 0-400/0-1000 ラップ / 最高速 TOP5, メドレー TOP5; default names チャンプ | BG1 4bpp; text | block 0x076E77 (two prebuilt maps + tiles); default table 0x177BE5 | English: LAP / SPEED / MEDLEY (tools/rankbanner.py), Champ (tools/vsrank.py); all 13 pages checked |
 | car spec panel (VS car select) | small 円 after the price | BG1 4bpp | block 0x1B0002 tiles $E4 $E5 / $E8 $E9 | English: YEN (tools/carpanel.py) |
-| (not reached yet) | RPG battle screen, shop item screens, results/rankings screen, ending and credits, VS mode screens | | | add warps/routes |
+| staff credits (after the win ending; routine $0A:F703, script $0A:F457) | 47 lines of staff / companies, 16 px glyphs | BG3 2bpp (tiles + map at VRAM word $4000) | file 0x1B4DB8 / block 0x1B4DDA (0x1800 B of 64 B tilemap rows, tiles from $100); line list $0A:FA2F (value - $8000 = v, rows at block 2v / 2v+0x40); load list $0A:FE07 (pointer 0x057E09) | English (D16, tools/credits.py; 718 tiles, grown into unused VRAM to $3FF) |
+| win ending scenes (finale 1F63EF group 0x11) | crowd, parade car, Media Rings backdrop, "Fin" | | | already English (sponsor logos are real brands) |
+| (not reached yet) | results/rankings screen, story shop parts lists | | | add warps/routes |
 
 Static sweep: `tools/re/blocks.py` -> 563 blocks in work/re/blocks/ (match with `vramfind.py DUMP work/re/blocks`).

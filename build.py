@@ -187,6 +187,7 @@ def main():
         import mkfont
         import rpgui
         import carpanel
+        import credits
         import rankbanner
         import shortarts
         import vsmenu
@@ -202,6 +203,7 @@ def main():
             rankbanner.main()  # rankbanner.asm (VS ranking banners)
             carpanel.main()    # carpanel.asm (car spec panel 円 -> YEN)
             shortarts.main()   # shortarts.asm (RPG Arts popup short names)
+            credits.main()     # credits.asm (staff credits after the win ending)
         rpgui.build_asm()      # rpg.asm
     rom, writes = build(mode)
     out = ROOT / "build"

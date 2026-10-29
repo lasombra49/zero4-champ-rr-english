@@ -40,6 +40,19 @@
   then `tools/routes/kowloon_pick.txt` ends on the pick screen. Picking Mudo + Ball Pops and walking down/up in the
   Kowloon field gives an encounter (Ballerina x3) in a few hundred frames.
 
+## Entering a scene mid-script (verified 2026-10-29: win ending + credits, work/qa/fin_en)
+- `tools/debug/entry.lua --var SCRIPT=0x02C113` (after warp.py SCENE) starts the scene's VM at any script address
+  with the scene's own group table (read from its stub, so it follows relocation): it writes a stub to $7F:FF80.
+- `tools/lua/vmtrace.lua` logs every opcode fetch ("VM addr: bytes"; `--var LO=.. --var HI=..` to filter). Message
+  opcodes: `28 g` selects group g of the scene table, `36 w n` / `34 w n` show message n; `04 addr24` calls native
+  code, which may be another scene stub (nested script). `7C addr24`: screen setup before a section.
+- Finale (1F63EF, script $02:BB88): the first part ends in a day-wait loop ($0A:B9C4: $06:80F4 / $03:9577) that
+  needs the real hub; the race-day sections follow. Win ending = $02:C113 (group 0x11), then script $0A:F457
+  (parade, Media Rings backdrop) and the credits ($0A:F703), ending on the car scene with "Fin" (held forever).
+  Loss ending (group 0x12, "Dammit, I got crushed...") = $02:C1DC.
+- warp.py finale --frames 15000 --script tools/debug/entry.lua --var SCRIPT=0x02C113 reaches the credits around
+  frame 11500 (they run about 3000 frames).
+
 ## Not covered yet
 - Direct-table screens (shops' item lists, menus, races, results, RPG floors) are reached from inside scenes by
-  choices; add routes per screen. Ending/credits: the finale scene 1F63EF needs the race won.
+  choices; add routes per screen.
