@@ -22,8 +22,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Tank battle (Katashina) goes black from the warp: the original ROM does the same (JP debug ROM test), so it
     needs real story state, not a translation bug.
 - **Next:**
+  0. NEW (found 2026-10-29 01:30): the VS "YOUR POINT" tuning-points screen (after car select in VS, e.g.
+     title -> VS -> 2 PLAYERS -> A through) is entirely Japanese: 18 part names + 終了, tile-drawn graphics (not in
+     the script; the ROM has no encoded copy). Blocks loaded when it opens (f2488-2544 in work/qa/vs_pts, state
+     work/states/vs_points.mss): 1A8022, 1AAA1B, 098B96, 12744D, 191881 (5FA022 = our relocated HUD file). Find
+     which holds the name tiles/map (vramfind.py on a VRAM dump), then redraw with the story names (01BDE7/01C087).
+     Story names exist: Big Turbo, Middle Turbo... reuse them (glossary).
   1. VS mode widths (docs/re/windows.md): 7 clipped items; widen per-item `$56` + recentre the tilemap row in
-     bank $08 (28 hard-coded sites), then probe the other VS screens (Rounds, Camera, Course, Ranking).
+     bank $08. Layout mapped: `python -X utf8 tools/re/vsmenu.py` lists every $56 / map address / $42 site.
+     Screens in bank $08: Players ($08:F539; tilemap rows $08:F6E6), Game Select ($08:F88B; rows $08:F9F4: $56
+     9/3/4/4, maps $416A/$41CE/$422E/$428E), Course Select ($08:FB6D; rows $08:FDE2: names $56 7 at col 7,
+     400m/1000m $56 5 at col 19 = two columns). $00:DD0C writes (3*$56+1)/2 columns at map $00/$01; each item
+     has 64 tiles (32 columns) of VRAM, so widening fits. Plan: a build step that rewrites these immediates from
+     the English px widths, centred on column 16.5 (start = (34 - cols) / 2). Game/Course Select + the course
+     names with Top Speed are drawn elsewhere (src refs in banks $0A/$25/$27/$2F of table 036E2B).
+     Routes: menus ignore input while printing, so "down" right after a screen opens is lost: wait ~150 frames.
   2. Run the overflow probe over every reachable list/menu (shops, tune menu, RPG, file/save menus) and fix.
   3. Car spec panel in VS car select still shows "1308000円" (a different drawer from PriceYen; also "cc", "ps",
      "kgm", "kg", "SEC" unit tiles: check which are Japanese) - find its tiles/code.
