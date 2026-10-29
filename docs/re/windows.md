@@ -1,0 +1,27 @@
+# Window and field widths (in-game checks)
+
+## Probe
+- `tools/lua/overflow.lua` (any emu.py / play.py run): logs every glyph that ends past its field end
+  ($56 cells x 12 px, the VWF clip), once per text pointer. `python -X utf8 tools/overflow.py LOG..` names the
+  segment (build/segs.json from build.py), the field width and the px the English needs.
+- tools/windows.json `item_px` values were estimates for the lint; the probe is the in-game truth.
+
+## Found 2026-10-29 (VS mode, title -> VS -> 1 PLAYER -> VS. COM / TIME ATTACK)
+| id | English | field px | needs px |
+|---|---|---|---|
+| 036F37 | Game/Course Select (header) | 120 | 128 |
+| 036F4B | Zero-Yon Top Speed | 96 | 129 |
+| 036F5E | Zero-Sen Top Speed | 96 | 129 |
+| 036E9A | Game Select (header) | 72 | 75 |
+| 036EA2 | Zero-Yon/Zero-Sen | 108 | 127 |
+| 036EAC | Top Speed | 36 | 66 |
+| 036EB8 | Time Set | 48 | 54 |
+
+Why: the VS menus ($08:F50E-$08:FE90) draw each item with `$00:D88F` into its own VWF buffer, with `$56` hard-coded
+per item to the Japanese length (`A9 nn 85 56` at 28 sites: $08:F551, F5B1, ... FE84) and the tilemap row placed by
+`$00:DD0C` from `$00-$03` set per row in `$08:F6E6` (map address = the centring for the Japanese length; $02/$03 =
+first tile + attributes). Each item buffer is 0x400 bytes of VRAM ($5200, $5400, ...): 32 tiles = 16 columns =
+at most 128 px per item. Text-only fixes cannot fit "Top Speed" in 36 px, so the plan is engine work (D4):
+per item, raise `$56` to the English width in cells and move the tilemap start left by half the extra columns
+(keep 128 px max, so "Zero-Yon/Zero-Sen Top Speed" style items need wording within 128 px). Same pattern likely
+in the other VS screens (Rounds, Camera, Course: probe them after the fix).

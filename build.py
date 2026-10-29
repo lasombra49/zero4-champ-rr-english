@@ -25,6 +25,7 @@ ORIG = ROOT / "rom" / "Zero 4 Champ RR (Japan) (Rev 1).sfc"
 SIZE = 0x300000           # 3 MB
 FREE_START = 0x200000      # bank $40
 CODE_START = 0x2F8000      # bank $5F: engine code and data (asm/main.asm); text stays below
+SEGMAP = {}                # segment id -> [file offset, length] in the built ROM (build/segs.json, tools/overflow.py)
 ASAR = ROOT / "tools" / "asar" / "asar"
 
 
@@ -136,6 +137,7 @@ def build(mode):
         newaddr = {}
         for o, b in zip(order, blobs):
             newaddr[o] = pos
+            SEGMAP[segs[o]["id"]] = [pos, len(b)]
             pos += len(b)
         data = bytearray()
         list_base = base + 2 * len(t.get("groups", []))
@@ -200,6 +202,7 @@ def main():
         if r.returncode:
             raise SystemExit("asar failed")
     (out / "writes.json").write_text(json.dumps(writes))
+    (out / "segs.json").write_text(json.dumps(SEGMAP))
     print(f"{path} ({len(rom)} bytes, {len(writes)} writes)")
     if mode == "en" and "--debug" in sys.argv:  # debug build: release ROM + asm/debug.asm (scene warp)
         dbg = out / "zero4rr_debug.sfc"

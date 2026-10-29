@@ -2,33 +2,36 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** script done (6-7); graphics survey and debug tool next (2 + 8). Last build: see `git log`.
+- **Phase:** script done (6-7); graphics survey + debug tool (2 + 8) nearly done; in-game width checks (7) started.
 - **Done:**
-  - Recon: encoding, font, kanji table (`tbl/kanji.txt`), message engine, all text sources (`docs/re/text.md`).
-  - Identity build byte-exact (`python3 build.py --identity`), roundtrip test, relocation of every table to the
-    3 MB expansion (banks $40-$5E), marker build (`--marker`). Relocated addresses -> `asm/gen/reloc.asm`.
-  - VWF engine (`asm/main.asm`) + English font from the game's own Latin glyphs (`tools/mkfont.py`).
-  - All script tables translated and tone-reviewed against `docs/style-reference.md` (D8; review fixes in
-    work/review/r01-r11). Only 4 junk kana items in 0031C7 (unused slot) stay untranslated.
-  - Name entry in English (`docs/re/name-entry.md`): routes `tools/routes/name_ken.txt` (types "Ken"),
-    `name_del.txt` (DEL + END). Opening checked in-game with the name spliced.
-  - HUD labels in English (D9): tile codec `tools/z4gfx.py`, `tools/hudfont.py` (`docs/re/graphics.md`).
-  - HUD revised (D10, user): "APR 10 | 18 YRS | RANK/NO. 319 | 2500000 YEN" (tools/hudfont.py, MonthDraw).
-  - Debug tool: scene warp (docs/re/debug.md, `tools/debug/warp.py`); tour of all 26 scenes in work/qa/tour/.
-  - Graphics survey started (docs/re/graphics.md table); static sweep tools/re/blocks.py.
-  - RPG menus in English (D11; tools/rpgui.py + rpgui.json, generated into asm/gen/rpg.asm by build.py):
-    status, items, equip, Use prompt checked in-game (work/play/rpg2). Arts list and six-member party screen
-    not reached (same tiles, previewed with `rpgui.py sheet 2 OUT --en`). VWF list padding fix (Baton...rs).
-  - RPG battle panel in English (same tool, set "battle"): Attack / Run / Items and party box checked in-game.
-    Reach it: warp security_job --frames 1560 --state-out work/states/rpg_field.mss, then play.py/emu.py from
-    that state: A, A to clear the floor message, then walk down/up (90 frames each) until an encounter.
+  - Recon, identity/roundtrip/marker builds, relocation, VWF engine + font, all script tables translated and
+    tone-reviewed (D8), name entry, HUD (D9/D10), RPG menus + battle panel (D11). See git log for detail.
+  - Debug tool: scene warp (docs/re/debug.md); story flags (`tools/debug/flags.lua`), RPG party fill + MP
+    (`party.lua`), RAM poke (`poke.lua`), story items + item screen (`items.lua`); route
+    `tools/routes/kowloon_pick.txt` (six-member party pick). docs/re/debug.md lists the RAM it uses.
+  - RPG checked in-game 2026-10-29: field Arts list, party-of-six pick (its names were still Japanese: fixed in
+    rpgui.json), Mudo / Ball Pops battle panels, art LCD names, Dazed / Blind / Numb. Heal arts renamed Heal /
+    Healmore / Healall (match the menu header).
+  - Shop prices "¥1000" (D12): PriceYen in asm/main.asm + ¥ glyph in tools/hudfont.py; 7-digit case checked.
+  - List padding fix: items with $56+ glyphs (narrow VWF) never got padded, leaving old pixels ("Diamond Ring |").
+    $00:D91C now pads at least once (asm/main.asm ListPad + VwfDraw pad path).
+  - Story item screen: circled 使 ("in use") -> circled ON (D13).
+  - Digit "1" now 2 px each side (advance 6): "1 PLAYER" read as "1PLAYER". Lint clean.
+  - In-game overflow probe: `tools/lua/overflow.lua` + `tools/overflow.py` (docs/re/windows.md); build writes
+    build/segs.json.
+  - Tank battle (Katashina) goes black from the warp: the original ROM does the same (JP debug ROM test), so it
+    needs real story state, not a translation bug.
 - **Next:**
-  1. RPG screens not reached: arts list (menu + battle), party-of-six screen, status ailments; need a party with
-     Marian/Akane (story flags or RAM poke of the party table) - extend tools/debug for it.
-  2. Shop price ¥ (digit entry $0B), circled 優, tank battle screen, unreached screens (results,
-     ending/credits, VS mode) per the graphics.md table.
-  3. In-game width check of menu tables marked in `tools/windows.json`.
-  4. Re-check $7F:FFF0-FFF5 (VWF RAM) is untouched during races.
-  5. Release script (bps + README + qa_gate).
-- **Open bugs:** none logged.
-- **Waiting on the user:** nothing (D9 HUD wording can be revisited).
+  1. VS mode widths (docs/re/windows.md): 7 clipped items; widen per-item `$56` + recentre the tilemap row in
+     bank $08 (28 hard-coded sites), then probe the other VS screens (Rounds, Camera, Course, Ranking).
+  2. Run the overflow probe over every reachable list/menu (shops, tune menu, RPG, file/save menus) and fix.
+  3. Car spec panel in VS car select still shows "1308000円" (a different drawer from PriceYen; also "cc", "ps",
+     "kgm", "kg", "SEC" unit tiles: check which are Japanese) - find its tiles/code.
+  4. Unreached screens: results/rankings, ending/credits (finale 1F63EF needs the race won), tank battle (needs
+     story state), parts list with a car ($17FD; mechanic scenes end without a car).
+  5. Re-check $7F:FFF0-FFF5 (VWF RAM) is untouched during races; release script (bps + README + qa_gate).
+- **Open bugs:** VS menu items clipped (Next 1). Car-select 円 (Next 3).
+- **Setup notes:** asar 1.91 built from source (AGENTS.md). build/jp_debug.sfc = original ROM + asm/debug.asm
+  (pad the dump to 3 MB, apply with asar) for "is this the original game's behaviour?" checks; its hub state
+  comes from the same name_ken route.
+- **Waiting on the user:** nothing (D12/D13 can be revisited).

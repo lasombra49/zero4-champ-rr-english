@@ -81,6 +81,9 @@ def build():
         ascii_map[chr(97 + i)] = f"{LO + i:02X}"
     for i in range(10):
         g, w = crop(font.glyph(rom, DIG + i))
+        if i == 1:  # 2 px of ink: with a 3 px advance "1 PLAYER" read as "1PLAYER"; 2 px each side instead
+            g = [[0, 0] + row[:-2] for row in g]
+            w += 3
         glyphs[DIG + i], widths[DIG + i] = g, w + 1
         ascii_map[str(i)] = f"{DIG + i:02X}"
     for ch, code in PUNCT.items():
