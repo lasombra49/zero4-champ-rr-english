@@ -34,5 +34,6 @@ asm/gen/vspoints.asm
 asm/gen/vsmenu.asm
 asm/gen/vsrank.asm
 asm/gen/rankbanner.asm
+asm/gen/carpanel.asm
 asm/gen/font.asm
 asm/gen/hud.asm

@@ -20,18 +20,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - VS tuning-points screen ("YOUR POINT") in English: tools/vspoints.py repacks block 0x191881 (2026-10-29).
   - VS menus: 13 clipped items widened (tools/vsmenu.py), VS RANKING in English (tools/vsrank.py default
     names, tools/rankbanner.py banners); all checked in-game.
+  - Car spec panel 円 -> YEN (tools/carpanel.py, block 0x1B0002, style of its SEC label); checked in VS car select.
   - In-game overflow probe: `tools/lua/overflow.lua` + `tools/overflow.py` (docs/re/windows.md); build writes
     build/segs.json.
   - Tank battle (Katashina) goes black from the warp: the original ROM does the same (JP debug ROM test), so it
     needs real story state, not a translation bug.
 - **Next:**
   2. Run the overflow probe over every reachable list/menu (shops, tune menu, RPG, file/save menus) and fix.
-  3. Car spec panel in VS car select still shows "1308000円" (a different drawer from PriceYen; also "cc", "ps",
-     "kgm", "kg", "SEC" unit tiles: check which are Japanese) - find its tiles/code.
   4. Unreached screens: results/rankings, ending/credits (finale 1F63EF needs the race won), tank battle (needs
      story state), parts list with a car ($17FD; mechanic scenes end without a car).
   5. Re-check $7F:FFF0-FFF5 (VWF RAM) is untouched during races; release script (bps + README + qa_gate).
-- **Open bugs:** Car-select 円 (Next 3).
+- **Open bugs:** none logged.
 - **Setup notes:** asar 1.91 built from source (AGENTS.md). build/jp_debug.sfc = original ROM + asm/debug.asm
   (pad the dump to 3 MB, apply with asar) for "is this the original game's behaviour?" checks; its hub state
   comes from the same name_ken route.

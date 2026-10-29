@@ -489,6 +489,7 @@ incsrc "gen/vspoints.asm"   ; VS tuning-points screen part names (tools/vspoints
 incsrc "gen/vsmenu.asm"     ; VS menu field widths for the English (tools/vsmenu.py)
 incsrc "gen/vsrank.asm"     ; VS ranking default record names (tools/vsrank.py)
 incsrc "gen/rankbanner.asm" ; VS ranking banners LAP / SPEED / MEDLEY (tools/rankbanner.py)
+incsrc "gen/carpanel.asm"   ; car spec panel price unit YEN (tools/carpanel.py)
 
 org $00ABAF
     jml PriceYen            ; was STZ $F5 / STZ $F6 / LDA #$0B / STA $F7 + the leading-zero loop (to $ABC6)

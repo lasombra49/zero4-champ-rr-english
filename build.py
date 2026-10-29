@@ -186,6 +186,7 @@ def main():
         import kbdglyphs
         import mkfont
         import rpgui
+        import carpanel
         import rankbanner
         import vsmenu
         import vspoints
@@ -198,6 +199,7 @@ def main():
             vsmenu.main()      # vsmenu.asm (VS menu field widths)
             vsrank.main()      # vsrank.asm (VS ranking default names)
             rankbanner.main()  # rankbanner.asm (VS ranking banners)
+            carpanel.main()    # carpanel.asm (car spec panel 円 -> YEN)
         rpgui.build_asm()      # rpg.asm
     rom, writes = build(mode)
     out = ROOT / "build"
