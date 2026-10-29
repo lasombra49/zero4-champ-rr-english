@@ -186,12 +186,18 @@ def main():
         import kbdglyphs
         import mkfont
         import rpgui
+        import rankbanner
+        import vsmenu
         import vspoints
+        import vsrank
         with contextlib.redirect_stdout(io.StringIO()):
             mkfont.main()      # font.asm, widths*.bin, tbl/en.tbl (read by build() below)
             hudfont.main()     # hud.asm, hud_months.asm
             kbdglyphs.main()   # kbd.asm
             vspoints.main()    # vspoints.asm (VS tuning-points screen)
+            vsmenu.main()      # vsmenu.asm (VS menu field widths)
+            vsrank.main()      # vsrank.asm (VS ranking default names)
+            rankbanner.main()  # rankbanner.asm (VS ranking banners)
         rpgui.build_asm()      # rpg.asm
     rom, writes = build(mode)
     out = ROOT / "build"

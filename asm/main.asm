@@ -486,6 +486,9 @@ incsrc "gen/kbd.asm"        ; name-entry key labels DEL / END (tools/kbdglyphs.p
 incsrc "gen/hud.asm"        ; HUD block (labels YRS / NO. / YEN, month letters), relocated (tools/hudfont.py)
 incsrc "gen/rpg.asm"        ; security-job RPG interface words (tools/rpgui.py, tools/rpgui.json)
 incsrc "gen/vspoints.asm"   ; VS tuning-points screen part names (tools/vspoints.py)
+incsrc "gen/vsmenu.asm"     ; VS menu field widths for the English (tools/vsmenu.py)
+incsrc "gen/vsrank.asm"     ; VS ranking default record names (tools/vsrank.py)
+incsrc "gen/rankbanner.asm" ; VS ranking banners LAP / SPEED / MEDLEY (tools/rankbanner.py)
 
 org $00ABAF
     jml PriceYen            ; was STZ $F5 / STZ $F6 / LDA #$0B / STA $F7 + the leading-zero loop (to $ABC6)
