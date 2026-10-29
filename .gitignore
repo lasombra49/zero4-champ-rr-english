@@ -30,5 +30,6 @@ tools/*/
 *.ppst
 evidence/private/
 asm/gen/rpg.asm
+asm/gen/vspoints.asm
 asm/gen/font.asm
 asm/gen/hud.asm

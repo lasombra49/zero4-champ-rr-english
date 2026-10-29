@@ -67,6 +67,7 @@ Decompressor `$00:89C1` (block pointer `$39-$3B`), per-tile loop `$00:89E9`, mod
 | race HUD | km / SEC / gear | | | already English |
 | driving school, mahjong select, parking job | | | | no tile Japanese seen (parking HUD "¥00"? check) |
 | tank battle (katashina) | | | | black in the tour run: re-check |
+| VS tuning points ("YOUR POINT", after VS car select) | 18 part names + 終了 | BG3 2bpp | file 0x19185F / block 0x191881 (map 0x800 + tiles $80-$1BF), list entry 0x036DCB | English (tools/vspoints.py; story part names, Traction C. as in the story list); checked in-game incl. highlight and greyed bought parts |
 | (not reached yet) | RPG battle screen, shop item screens, results/rankings screen, ending and credits, VS mode screens | | | add warps/routes |
 
 Static sweep: `tools/re/blocks.py` -> 563 blocks in work/re/blocks/ (match with `vramfind.py DUMP work/re/blocks`).

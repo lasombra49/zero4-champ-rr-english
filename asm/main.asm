@@ -485,6 +485,7 @@ incsrc "gen/font.asm"
 incsrc "gen/kbd.asm"        ; name-entry key labels DEL / END (tools/kbdglyphs.py)
 incsrc "gen/hud.asm"        ; HUD block (labels YRS / NO. / YEN, month letters), relocated (tools/hudfont.py)
 incsrc "gen/rpg.asm"        ; security-job RPG interface words (tools/rpgui.py, tools/rpgui.json)
+incsrc "gen/vspoints.asm"   ; VS tuning-points screen part names (tools/vspoints.py)
 
 org $00ABAF
     jml PriceYen            ; was STZ $F5 / STZ $F6 / LDA #$0B / STA $F7 + the leading-zero loop (to $ABC6)
