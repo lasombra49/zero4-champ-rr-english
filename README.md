@@ -1,6 +1,6 @@
 # <Game title> English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
+Unofficial English fan translation of **<Zero 4 Champ RR>** (Snes, <publisher>, <year>): the source text and tools
 that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
@@ -35,12 +35,6 @@ cd <repo>
 python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
 python -X utf8 tools/check.py                          # tests + text lint
 ```
-
-## Support
-
-If you enjoy this translation, you can support my work on Ko-fi:
-
-[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/minhnhattonthat)
 
 ## Licence
 
