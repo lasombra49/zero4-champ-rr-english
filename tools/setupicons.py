@@ -102,6 +102,10 @@ def build_pedals(rom):
             for x in cols:
                 if px[y][x] == ink:
                     px[y][x] = ground
+        frame = px[28][cols.start]             # チ's tail reaches the blue pedal's frame row (QA round 3)
+        for x in cols:
+            if px[28][x] == ink:
+                px[28][x] = frame
         glyphs = [PEDAL_L if ch == "L" else F35[ch] for ch in word]
         n = sum(len(g[0]) for g in glyphs) + len(glyphs) - 1
         assert n <= len(PEDAL_ROWS), f"{word} needs {n} rows"
