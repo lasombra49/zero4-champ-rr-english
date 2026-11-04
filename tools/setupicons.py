@@ -87,6 +87,9 @@ def build(rom):
                         assert px[Y0 + gy][x + gx] == GROUND, f"icon {i}: {word} hits the frame"
                         px[Y0 + gy][x + gx] = INK
             x += 4
+        if px[Y0][X0] == INK and px[Y0][X0 - 1] not in (GROUND, INK):
+            px[Y0][X0] = GROUND     # the cut corner's edge is right of it at row 4: round the first letter's
+                                    # top-left so they don't touch (QA round 4: STOCK's S)
         icon_put(d, i, px)
     return bytes(d)
 
