@@ -35,7 +35,8 @@ PEDALS = [("CLUTCH", range(4, 14), 0xE, 0xF), ("BRAKE", range(19, 29), 0xB, 0xC)
 PEDAL_ROWS = range(4, 26)   # in game the pedals' row 26+ can drop out (busy sprite line; QA round 2 saw CLUTCH's
                             # H cut), so labels end at row 25; a narrow L (PEDAL_L) makes CLUTCH 22 rows
 PEDAL_L = ["#.", "#.", "#.", "#.", "##"]
-INK, GROUND, X0, Y0 = 7, 6, 4, 3
+INK, GROUND, X0, Y0 = 7, 6, 3, 4   # rows 4-8 from column 3: a free column before the cut corner and before the
+                                   # right border (rows 3-7 from column 4 ran into the border, user review)
 
 
 def get4(d, t):
@@ -72,9 +73,9 @@ def build(rom):
     assert len(d) == 0x2000
     for i, word in LABELS.items():
         px = icon_get(d, i)
-        for y in range(1, 8):                       # wipe the katakana (ink 5/7/8/9; dakuten reach row 1),
+        for y in range(1, 9):                       # wipe the katakana (ink 5/7/8/9; dakuten reach row 1),
                                                     # keep the corner (6/D) and border (C)
-            for x in range(3, 23):
+            for x in range(1, 23):
                 if px[y][x] in (5, 7, 8, 9):
                     px[y][x] = GROUND
         assert len(word) * 4 - 1 <= 19
