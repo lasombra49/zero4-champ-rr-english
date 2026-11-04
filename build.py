@@ -191,6 +191,8 @@ def main():
         import rankbanner
         import shopicons
         import shortarts
+        import tankhelp
+        import tanklogo
         import vsmenu
         import vspoints
         import vsrank
@@ -206,6 +208,8 @@ def main():
             shortarts.main()   # shortarts.asm (RPG Arts popup short names)
             credits.main()     # credits.asm (staff credits after the win ending)
             shopicons.main()   # shopicons.asm (story shop icons BUY / SELL / TUNE / PARTS)
+            tankhelp.main()    # tankhelp.asm (Tank Battle help screens)
+            tanklogo.main()    # tanklogo.asm (Tank Battle title logo)
         rpgui.build_asm()      # rpg.asm
     rom, writes = build(mode)
     out = ROOT / "build"

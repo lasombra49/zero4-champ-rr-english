@@ -74,6 +74,7 @@ Decompressor `$00:89C1` (block pointer `$39-$3B`), per-tile loop `$00:89E9`, mod
 | win ending scenes (finale 1F63EF group 0x11) | crowd, parade car, Media Rings backdrop, "Fin" | | | already English (sponsor logos are real brands) |
 | story shop icon (Pro Street shops, sprite 0 at x 216 y 7) | 買う 売る チューン パーツ | OBJ 4bpp, VRAM word $6000 | block 0x1B8189 (64 tiles; four 32x32 icons in a 16-tile-wide sheet) | English: BUY SELL TUNE PARTS (D17, tools/shopicons.py); BUY checked in-game |
 | story parts shop / tune shop (Pro Street, shop type $17F9+$17E2 = 3 / 2; route in docs/re/debug.md) | item grid prices, names, descriptions, tune list | | | English; all 12 parts and 6 tunes checked; buy prompt fixed (D17) |
+| Tank Battle minigame (warp: `warp.py room --var STUB=0x01F758`; title, attract help, VS.MAN / VS.COM) | logo 戦車対戦; help screens; power-up icons 小 中 大 LIFE, 連 | OBJ 4bpp sprite block 0x1CB0F6 (logo $180 $184 $1C8 $1CC + tops $188 $18C $168-$17F, icons $100-$11F); BG3 maps block 0x1CE26E over font 0x1CDAD4 | English (D18, tools/tanklogo.py + tools/tankhelp.py); title, attract and a VS.MAN game checked |
 | VS race result sprites | FLYING / WIN! / DRAW, course + RANKING label | OBJ | | already English (OBJ dump in a VS race); the player car never leaves neutral from scripted input, original too |
 
 Static sweep: `tools/re/blocks.py` -> 563 blocks in work/re/blocks/ (match with `vramfind.py DUMP work/re/blocks`).

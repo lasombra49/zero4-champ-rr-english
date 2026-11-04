@@ -38,5 +38,7 @@ asm/gen/carpanel.asm
 asm/gen/shortarts.asm
 asm/gen/credits.asm
 asm/gen/shopicons.asm
+asm/gen/tankhelp.asm
+asm/gen/tanklogo.asm
 asm/gen/font.asm
 asm/gen/hud.asm
