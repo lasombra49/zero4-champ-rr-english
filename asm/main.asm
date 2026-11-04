@@ -47,6 +47,8 @@ org $018C81
     db $36                  ; slot line DMA size, top row: 0x34 -> 0x36 bytes
 org $018CB5
     db $36                  ; slot line DMA size, bottom row
+org $018B99
+    jml SlotDaysBlank       ; was CMP #$00 / BNE $8BCD (empty slot: no label, so blank the extra column)
 
 ; Per-character DMA: 3 tile columns (96 bytes) instead of 2, since a shifted glyph can span three.
 org $00DBA9
@@ -487,7 +489,23 @@ PriceYen:                   ; A8 X8, from $00:ABAF; $F0-$F4 hold the digits (F0 
     sta $EF,x
     jml $00ABC6             ; the game's draw
 
-KeepMask:                   ; padding: keep the left n px of the first column (n = shift 0-7)
+; Save slots, empty slot: the " days" label copy (which now also fills column 29, the extra uploaded column) is
+; skipped, so that column kept a stale tile (QA tour: marks after "No Data"). Blank it like the digit cells.
+SlotDaysBlank:              ; A8 X8, from $01:8B99 with the pulled flag in A; Y = 16, [$00] / [$03] = line rows
+    cmp #$00
+    bne .empty
+    jml $018B9D             ; slot with data: copy the label as before
+.empty:
+    lda #$80                ; tile $2580, the blank of the digit cells
+    sta [$00],y
+    sta [$03],y
+    iny
+    lda #$25
+    sta [$00],y
+    sta [$03],y
+    rtl                     ; was BNE $8BCD (RTL)
+
+KeepMask:                  ; padding: keep the left n px of the first column (n = shift 0-7)
     db $00,$80,$C0,$E0,$F0,$F8,$FC,$FE
 Widths:
     incbin "gen/widths.bin"
