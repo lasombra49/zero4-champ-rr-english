@@ -2,8 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** script, graphics and in-game checks done for every screen reached; release script written (9).
-  Remaining before a 1.0: the visual-QA tour + gate, and the user's go-ahead.
+- **Phase:** 1.0 built (2026-11-04): release/v1.0/Zero4ChampRR_EN_v1.0.zip, patched CRC32 BCB442F3, visual-QA
+  gate 101/101 sheets (tools/tour.py, docs/visual-qa-brief.md, 3 review rounds, fixes D20). Publishing: this
+  session may not create GitHub releases (403); the user runs `gh release create` (notes in release/v1.0/notes.md).
+  The repo is private: making it public is the user's call.
 - **Done:**
   - Recon, identity/roundtrip/marker builds, relocation, VWF engine + font, all script tables translated and
     tone-reviewed (D8), name entry, HUD (D9/D10), RPG menus + battle panel (D11). See git log for detail.
