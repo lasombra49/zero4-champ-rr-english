@@ -32,6 +32,21 @@ TILEMAP = {
         17: 0x07F, 18: 0x080, 19: 0x081, 20: 0x082, 21: 0x083, 22: 0x084},
 }
 KEEP = {0x037}
+# PANIC's top rows (map rows 10-13, cols 8-22, from the same VRAM dump; no flips). Rows 10-11 also hold the
+# katakana's dark shadows and outlines, which floated above PANIC once the katakana went (user review): every
+# non-zero pixel there that is not connected to a PANIC letter face is erased (strays()).
+PANIC_MAP = {
+    10: {9: 0x034, 10: 0x035, 11: 0x036, 12: 0x037, 13: 0x038, 14: 0x039, 15: 0x03A, 16: 0x085, 17: 0x086,
+         18: 0x087, 19: 0x088, 20: 0x089, 21: 0x08A, 22: 0x08B},
+    11: {8: 0x03B, 9: 0x03C, 10: 0x03D, 11: 0x03D, 12: 0x03E, 13: 0x03F, 14: 0x040, 15: 0x041, 16: 0x08C,
+         17: 0x08D, 18: 0x08E, 19: 0x08F, 20: 0x090, 21: 0x091, 22: 0x092},
+    12: {8: 0x042, 9: 0x03D, 10: 0x043, 11: 0x044, 12: 0x045, 13: 0x046, 14: 0x047, 15: 0x048, 16: 0x093,
+         17: 0x094, 18: 0x095, 19: 0x096, 20: 0x03D, 21: 0x03D, 22: 0x097},
+    13: {8: 0x049, 9: 0x04A, 10: 0x04B, 11: 0x04C, 12: 0x04D, 13: 0x04E, 14: 0x04F, 15: 0x050, 16: 0x098,
+         17: 0x099, 18: 0x09A, 19: 0x03D, 20: 0x09B, 21: 0x09C, 22: 0x09D},
+}
+FACES = {3, 4, 5, 6}     # PANIC's letter faces: yellow, pink, green, purple
+STRAY_TOP = 3            # PANIC's highest pixel (P's peak) is row 10 line 3; lines 0-2 are all katakana shadow
 # row 10 (PANIC's top row) still holds the tails of ブ (red 7/12) and リ (green 5/14): clear just those colours
 TAILS = {0x085: {7, 12}, 0x087: {5, 14}, 0x088: {5, 14}, 0x089: {5, 14}}
 PAINT_ROWS, PAINT_COLS = range(5, 9), range(10, 23)
@@ -79,7 +94,8 @@ def paint_pixels():
     w, h = len(PAINT_COLS) * 8, len(PAINT_ROWS) * 8
     px = [[0] * w for _ in range(h)]
     total = len(LETTERS) * LW + (len(LETTERS) - 1) * GAP + SH
-    x0, y0 = (w - total) // 2, (h - LH - SH) // 2
+    x0, y0 = 0, (h - LH - SH) // 2     # flush left: the area (x 80-183) sits right of the screen centre, so this
+                                        # centres ROACH on the screen (x 128; PANIC 125.5) (user review)
     masks = [letter_mask(ch) for ch, _ in LETTERS]
     for k, (ch, col) in enumerate(LETTERS):            # shadows first, then faces
         for y in range(LH):
@@ -92,6 +108,42 @@ def paint_pixels():
                 if masks[k][y][x]:
                     px[y0 + y][x0 + k * (LW + GAP) + x] = col
     return px
+
+
+def strays(d):
+    """Erase the katakana shadow left in PANIC's top rows: flood from the letter faces (rows 12-13) through
+    non-zero pixels (8-connected, never above line STRAY_TOP of row 10); clear what rows 10-11 hold outside it."""
+    c0, w = 8, 15 * 8
+    px = [[0] * w for _ in range(32)]
+    for r, cells in PANIC_MAP.items():
+        for c, t in cells.items():
+            p = get4(d, t)
+            for y in range(8):
+                px[(r - 10) * 8 + y][(c - c0) * 8:(c - c0) * 8 + 8] = p[y]
+    keep = {(y, x) for y in range(16, 32) for x in range(w) if px[y][x] in FACES}
+    todo = list(keep)
+    while todo:
+        y, x = todo.pop()
+        for yy in (y - 1, y, y + 1):
+            for xx in (x - 1, x, x + 1):
+                if STRAY_TOP <= yy < 32 and 0 <= xx < w and px[yy][xx] and (yy, xx) not in keep:
+                    keep.add((yy, xx))
+                    todo.append((yy, xx))
+    uses = {}
+    for cells in PANIC_MAP.values():
+        for t in cells.values():
+            uses[t] = uses.get(t, 0) + 1
+    for r in (10, 11):
+        for c, t in PANIC_MAP[r].items():
+            p = get4(d, t)
+            hit = False
+            for y in range(8):
+                for x in range(8):
+                    if p[y][x] and ((r - 10) * 8 + y, (c - c0) * 8 + x) not in keep:
+                        p[y][x], hit = 0, True
+            if hit:
+                assert uses[t] == 1 and t not in KEEP, f"stray pixels in shared tile ${t:03X}"
+                put4(d, t, p)
 
 
 def build(rom):
@@ -110,6 +162,7 @@ def build(rom):
         put4(d, t, [[0] * 8 for _ in range(8)])
     for t, cols in TAILS.items():
         put4(d, t, [[0 if v in cols else v for v in row] for row in get4(d, t)])
+    strays(d)
     px = paint_pixels()
     for i, r in enumerate(PAINT_ROWS):
         for j, c in enumerate(PAINT_COLS):

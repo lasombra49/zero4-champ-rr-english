@@ -43,9 +43,15 @@ NARROW = {  # SPEED in the 40 px slot, with room on both sides
     "P": ["1111.", "11111", "11.11", "11.11", "11.11", "11111", "1111.", "11...", "11...", "11...", "11...", "11..."],
     "E": ["1111", "1111", "11..", "11..", "11..", "111.", "111.", "11..", "11..", "11..", "1111", "1111"],
     "D": ["1111.", "11111", "11.11", "11.11", "11.11", "11.11", "11.11", "11.11", "11.11", "11.11", "11111", "1111."],
+    "M": G["M"],
+    "L": ["11.."] * 10 + ["1111", "1111"],
+    "Y": ["11.11", "11.11", "11.11", "11.11", "11111", ".111.", ".111.", ".111.", ".111.", ".111.", ".111.", ".111."],
 }
-# (word, map, first row, first col, cells wide, px kept from the original at the left, font)
-WORDS = [("LAP", 0, 2, 14, 5, 0, G), ("SPEED", 1, 2, 14, 5, 0, NARROW), ("MEDLEY", 1, 29, 9, 7, 4, G)]
+PLAIN_BOTTOM = 0x097   # a frame-bottom tile with nothing above it: lines 1-7 of every word's bottom-row cell
+# (word, map, first row, first col, cells wide, px kept from the original at the left, font). The bottom frame
+# row's line 0 holds the dark outline under the letters; the katakana's was left there ("_LAP", user review),
+# so it is redrawn from the English. MEDLEY uses the narrow letters: in G it ran into TOP5 (user review).
+WORDS = [("LAP", 0, 2, 14, 5, 0, G), ("SPEED", 1, 2, 14, 5, 0, NARROW), ("MEDLEY", 1, 29, 9, 7, 4, NARROW)]
 
 
 def px4(t, n):
@@ -74,15 +80,16 @@ def entry(t, mp, r, c):
 
 def word_pixels(t, word, mp, r0, c0, n, keep, font):
     w = n * 8
-    px = [[PLATE[y] for _ in range(w)] for y in range(16)]
+    plain = px4(t, PLAIN_BOTTOM)
+    px = [[PLATE[y] for _ in range(w)] for y in range(16)] + [list(plain[y]) * n for y in range(8)]
     for k in range(-(-keep // 8)):        # frame pixels at the left (Medley)
-        for half in (0, 1):
+        for half in (0, 1, 2):
             p = px4(t, entry(t, mp, r0 + half, c0 + k) & 0x3FF)
             for y in range(8):
                 for x in range(8):
                     if k * 8 + x < keep:
                         px[half * 8 + y][k * 8 + x] = p[y][x]
-    core = [[0] * w for _ in range(16)]
+    core = [[0] * w for _ in range(24)]
     width = sum(len(font[ch][0]) for ch in word) + 2 * (len(word) - 1)
     x = keep + (w - keep - width) // 2
     assert x - 1 >= keep and x + width < w, f"{word} does not fit"
@@ -92,8 +99,8 @@ def word_pixels(t, word, mp, r0, c0, n, keep, font):
                 if b == "1":
                     core[TOP + y][x + i] = 1
         x += len(font[ch][0]) + 2
-    for y in range(16):
-        for x in range(w):
+    for y in range(17):                   # row 16 = the bottom frame row's line 0: only the dark outline
+        for x in range(keep if y == 16 else 0, w):
             if core[y][x]:
                 px[y][x] = FILL[y]
             elif x + 1 < w and core[y][x + 1]:
@@ -113,13 +120,13 @@ def build(rom):
     cells, want = [], {}
     for word, mp, r0, c0, n, keep, font in WORDS:
         px = word_pixels(t, word, mp, r0, c0, n, keep, font)
-        for half in (0, 1):
+        for half in (0, 1, 2):
             for k in range(n):
                 cells.append((mp, r0 + half, c0 + k))
                 want[cells[-1]] = [row[k * 8:k * 8 + 8] for row in px[half * 8:half * 8 + 8]]
     cellset = set(cells)
     pool = sorted({entry(t, *c) & 0x3FF for c in cells if use[entry(t, *c) & 0x3FF] <= cellset})
-    got, free = {}, list(pool)
+    got, free = {enc4(px4(t, PLAIN_BOTTOM)): PLAIN_BOTTOM}, list(pool)
     for c in cells:
         data = enc4(want[c])
         if data in got:

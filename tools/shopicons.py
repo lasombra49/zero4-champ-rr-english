@@ -16,7 +16,7 @@ import z4gfx  # noqa: E402
 
 BLOCK = 0x1B8189
 WORDS = ["BUY", "SELL", "TUNE", "PARTS"]
-TOP = 19                  # first text row; rows 18 (icons 0-2) to 29 are cleared
+TOP = 20                  # first text row; rows 18 (icons 0-2) to 29 are cleared
 G9 = {  # 9 rows, stretched to 11 like rpgfont.NARROW (rows 1 and 6 doubled)
     "A": [".##.", "#..#", "#..#", "#..#", "####", "#..#", "#..#", "#..#", "#..#"],
     "B": ["###.", "#..#", "#..#", "#..#", "###.", "#..#", "#..#", "#..#", "###."],
@@ -30,7 +30,9 @@ G9 = {  # 9 rows, stretched to 11 like rpgfont.NARROW (rows 1 and 6 doubled)
     "U": ["#..#", "#..#", "#..#", "#..#", "#..#", "#..#", "#..#", "#..#", ".##."],
     "Y": ["#..#", "#..#", "#..#", "#..#", ".##.", ".##.", ".##.", ".##.", ".##."],
 }
-G = {k: v[:2] + v[1:7] + v[6:] for k, v in G9.items()}
+# stretched to 10 rows (row 2, a plain stem row, doubled), drawn in rows 20-29: PARTS's turbo art ends at row 18, so this
+# leaves a free row under it (11 rows from row 19 touched it; user review)
+G = {k: v[:3] + v[2:] for k, v in G9.items()}
 
 
 def get4(d, t):
@@ -66,7 +68,7 @@ def build(rom):
             assert all(v in (1, 2, 3) for v in px[y][1:31]), f"icon {i} row {y}: art in the text area"
             px[y][1:31] = [1] * 30
         w = sum(len(G[c][0]) for c in word) + len(word) - 1
-        x = (32 - w - 1) // 2 + 1   # +1 px shade on the right
+        x = 1 + (30 - w) // 2       # ink + 1 px shade (w + 1 px) centred on the ground x 1-30
         assert x >= 2 and x + w + 1 <= 30, f"{word} is {w} px"
         for c in word:
             g = G[c]
@@ -75,7 +77,7 @@ def build(rom):
                     if ch == "#":
                         px[TOP + gy][x + gx] = 2
             x += len(g[0]) + 1
-        for y in range(TOP, TOP + 11):
+        for y in range(TOP, TOP + len(G["A"])):
             for xx in range(30, 1, -1):
                 if px[y][xx] == 1 and px[y][xx - 1] == 2:
                     px[y][xx] = 3
