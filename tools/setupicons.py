@@ -16,6 +16,9 @@ import z4gfx  # noqa: E402
 
 BLOCK = 0x171D5E
 LABELS = {3: "SUPER", 4: "HYPER", 5: "INT-C", 9: "SLICK", 13: "STOCK"}
+# icon -> (font, top row): SUPER / HYPER small in rows 4-7; INT-C (square box, no cut corner) raised to rows 2-6
+# so it clears its intercooler art at row 9; SLICK / STOCK art starts at row 11, rows 4-8 leave two free rows
+LAYOUT = {3: ("F34", 4), 4: ("F34", 4), 5: ("F35", 2), 9: ("F35", 4), 13: ("F35", 4)}
 F35 = {
     "S": ["###", "#..", "###", "..#", "###"], "U": ["#.#", "#.#", "#.#", "#.#", "###"],
     "P": ["###", "#.#", "###", "#..", "#.."], "E": ["###", "#..", "##.", "#..", "###"],
@@ -27,6 +30,13 @@ F35 = {
     "O": ["###", "#.#", "#.#", "#.#", "###"], "A": ["###", "#.#", "###", "#.#", "#.#"],
     "B": ["##.", "#.#", "##.", "#.#", "##."], "G": ["###", "#..", "#.#", "#.#", "###"],
 }
+# 3x4 capitals for SUPER / HYPER: their charger art starts at row 9, so the label must end by row 7 (one free
+# row), and the cut corner + right border leave no room to start higher with 5-row letters (user review)
+F34 = {
+    "S": [".##", "#..", "..#", "##."], "U": ["#.#", "#.#", "#.#", "###"], "P": ["###", "#.#", "###", "#.."],
+    "E": ["##", "##", "#.", "##"], "R": ["##.", "#.#", "##.", "#.#"], "H": ["#.#", "###", "#.#", "#.#"],
+    "Y": ["#.#", "#.#", ".#.", ".#."],
+}   # E is 2 wide: SUPER / HYPER take 18 px from column 4, clear of the corner (a rounded H read badly)
 # Driving-school pedal panel: block 0x1809FD (OBJ tiles from 0, 16 per row), sprites $040 (32x32) + $044 / $064
 # (16x16) = 48x32 px from tile $040: three pedals with vertical katakana クラッチ / ブレーキ / アクセル.
 # English runs down each pedal, rotated 90 degrees clockwise (3x5 capitals, 4 rows per letter).
@@ -76,19 +86,23 @@ def build(rom):
         for y in range(1, 9):                       # wipe the katakana (ink 5/7/8/9; dakuten reach row 1),
                                                     # keep the corner (6/D) and border (C)
             for x in range(1, 23):
-                if px[y][x] in (5, 7, 8, 9):
+                if px[y][x] in (1, 5, 7, 8, 9):     # 1: two dark katakana pixels left on HYPER (user review)
                     px[y][x] = GROUND
-        assert len(word) * 4 - 1 <= 19
-        x = X0
+        font, y0 = LAYOUT[i]
+        x0 = X0 + 1 if font == "F34" else X0
+        font = F34 if font == "F34" else F35
+        assert x0 + sum(len(font[ch][0]) + 1 for ch in word) - 1 <= 22, f"icon {i}: {word} reaches the border"
+        assert all(px[y0 + len(font["H"])][x] == GROUND for x in range(1, 23)), f"icon {i}: no free row below"
+        x = x0
         for ch in word:
-            for gy, row in enumerate(F35[ch]):
+            for gy, row in enumerate(font[ch]):
                 for gx, c in enumerate(row):
                     if c == "#":
-                        assert px[Y0 + gy][x + gx] == GROUND, f"icon {i}: {word} hits the frame"
-                        px[Y0 + gy][x + gx] = INK
-            x += 4
-        if px[Y0][X0] == INK and px[Y0][X0 - 1] not in (GROUND, INK):
-            px[Y0][X0] = GROUND     # the cut corner's edge is right of it at row 4: round the first letter's
+                        assert px[y0 + gy][x + gx] == GROUND, f"icon {i}: {word} hits the frame"
+                        px[y0 + gy][x + gx] = INK
+            x += len(font[ch][0]) + 1
+        if px[y0][x0] == INK and px[y0][x0 - 1] not in (GROUND, INK):
+            px[y0][x0] = GROUND     # the cut corner's edge is right of it at row 4: round the first letter's
                                     # top-left so they don't touch (QA round 4: STOCK's S)
         icon_put(d, i, px)
     return bytes(d)

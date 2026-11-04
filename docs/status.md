@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1.0 built (2026-11-04): release/v1.0/Zero4ChampRR_EN_v1.0.zip, patched CRC32 E82B18D6 (rebuilt after
-  the race setup label fix), visual-QA gate 101/101 sheets (tools/tour.py, docs/visual-qa-brief.md, 4 review
+- **Phase:** 1.0 built (2026-11-04): release/v1.0/Zero4ChampRR_EN_v1.0.zip, patched CRC32 DD50A7B5 (rebuilt after
+  the race setup label fixes: SUPER/HYPER in 3x4 letters rows 4-7, INT-C rows 2-6, clear of the part art), visual-QA gate 101/101 sheets (tools/tour.py, docs/visual-qa-brief.md, 4 review
   rounds, fixes D20). Publishing: this
   session may not create GitHub releases (403); the user runs `gh release create` (notes in release/v1.0/notes.md).
   The repo is private: making it public is the user's call.
