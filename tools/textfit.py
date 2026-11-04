@@ -164,6 +164,8 @@ def fit_segment(seg, prof):
     """Wrapped token string for a segment's en (list items: single line, no wrapping)."""
     term = terminator(seg["jp"])
     en = seg["en"]
+    if prof.get("indent_jp") and seg["jp"].startswith("　") and en and not en.startswith(" "):
+        en = "   " + en   # the JP's 12 px full-width space margin (3 spaces of 4 px; mahjong picker, QA round 2)
     if seg["list"]:
         limit = max(jp_line_w(seg["jp"][: -len(term)] if term else seg["jp"]), 24)
         limit = max(limit, prof.get("item_px", 0))  # windows.json widens an item's limit, never narrows it

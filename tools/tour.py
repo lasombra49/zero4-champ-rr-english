@@ -105,6 +105,11 @@ def run(case, which):
         args += ["--mash", str(case["mash"])]
     if case.get("pre"):
         args += ["--state-out", str(out / "end.mss")]
+    if case.get("boot"):   # empty battery save: Mesen keeps the last run's .srm, which skipped name entry
+        blank = ROOT / "work" / "qa" / "blank.srm"
+        if not blank.exists():
+            blank.write_bytes(bytes(8192))
+        args += ["--sav", str(blank)]
     if case.get("from_pre"):
         args += ["--state-in", str(out.parent / case["from_pre"] / "end.mss")]
     elif not case.get("boot"):

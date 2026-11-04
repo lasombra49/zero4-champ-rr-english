@@ -32,7 +32,9 @@ F35 = {
 # English runs down each pedal, rotated 90 degrees clockwise (3x5 capitals, 4 rows per letter).
 PEDAL_BLOCK = 0x1809FD
 PEDALS = [("CLUTCH", range(4, 14), 0xE, 0xF), ("BRAKE", range(19, 29), 0xB, 0xC), ("GAS", range(34, 44), 0x8, 0x9)]
-PEDAL_ROWS = range(4, 28)
+PEDAL_ROWS = range(4, 26)   # in game the pedals' row 26+ can drop out (busy sprite line; QA round 2 saw CLUTCH's
+                            # H cut), so labels end at row 25; a narrow L (PEDAL_L) makes CLUTCH 22 rows
+PEDAL_L = ["#.", "#.", "#.", "#.", "##"]
 INK, GROUND, X0, Y0 = 7, 6, 4, 3
 
 
@@ -96,19 +98,21 @@ def build_pedals(rom):
     d = bytearray(z4gfx.decompress(rom, PEDAL_BLOCK)[0])
     px = panel_get(d)
     for word, cols, ground, ink in PEDALS:
-        for y in PEDAL_ROWS:
+        for y in range(4, 28):                 # erase the katakana over the whole face
             for x in cols:
                 if px[y][x] == ink:
                     px[y][x] = ground
-        n = len(word) * 4 - 1
-        assert n <= len(PEDAL_ROWS)
-        y0 = PEDAL_ROWS.start + (len(PEDAL_ROWS) - n) // 2
+        glyphs = [PEDAL_L if ch == "L" else F35[ch] for ch in word]
+        n = sum(len(g[0]) for g in glyphs) + len(glyphs) - 1
+        assert n <= len(PEDAL_ROWS), f"{word} needs {n} rows"
+        y = PEDAL_ROWS.start + (len(PEDAL_ROWS) - n) // 2
         x0 = cols.start + (len(cols) - 5) // 2
-        for k, ch in enumerate(word):          # rotate clockwise: glyph (gx, gy) -> (x0 + 4 - gy, y + gx)
-            for gy, row in enumerate(F35[ch]):
+        for g in glyphs:                       # rotate clockwise: glyph (gx, gy) -> (x0 + 4 - gy, y + gx)
+            for gy, row in enumerate(g):
                 for gx, c in enumerate(row):
                     if c == "#":
-                        px[y0 + 4 * k + gx][x0 + 4 - gy] = ink
+                        px[y + gx][x0 + 4 - gy] = ink
+            y += len(g[0]) + 1
     for ty in range(4):
         for tx in range(6):
             put4(d, 0x40 + ty * 16 + tx, [r[tx * 8:tx * 8 + 8] for r in px[ty * 8:ty * 8 + 8]])
