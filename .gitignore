@@ -43,5 +43,6 @@ asm/gen/tanklogo.asm
 asm/gen/roachinfo.asm
 asm/gen/roachgfx.asm
 asm/gen/roachlogo.asm
+asm/gen/setupicons.asm
 asm/gen/font.asm
 asm/gen/hud.asm

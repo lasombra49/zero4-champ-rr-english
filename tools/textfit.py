@@ -112,6 +112,20 @@ def profile(table_name, kind, segments):
     return prof, over
 
 
+def balance(para, px):
+    """No one-word last line (QA tour: "...the big / day."): pull words down from the line above while the last
+    line has one word, the line above keeps two or more, and the last line still fits. Line count unchanged."""
+    while len(para) >= 2:
+        prev, last = para[-2].split(" "), para[-1].split(" ")
+        if len(last) != 1 or len(prev) < 3:
+            break
+        moved = " ".join([prev[-1]] + last)
+        if text_w(moved) > px:
+            break
+        para[-2], para[-1] = " ".join(prev[:-1]), moved
+    return para
+
+
 def wrap(en, px, lines, term):
     """Authored English -> token string with {br}/{end} breaks and the terminator. Returns (text, problems)."""
     problems = []
@@ -120,18 +134,23 @@ def wrap(en, px, lines, term):
         out_lines = []
         for forced in page.split("{br}"):
             words = [w for w in forced.strip().split(" ") if w != ""]
+            if not words and forced:          # a spacer line (" ", as the JP's 　 lines): keep one space, an
+                out_lines.append(" ")         # empty line made the shop's "Money:" line vanish (QA tour)
+                continue
             cur = ""
+            para = []
             for w in words:
                 cand = (cur + " " + w) if cur else w
                 if text_w(cand) <= px:
                     cur = cand
                 else:
                     if cur:
-                        out_lines.append(cur)
+                        para.append(cur)
                     cur = w
                     if text_w(w) > px:
                         problems.append(f"word wider than {px}px: {w}")
-            out_lines.append(cur)
+            para.append(cur)
+            out_lines.extend(balance(para, px))
         # split into pages of `lines`
         chunk = [out_lines[i:i + lines] for i in range(0, len(out_lines), lines)]
         if len(chunk) > 1 and len(chunk[-1]) == 1 and text_w(chunk[-1][0]) < 90:

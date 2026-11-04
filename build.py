@@ -192,6 +192,7 @@ def main():
         import roachgfx
         import roachinfo
         import roachlogo
+        import setupicons
         import shopicons
         import shortarts
         import tankhelp
@@ -216,6 +217,7 @@ def main():
             roachinfo.main()   # roachinfo.asm (Roach Panic INFORMATION pages, clear message)
             roachgfx.main()    # roachgfx.asm (Roach Panic HUD words, Is this OK? / YES NO)
             roachlogo.main()   # roachlogo.asm (Roach Panic title ROACH)
+            setupicons.main()  # setupicons.asm (race setup icon labels, driving-school pedals)
         rpgui.build_asm()      # rpg.asm
     rom, writes = build(mode)
     out = ROOT / "build"

@@ -39,7 +39,13 @@ Standing non-bugs, `ok`:
 - the staff credits: some names scroll under a different role than their neighbours (original order);
 - the Tank Battle and Roach Panic minigames use all-capital 8x8 lettering by design; their bomb / power-up icons
   are separate sprites placed over gaps left in the text;
-- sponsor logos (HONDA, TOYOTA, MAZDA, NISSAN, MMC, MEDIA RINGS) are real brand marks, not text to translate.
+- sponsor logos (HONDA, TOYOTA, MAZDA, NISSAN, MMC, MEDIA RINGS) are real brand marks, not text to translate;
+- the Chinatown street art (old lady's shop scene: 中華街 gate, shop signs) keeps its Chinese signage (D20);
+- scene_family_mechanic and scene_opening stay in the room (they need other story state; the original's warp does
+  the same; the opening is covered by name_entry_opening);
+- a one-word last line is an issue only when the line above has three or more words and the pair would fit
+  (the wrapper balances those since D20); "Hi." / a lone name on its own line can be the JP's own break;
+- "disco feever" is the old lady's mispronunciation (00D412), on purpose.
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:
