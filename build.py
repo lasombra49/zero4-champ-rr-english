@@ -189,6 +189,9 @@ def main():
         import carpanel
         import credits
         import rankbanner
+        import roachgfx
+        import roachinfo
+        import roachlogo
         import shopicons
         import shortarts
         import tankhelp
@@ -209,7 +212,10 @@ def main():
             credits.main()     # credits.asm (staff credits after the win ending)
             shopicons.main()   # shopicons.asm (story shop icons BUY / SELL / TUNE / PARTS)
             tankhelp.main()    # tankhelp.asm (Tank Battle help screens)
-            tanklogo.main()    # tanklogo.asm (Tank Battle title logo)
+            tanklogo.main()    # tanklogo.asm (Tank Battle title logo, power-up icons)
+            roachinfo.main()   # roachinfo.asm (Roach Panic INFORMATION pages, clear message)
+            roachgfx.main()    # roachgfx.asm (Roach Panic HUD words, Is this OK? / YES NO)
+            roachlogo.main()   # roachlogo.asm (Roach Panic title ROACH)
         rpgui.build_asm()      # rpg.asm
     rom, writes = build(mode)
     out = ROOT / "build"

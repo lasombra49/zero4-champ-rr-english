@@ -40,5 +40,8 @@ asm/gen/credits.asm
 asm/gen/shopicons.asm
 asm/gen/tankhelp.asm
 asm/gen/tanklogo.asm
+asm/gen/roachinfo.asm
+asm/gen/roachgfx.asm
+asm/gen/roachlogo.asm
 asm/gen/font.asm
 asm/gen/hud.asm

@@ -508,7 +508,10 @@ incsrc "gen/shortarts.asm"  ; RPG field Arts popups read short art names (tools/
 incsrc "gen/credits.asm"    ; staff credits in English (tools/credits.py)
 incsrc "gen/shopicons.asm"  ; story shop icons BUY / SELL / TUNE / PARTS (tools/shopicons.py)
 incsrc "gen/tankhelp.asm"   ; Tank Battle help screens (tools/tankhelp.py)
-incsrc "gen/tanklogo.asm"   ; Tank Battle title logo (tools/tanklogo.py)
+incsrc "gen/tanklogo.asm"   ; Tank Battle title logo, power-up icons (tools/tanklogo.py)
+incsrc "gen/roachinfo.asm"  ; Roach Panic INFORMATION pages (tools/roachinfo.py)
+incsrc "gen/roachgfx.asm"   ; Roach Panic HUD words and Is this OK? banner (tools/roachgfx.py)
+incsrc "gen/roachlogo.asm"  ; Roach Panic title ROACH (tools/roachlogo.py)
 
 org $00ABAF
     jml PriceYen            ; was STZ $F5 / STZ $F6 / LDA #$0B / STA $F7 + the leading-zero loop (to $ABC6)
