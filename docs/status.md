@@ -2,8 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1.0 built (2026-11-04): release/v1.0/Zero4ChampRR_EN_v1.0.zip, patched CRC32 BCB442F3, visual-QA
-  gate 101/101 sheets (tools/tour.py, docs/visual-qa-brief.md, 3 review rounds, fixes D20). Publishing: this
+- **Phase:** 1.0 built (2026-11-04): release/v1.0/Zero4ChampRR_EN_v1.0.zip, patched CRC32 E82B18D6 (rebuilt after
+  the race setup label fix), visual-QA gate 101/101 sheets (tools/tour.py, docs/visual-qa-brief.md, 4 review
+  rounds, fixes D20). Publishing: this
   session may not create GitHub releases (403); the user runs `gh release create` (notes in release/v1.0/notes.md).
   The repo is private: making it public is the user's call.
 - **Done:**
@@ -19,13 +20,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     minigames; four placeholder item names (0031C7, never shown) blanked; tools/release.py; README filled in.
   - Overflow probe clean on all 26 scene warps, both endings and the shops.
 - **Next:**
-  1. Visual-QA tour: contact sheets of every screen (scene warps, endings, shops, minigames, VS), then
-     `qa_gate.py init work/qa/manifest.tsv <tour dirs>` and visual-qa subagent verdicts (skill
-     references/emulator-qa.md). `tools/release.py` (without --test) stops at the gate until then.
-  2. Ask the user: version number, credit line in the release README (now "lasombra49"), publish or not.
-  3. Not seen live (data checked only): Roach Panic clear message and IS THIS OK? banner; Tank Battle
-     result screens; VS race results (the player car never leaves neutral from scripted input, original too).
+  1. The user publishes v1.0 (`gh release create`, notes in release/v1.0/notes.md).
+  2. Not seen live (data checked only): Roach Panic clear message and IS THIS OK? banner; Tank Battle
+     result screens; VS race results (the player car never leaves neutral from scripted input, original too);
+     bad mechanic ending. Player reports go into a 1.0.1.
 - **Open bugs:** none logged.
 - **Setup notes:** asar 1.91 built from source (AGENTS.md). build/jp_debug.sfc = original ROM + asm/debug.asm
   (pad the dump to 3 MB, apply with asar) for "is this the original game's behaviour?" checks.
-- **Waiting on the user:** release version / credits / publish (see Next 2). D12-D19 can be revisited.
+- **Waiting on the user:** creating the GitHub release; repo visibility. D12-D20 can be revisited.
