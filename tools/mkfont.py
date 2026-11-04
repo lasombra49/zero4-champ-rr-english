@@ -28,6 +28,9 @@ ART = {
     0xEA: (",", ["..."] * 13 + [".#.", ".#.", "#.."]),
     # hyphen: 3 px with a clear column each side (4 px touching 1 px stems made "I-I" read as "H", QA tour)
     0xF2: ("-", ["....."] * 10 + [".###."] + ["....."] * 5),
+    # a: the game's glyph is 8 rows tall (rows 7-14), every other x-height letter 7 (rows 8-14); it stood a
+    # pixel above the rest of the word (user review). Same shape, one row shorter.
+    0xCE: ("a", ["......"] * 8 + [".####.", ".....#", "..####", ".#...#", "#....#", "#...##", ".###.#", "......"]),
 }
 NEW = {  # 2-byte slots 0x476.. -> (ascii, art)
     0x476: ('"', ["..."] * 4 + ["#.#", "#.#", "#.#"] + ["..."] * 9),
