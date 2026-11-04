@@ -9,7 +9,8 @@ Skill: translate-retro-game; `python3 tools/skill.py` prints its folder. Read it
 - Opening scene: same with `--route work/r_open.txt --mash 45 --frames 9000` (route = tools/routes/to_name.txt + start)
 - Warp (debug build): `python3 tools/debug/warp.py regen` once per build, then `python3 tools/debug/warp.py <scene>` (`list` for names; docs/re/debug.md). Never ask the user to play to a scene.
 - Text: `tools/batches.py export|check|merge TABLE`; review: `tools/review_dump.py TABLE`, fixes `tools/fix.py work/review/rNN.tsv` (id<TAB>English, any tables)
-- Release:  not written yet (bps.py make + verify; never publish without the user)
+- Release:  `python3 -X utf8 tools/release.py --version X.Y` (build, check, smoke, Japanese-in-strings, qa_gate, debug off, BPS made + re-applied + compared, README, zip in release/). `--test` skips the QA gate for test patches. Never publish without the user.
+- Native warps (debug build): `python3 tools/debug/warp.py room --var STUB=0x01F758` Tank Battle, `0x01F733` Roach Panic; mid-script entry: `--script tools/debug/entry.lua --var SCRIPT=0x02C113` (win ending; docs/re/debug.md).
 
 ## Fresh session setup (nothing copyrighted is in git; the user attaches these)
 - ROM -> `rom/Zero 4 Champ RR (Japan) (Rev 1).sfc` (`python3 tools/check_rom.py` verifies it).
