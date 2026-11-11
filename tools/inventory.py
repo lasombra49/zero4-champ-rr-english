@@ -80,6 +80,17 @@ def direct_tables():
             found[tab].append({"at": m.start(), "lo": m.start() + 1, "hi": m.start() + 2, "bank": m.start() + 3,
                                "lo2": m.start() + 7, "hi2": m.start() + 8, "bank2": m.start() + 9,
                                "bank3": m.start() + 13})
+    # LDA #lo STA d / LDA #hi STA d+1 / LDA #bank STA d+2 into any other DP triple, then LDA [d],y: the item
+    # pickup message ("Got the {c05}.", $08:9B95 / $08:9BAA) and the item menus ($07:AC42, $07:B62D, $07:B642)
+    # read the 003399 / 0031C7 name lists through [$04],y. Unpatched, they kept the Japanese originals after
+    # relocation (user playtest: "Got the 栄養ドリンク."). Only attached to tables already found above.
+    for m in re.finditer(rb"\xa9(.)\x85(.)\xa9(.)\x85(.)\xa9(.)\x85(.)", ROM, re.S):
+        lo, d, hi, bank = m[1][0], m[2][0], m[3][0], m[5][0]
+        if d in (0x3F, 0x48) or m[4][0] != d + 1 or m[6][0] != d + 2 or bank >= 0x40 or not hi & 0x80:
+            continue
+        tab = off(bank, hi << 8 | lo)
+        if tab in found and not any(r["at"] == m.start() for r in found[tab]):
+            found[tab].append({"at": m.start(), "lo": m.start() + 1, "hi": m.start() + 5, "bank": m.start() + 9})
     return found
 
 

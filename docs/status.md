@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1.0 built (2026-11-04): release/v1.0/Zero4ChampRR_EN_v1.0.zip, patched CRC32 F59E0B03 (lowercase a redrawn one row shorter, tools/mkfont.py ART; rebuilt after
+- **Phase:** 1.0 built (2026-11-04): release/v1.0/Zero4ChampRR_EN_v1.0.zip, patched CRC32 0C1D4ECE (playtest fixes 2026-11-11: item-name lists read via [$04],y repointed (tools/inventory.py), Roach Panic rules page reflowed around the icons; lowercase a redrawn one row shorter, tools/mkfont.py ART; rebuilt after
   the user's graphics-text audit: race setup labels clear of the part art; shop icon words lowered/centred;
   ranking banners' bottom outline redrawn, MEDLEY narrow; ROACH logo centred, katakana scraps above PANIC
   erased; vs_ranking added to the tour), visual-QA gate 101/101 sheets (tools/tour.py, docs/visual-qa-brief.md, 4 review

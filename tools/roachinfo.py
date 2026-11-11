@@ -22,14 +22,16 @@ CH = dict(CH, **{"0": 0x01, "1": 0x02, "2": 0x03, "3": 0x04, "4": 0x05, "5": 0x0
 # map -> (cleared area: rows, cols), lines (row, col, text); "|" marks a cell an icon sprite covers (left empty)
 PAGES = {
     1: ((range(1, 28), range(1, 31)), [            # rules
-        (2, 2, "SMOKE BOMBS|||||||||||WIPE"),     # cols 13-23 empty: icons at cols 18-20 and 21-23
+        # words 4-8 px from each icon (user playtest: big gaps around the icons). Icon pixels on screen, measured:
+        # row 2 x 152-188, row 12 x 111-124, row 14 x 16-28 and 136-148 (text column c starts at x 8c)
+        (2, 2, "SMOKE BOMBS LIKE||||||WIPE"),         # text to x 143, WIPE from x 192
         (4, 2, "OUT ROACHES. SET A BOMB AND"),
         (6, 2, "ITS SMOKE HURTS THE ROACHES."),
         (8, 2, "THAT IS ONE TURN. A ROACH"),
         (10, 2, "DIES WHEN ITS HP HITS 0."),
-        (12, 2, "BOMB RANGE|||| 1 SQUARE."),          # icon at cols 13-15
-        (14, 1, "|||2 SQUARES. |||| HITS"),           # icons at cols 1-3 and 16-18
-        (16, 2, "TWICE NEXT TO IT. OVERLAPPING"),
+        (12, 2, "RANGE FOR A|||1 SQUARE."),          # text to x 103, 1 from x 128
+        (14, 1, "|||2 SQUARES. A|||HITS TWICE"),      # 2 from x 32, A to x 127, HITS from x 152
+        (16, 2, "NEXT TO IT. OVERLAPPING"),
         (18, 2, "SMOKE ADDS UP. BOMBS FADE IN"),
         (20, 2, "3 TO 5 TURNS. KILL EVERY"),
         (22, 2, "ROACH TO CLEAR. NO BOMBS LEFT"),

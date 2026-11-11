@@ -53,6 +53,8 @@ LoROM, 2 MB, header map $20, cart type $03 (ROM + DSP-1). Header title "ｾﾞ�
   insertion relocates whole tables to new banks and patches the immediates listed in each table's `src`.
 
 ## Open
-- `[$04],y` callback tables ($07:AC5E, $07:B661, $08:9BC9): find who sets $04-$06.
+- `[$04],y` callback tables: solved 2026-11-11. $07:AC42, $07:B62D, $08:9B95 load 003399 and $07:B642, $08:9BAA
+  load 0031C7 into $04-$06 (LDA #lo STA $04 / #hi $05 / #bank $06); tools/inventory.py now attaches them so the
+  build repoints them (before, the pickup message showed the Japanese item names).
 - $05:8659 kana charset list (uncovered by any pointer): name entry? check.
 - Event opcode lengths (needed if any script must change, e.g. to add pages).
