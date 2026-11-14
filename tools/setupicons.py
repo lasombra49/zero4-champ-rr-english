@@ -145,19 +145,20 @@ PEDAL_FILE, PEDAL_PTR = 0x18097B, 0x053985   # file = u8, u8 palette count (4), 
 RELOC, RELOC_END = 0x2FD800, 0x2FE800         # $5F:D800, used only when a block outgrows its slot
 
 
-def block_asm(rom, block, data, what, file=None, ptr=None):
+def block_asm(rom, block, data, what, file=None, ptr=None, reloc=RELOC, reloc_end=None):
     end = z4gfx.decompress(rom, block)[2]
     new = z4gfx.compress(data, rom[block:block + 2])
     assert z4gfx.decompress(new)[0] == data
     cpu = lambda off: ((off >> 15) << 16) | 0x8000 | (off & 0x7FFF)
+    reloc_end = reloc_end or (RELOC_END if reloc == RELOC else (reloc | 0x7FFF) + 1)
     if len(new) <= end - block:
         body, lines = new, [f"; {what}: block {end - block} -> {len(new)} B", f"org ${cpu(block):06X}"]
     else:
         assert file is not None, f"{what} block grew: {len(new)} > {end - block} (relocation not written)"
         body = rom[file:block] + new
-        assert RELOC + len(body) <= RELOC_END, f"{what}: no room at $5F:D800"
-        lines = [f"; {what}: block {end - block} -> {len(new)} B, file moved to ${cpu(RELOC):06X}",
-                 f"org ${cpu(ptr):06X} : dl ${cpu(RELOC):06X}", f"org ${cpu(RELOC):06X}"]
+        assert reloc + len(body) <= reloc_end, f"{what}: no room at ${cpu(reloc):06X}"
+        lines = [f"; {what}: block {end - block} -> {len(new)} B, file moved to ${cpu(reloc):06X}",
+                 f"org ${cpu(ptr):06X} : dl ${cpu(reloc):06X}", f"org ${cpu(reloc):06X}"]
     return lines + ["db " + ",".join(f"${b:02X}" for b in body[i:i + 32]) for i in range(0, len(body), 32)]
 
 

@@ -60,6 +60,18 @@
   Shop type per shop = `$17F9 + $17E2` (0 buy car $03:C243, 1 sell $03:CABE, 2 tune $03:CDA4, 3 parts $03:D251);
   `$17FD` = the car (1 = Corolla Levin GT-Z). Then A (Welcome), A (open), pick, A.
 - VS race: `tools/lua/p2mash.lua` presses controller 2 (no effect: the VS. COM car is the white one).
+- VS 2-4 players (2026-11-13): the game greys out 2-4 PLAYERS unless it sees extra pads. Make a Mesen copy with
+  them: `mkdir work/mesen_mt`, copy `Mesen` and `MesenCore.so`, symlink the rest of tools/mesen, and give its
+  settings.json `Snes.Port2 = {"Type": "Multitap"}` plus `Port2A`-`Port2D` = `{"Type": "SnesController"}`
+  (the config keys are Port2A-D, not Port2SubPorts). Run with `MESEN=$PWD/work/mesen_mt/Mesen` (or emu.py
+  `--emu`). Mesen's `emu.setInput(.., 1)` never reaches port 2 under --testRunner, so `tools/lua/p2mirror.lua`
+  copies player 1's pad bytes into players 2-4's (`$91/$96` -> `$92/$97`, `$93/$98`, `$94/$99`, `$95/$9A`,
+  joypad routine $00:84B4). Route: tools/routes/vs_medley.txt (tour case vs_medley).
+- Race controls (VS and story races): A = accelerator, X = clutch; with X held, the D-pad moves the shifter one
+  notch per press on an H pattern (from neutral: Up = 1st, Down twice from 1st = 2nd, Right then Up = 3rd).
+  Same inputs on the original and the English ROM give byte-identical APU port writes ($2140-$2143, the sound
+  upload included) and the same speed / timer readouts through a Medley race (2026-11-13, user report of no
+  engine sound and stalling acceleration: original behaviour, not a patch bug).
 
 ## Not covered yet
 - Direct-table screens (shops' item lists, menus, races, results, RPG floors) are reached from inside scenes by

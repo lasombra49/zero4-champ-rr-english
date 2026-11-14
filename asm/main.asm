@@ -531,6 +531,7 @@ incsrc "gen/roachinfo.asm"  ; Roach Panic INFORMATION pages (tools/roachinfo.py)
 incsrc "gen/roachgfx.asm"   ; Roach Panic HUD words and Is this OK? banner (tools/roachgfx.py)
 incsrc "gen/roachlogo.asm"  ; Roach Panic title ROACH (tools/roachlogo.py)
 incsrc "gen/setupicons.asm" ; race setup icon labels, driving-school pedal labels (tools/setupicons.py)
+incsrc "gen/vsparts.asm"    ; VS car setup TUNE / PARTS label buttons (tools/vsparts.py)
 
 org $00ABAF
     jml PriceYen            ; was STZ $F5 / STZ $F6 / LDA #$0B / STA $F7 + the leading-zero loop (to $ABC6)

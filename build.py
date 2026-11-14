@@ -198,6 +198,7 @@ def main():
         import tankhelp
         import tanklogo
         import vsmenu
+        import vsparts
         import vspoints
         import vsrank
         with contextlib.redirect_stdout(io.StringIO()):
@@ -208,6 +209,7 @@ def main():
             vsmenu.main()      # vsmenu.asm (VS menu field widths)
             vsrank.main()      # vsrank.asm (VS ranking default names)
             rankbanner.main()  # rankbanner.asm (VS ranking banners)
+            vsparts.main()     # vsparts.asm (VS car setup TUNE / PARTS labels)
             carpanel.main()    # carpanel.asm (car spec panel 円 -> YEN)
             shortarts.main()   # shortarts.asm (RPG Arts popup short names)
             credits.main()     # credits.asm (staff credits after the win ending)

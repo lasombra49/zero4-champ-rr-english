@@ -57,6 +57,12 @@ def cases():
     vs = [ln.split("\t")[2] for ln in rc.read_text().splitlines() if ln.count("\t") >= 2] if rc.exists() else []
     if vs:
         out.append(dict(name="vs_mode", boot=True, route=";".join(vs), frames=8000, every=45))
+    # VS 2-player Medley: car select, TUNE / PARTS label panels (tools/vsparts.py). Needs the multitap Mesen copy
+    # (work/mesen_mt, docs/re/debug.md) so 2-4 PLAYERS are enabled; p2mirror.lua drives player 2.
+    mt = ROOT / "work" / "mesen_mt" / "Mesen"
+    if mt.exists():
+        out.append(dict(name="vs_medley", boot=True, route=";".join(route_file("vs_medley.txt")), frames=5800,
+                        every=40, emu=str(mt), extra=["--script", str(ROOT / "tools" / "lua" / "p2mirror.lua")]))
     rk = (ROOT / "work" / "play" / "rk" / "log.tsv")   # VS RANKING pages (banners, tools/rankbanner.py)
     if rk.exists():
         out.append(dict(name="vs_ranking", boot=True, frames=3500, every=53,
@@ -107,6 +113,8 @@ def run(case, which):
             "--frames", str(case["frames"]), "--shot-every", str(case["every"]), "--sheet", "--timeout", "1500"]
     if case.get("mash"):
         args += ["--mash", str(case["mash"])]
+    if case.get("emu"):
+        args += ["--emu", case["emu"]]
     if case.get("pre"):
         args += ["--state-out", str(out / "end.mss")]
     if case.get("boot"):   # empty battery save: Mesen keeps the last run's .srm, which skipped name entry
