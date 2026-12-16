@@ -68,7 +68,7 @@
   {
    "id": "056D69",
    "jp": "　　　　　　{c06}回戦{br}　{br}対戦相手は　{c05}です{end}",
-   "en": "Round {c06}{br} {br}Your opponent: {c05}",
+   "en": "{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}Round {c06}{br} {br}Your opponent: {c05}",
    "list": false,
    "max": 29,
    "notes": "",
@@ -77,7 +77,7 @@
   {
    "id": "056D86",
    "jp": "　　　　　　最終戦{br}　{br}対戦相手は　{c05}です{end}",
-   "en": "Final Round{br} {br}Your opponent: {c05}",
+   "en": "{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}Final Round{br} {br}Your opponent: {c05}",
    "list": false,
    "max": 30,
    "notes": "",

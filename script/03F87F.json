@@ -347,7 +347,7 @@
   {
    "id": "03FB8B",
    "jp": "　　　　　　　港ビル　{c06}階{end}",
-   "en": "Harbor Building, {c06}F",
+   "en": "{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}Harbor Building, {c06}F",
    "list": false,
    "max": 17,
    "notes": "",
@@ -356,7 +356,7 @@
   {
    "id": "03FB9C",
    "jp": "　　　　　　九龍ビル　{c06}階{end}",
-   "en": "Kowloon Building, {c06}F",
+   "en": "{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}Kowloon Building, {c06}F",
    "list": false,
    "max": 18,
    "notes": "",
@@ -365,7 +365,7 @@
   {
    "id": "03FBAE",
    "jp": "　　　　魔のダンジョン　地下{c06}階{end}",
-   "en": "Demon Dungeon, B{c06}",
+   "en": "{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}Demon Dungeon, B{c06}",
    "list": false,
    "max": 22,
    "notes": "",
@@ -518,7 +518,7 @@
   {
    "id": "03FD03",
    "jp": "　　　　全員　無事だった{end}",
-   "en": "Everyone came through all right.",
+   "en": "{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}Everyone came through all right.",
    "list": false,
    "max": 18,
    "notes": "",
@@ -527,7 +527,7 @@
   {
    "id": "03FD15",
    "jp": "　　　　ＧＡＭＥ　ＯＶＥＲ{end}",
-   "en": "GAME OVER",
+   "en": "{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}{sp2}GAME OVER",
    "list": false,
    "max": 15,
    "notes": "",

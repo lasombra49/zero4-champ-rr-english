@@ -1,5 +1,6 @@
 """Visual-QA tour: contact sheets of every screen we can reach, on the English build and on the original.
-    python -X utf8 tools/tour.py [en|jp|both] [--only NAME[,NAME..]] [--jobs 4]
+    python -X utf8 tools/tour.py [en|jp|both] [--only NAME[,NAME..]] [--jobs 4] [--probe]
+(--probe: the English runs also log clipped text, tools/lua/overflow.lua; read with tools/overflow.py)
 
 Writes work/qa/tour/<case>/sheet*.png (English, debug build) and work/qa/tour_jp/<case>/ (original + debug hook,
 build/jp_debug.sfc), same case names, for tools/qa_gate (docs/visual-qa-brief.md). Run `python3 tools/debug/warp.py
@@ -22,6 +23,28 @@ ROMS = {"en": (ROOT / "build" / "zero4rr_debug.sfc", ROOT / "work" / "states" / 
         "jp": (ROOT / "build" / "jp_debug.sfc", ROOT / "work" / "states" / "jp_hub.mss", "tour_jp")}
 ENV = dict(os.environ, MESEN=os.environ.get("MESEN", str(ROOT / "tools" / "mesen" / "Mesen")))
 DBG = ROOT / "tools" / "debug"
+PROBE = False
+COVER = ""
+
+
+def cover_ranges():
+    """Write work/qa/strings.tsv (id, CPU address of the string's first byte) from build/segs.json and return the
+    text ranges for the textcover probe. Then: python SCRIPTS/textcover.py work/qa/tour work/qa/strings.tsv
+    --mask 0x7FFFFF --waive docs/text_unshown.tsv"""
+    segs = json.loads((ROOT / "build" / "segs.json").read_text())
+    cpu = lambda o: ((o >> 15) << 16) | 0x8000 | (o & 0x7FFF)
+    rows = sorted((o, n, i) for i, (o, n) in segs.items())
+    (ROOT / "work" / "qa" / "strings.tsv").write_text("".join(f"{i}\t{cpu(o):06X}\n" for o, n, i in rows))
+    rng = []
+    for o, n, i in rows:
+        lo, hi = cpu(o), cpu(o + n - 1)
+        if lo >> 16 != hi >> 16:
+            hi = (lo & 0xFF0000) | 0xFFFF
+        if rng and lo >> 16 == rng[-1][1] >> 16 and lo - rng[-1][1] <= 0x400:
+            rng[-1][1] = max(rng[-1][1], hi)
+        else:
+            rng.append([lo, hi])
+    return " ".join(f"{lo:06X}-{hi:06X}" for lo, hi in rng)
 SHOP_POKES = lambda t: ["--script", str(DBG / "poke.lua")] + sum(
     (["--var", f"A{i + 1}=0x{0x17F9 + i:04X}", "--var", f"V{i + 1}={t}"] for i in range(4)), []) + [
     "--var", "A5=0x17FD", "--var", "V5=1"]
@@ -53,20 +76,17 @@ def cases():
     out.append(dict(name="boot_menus", boot=True, route=";".join(route_file("boot.txt")), frames=2400, every=30))
     out.append(dict(name="name_entry_opening", boot=True, route=";".join(route_file("name_ken.txt")), frames=15500,
                     mash=40, every=60))
-    rc = (ROOT / "work" / "play" / "rc" / "log.tsv")
-    vs = [ln.split("\t")[2] for ln in rc.read_text().splitlines() if ln.count("\t") >= 2] if rc.exists() else []
-    if vs:
-        out.append(dict(name="vs_mode", boot=True, route=";".join(vs), frames=8000, every=45))
+    # VS.COM: menus, car pick, YOUR POINT, a race driven to the finish, GAME OVER, Play again? (route file)
+    out.append(dict(name="vs_mode", boot=True, route=";".join(route_file("vs_com.txt") + ["300 -", "6 a", "600 -"]),
+                    frames=9900, every=45))
     # VS 2-player Medley: car select, TUNE / PARTS label panels (tools/vsparts.py). Needs the multitap Mesen copy
     # (work/mesen_mt, docs/re/debug.md) so 2-4 PLAYERS are enabled; p2mirror.lua drives player 2.
     mt = ROOT / "work" / "mesen_mt" / "Mesen"
     if mt.exists():
         out.append(dict(name="vs_medley", boot=True, route=";".join(route_file("vs_medley.txt")), frames=5800,
                         every=40, emu=str(mt), extra=["--script", str(ROOT / "tools" / "lua" / "p2mirror.lua")]))
-    rk = (ROOT / "work" / "play" / "rk" / "log.tsv")   # VS RANKING pages (banners, tools/rankbanner.py)
-    if rk.exists():
-        out.append(dict(name="vs_ranking", boot=True, frames=3500, every=53,
-                        route=";".join(ln.split("\t")[2] for ln in rk.read_text().splitlines() if ln.count("\t") >= 2)))
+    # VS RANKING pages (banners, tools/rankbanner.py)
+    out.append(dict(name="vs_ranking", boot=True, frames=5600, every=75, route=";".join(route_file("vs_ranking.txt"))))
     # scene warps from the hub
     names = json.loads((DBG / "scenes.json").read_text(encoding="utf-8"))
     for n in names:
@@ -129,6 +149,10 @@ def run(case, which):
         if case.get("stub") is not None:
             args += ["--script", str(DBG / "warp.lua"), "--var", f"STUB=0x{case['stub']:06X}"]
     args += case.get("extra", [])
+    if PROBE and which == "en":   # tools/lua/overflow.lua: logs glyphs drawn past their window; tools/overflow.py
+        args += ["--script", str(ROOT / "tools" / "lua" / "overflow.lua")]
+    if COVER and which == "en":   # skill probe: every text byte read -> textcover.py (which lines were shown)
+        args += ["--script", os.path.join(SCRIPTS, "lua", "probes", "textcover.lua"), "--var", f"RANGES='{COVER}'"]
     if case.get("route"):
         args += ["--route-str", case["route"]]
     r = subprocess.run(args, env=ENV, cwd=ROOT, capture_output=True, text=True)
@@ -141,6 +165,10 @@ def main(a):
     which = ["en", "jp"] if which[0] == "both" else which
     only = a[a.index("--only") + 1].split(",") if "--only" in a else None
     jobs = int(a[a.index("--jobs") + 1]) if "--jobs" in a else 4
+    global PROBE, COVER
+    PROBE = "--probe" in a
+    if "--cover" in a:            # text ranges from build/segs.json (cover_ranges); strings in work/qa/strings.tsv
+        COVER = cover_ranges()
     todo = [(c, w) for w in which for c in cases() if not only or c["name"] in only]
     first = [cw for cw in todo if not cw[0].get("from_pre")]
     later = [cw for cw in todo if cw[0].get("from_pre")]     # need their pre case's saved state
