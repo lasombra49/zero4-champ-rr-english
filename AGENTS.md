@@ -30,6 +30,9 @@ Skill: translate-retro-game; `python3 tools/skill.py` prints its folder. Read it
 - Glossary: `glossary.md`. Voice, era, series canon, terminology: `docs/style-reference.md` (binding; reused for RR-Z). Decisions: `docs/decisions.md`.
 
 ## Rulings
+- QA records survive resets (user, 2026-12-16): after every review round run
+  `python3 -X utf8 tools/qa_records.py save` and commit `qa-records/` (manifests, verdict TSVs, chunk lists; no
+  screenshots). In a fresh workspace run `tools/qa_records.py restore` before any gate check.
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool or tools/fix.py; never sed/heredoc.
 - Period-correct 1994 English (D8): the lint enforces terms; tone is reviewed by reading against the style reference.
 - `review_dump.py` shows {br} as " / ": never paste that into English (lint bans it).

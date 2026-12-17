@@ -148,6 +148,7 @@ def main(argv):
     if a.test:
         print("   skipped (--test)")
     else:
+        run([sys.executable, "-X", "utf8", "tools/qa_records.py", "restore"])   # verdicts kept in git (qa-records/)
         run([sys.executable, "-X", "utf8", str(skill() / "qa_gate.py"), "check", "work/qa/manifest.tsv",
              "work/qa/verdicts"])
     step("6 debug tool off")
